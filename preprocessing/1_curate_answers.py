@@ -3,11 +3,12 @@ Step 1 of the preprocessing: the answers to the questions we model, and the expe
 
 Questions: the parent questions (supernatural beings, supernatural monitoring and supreme high god present) and their
 36 child questions (constants.py), in the group (v5, v6) and text (v1.0) polls. Child questions are only asked when the
-parent is "Yes". Only "Yes" (1) and "No" (0) answers are kept, as given.
+parent is "Yes". Only "Yes" (1) and "No" (0) answers are kept, as given; conflicting answers (both "Yes" and "No")
+are left out.
 
 Writes (to OUT_DIR):
-- answers.csv: one row per answer. family: "monitoring" / "shg" (child questions) or "parent". weight = 1 / number of
-  answers of the entry to the question, so conflicting "Yes" and "No" answers get 0.5 each.
+- answers.csv: one row per answer. family: "monitoring" / "shg" (child questions) or "parent"
+- answers_conflicting.csv: the conflicting answers left out (one row per entry and question)
 - entry_experts.csv: the expert of each entry
 
 Run from inside preprocessing/.
@@ -38,8 +39,14 @@ answers["family"] = "parent"
 answers.loc[answers["question_id"].isin(monitoring_questions), "family"] = "monitoring"
 answers.loc[answers["question_id"].isin(shg_questions), "family"] = "shg"
 answers["poll"] = answers["poll_name"].str.contains("Group").map({True: "group", False: "text"})
-answers["weight"] = 1 / answers.groupby(["entry_id", "question_id"])["entry_id"].transform("size")
-answers = answers[["entry_id", "poll", "poll_name", "question_id", "question_short", "family", "answer_value", "weight"]]
+answers = answers[["entry_id", "poll", "poll_name", "question_id", "question_short", "family", "answer_value"]]
+
+# Conflicting answers: the entry answers the question both "Yes" and "No". Left out for now (31 in SCCSR.v3, 3 of them
+# in the temporal models). NOTE: they could be modelled instead (e.g. weighted 0.5 each); answers_conflicting.csv
+# lists them.
+n_answers = answers.groupby(["entry_id", "question_id"])["answer_value"].transform("size")
+conflicting = answers[n_answers > 1].drop(columns="answer_value").drop_duplicates()
+answers = answers[n_answers == 1]
 
 ### expert per entry ###
 # Used for the expert intercept, (1 | expert), in the temporal models. expert_id is not a person id in SCCSR.v3 (one id
@@ -53,6 +60,8 @@ experts["n_entries_expert"] = experts.groupby("expert")["entry_id"].transform("c
 
 ### write ###
 answers.to_csv(f"{OUT_DIR}/answers.csv", index=False)
+conflicting.to_csv(f"{OUT_DIR}/answers_conflicting.csv", index=False)
 experts.to_csv(f"{OUT_DIR}/entry_experts.csv", index=False)
 
-print(f"answers: {len(answers)}; entries: {answers['entry_id'].nunique()}; experts: {experts['expert'].nunique()}")
+print(f"answers: {len(answers)}; entries: {answers['entry_id'].nunique()}; conflicting (left out): {len(conflicting)}; "
+      f"experts: {experts['expert'].nunique()}")

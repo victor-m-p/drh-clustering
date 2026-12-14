@@ -48,12 +48,13 @@ answers |>
   summarise(groups = n_distinct(entry_id), experts = n_distinct(expert))
 ```
 
-Conflicting answers, left out:
+Conflicting answers (both "Yes" and "No"), left out in `preprocessing/1_curate_answers.py`:
 
 ```{r data_conflicting}
-sample |>
-  filter(weight < 1) |>
-  distinct(entry_id, entry_name, region, question_short)
+read_csv("../data/preprocessed/answers_conflicting.csv", show_col_types = FALSE) |>
+  semi_join(sample, by = "entry_id") |>
+  left_join(distinct(sample, entry_id, entry_name, region), by = "entry_id") |>
+  select(entry_id, entry_name, region, question_short)
 ```
 
 Grouped questions: entries, share "Yes", entries that answered only some questions of the set (partial), and partial
@@ -63,7 +64,7 @@ entries coded "No" (all their answered questions are "No", so the set may still 
 set_size <- table(grouped_questions)  # number of questions in each set
 
 sample |>
-  filter(weight == 1, question_short %in% names(grouped_questions)) |>
+  filter(question_short %in% names(grouped_questions)) |>
   group_by(question = grouped_questions[question_short], entry_id) |>
   summarise(answered = n(), yes = any(answer_value == 1), .groups = "drop") |>
   mutate(partial = answered < set_size[question]) |>
@@ -350,7 +351,7 @@ The questions of the two grouped sets, each fitted on its own with the same mode
 
 ```{r ungrouped, message = FALSE, results = "hide"}
 ungrouped_answers <- sample |>
-  filter(weight == 1, question_short %in% names(grouped_questions)) |>
+  filter(question_short %in% names(grouped_questions)) |>
   mutate(question = question_short)
 
 ungrouped_fits <- map(set_names(names(grouped_questions)), function(q) {

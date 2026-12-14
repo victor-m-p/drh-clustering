@@ -70,11 +70,11 @@ read_sample <- function(polls) {
     )
 }
 
-# One answer per entry and modelled question. Conflicting answers (an entry answering both "Yes" and "No", each with
-# weight 0.5) are left out; grouped questions are combined.
+# One answer per entry and modelled question; grouped questions are combined. (Conflicting answers are left out in
+# preprocessing/1_curate_answers.py.)
 model_answers <- function(sample) {
   answers <- sample |>
-    filter(weight == 1, question_short %in% c(all_questions, names(grouped_questions)))
+    filter(question_short %in% c(all_questions, names(grouped_questions)))
   stopifnot(!anyDuplicated(answers[c("entry_id", "question_short")]))
 
   single <- answers |>

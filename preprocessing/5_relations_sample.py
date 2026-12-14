@@ -5,7 +5,7 @@ Step 5 of the preprocessing. The relations sample: the one data set that the lat
 relations/ are fitted on. Reads OUT_DIR/model_data.csv (from 4_model_data.py), the file the temporal models read.
 
 Answers: as given. Conflicting answers (both "Yes" and "No" for the same entry and
-question) count as missing, for children and parents.
+question) are left out in 1_curate_answers.py, so they count as missing, for children and parents.
 
 Sample:
 - group entries (Religious Group v5 and v6); no filter on region, time or source (eHRAF, Pulotu)
@@ -36,11 +36,8 @@ data = pd.read_csv(f"{OUT_DIR}/model_data.csv", low_memory=False)
 data = data[(data["poll"] == "group") & data["question_id"].isin(parent_ids + child_ids)]
 print(f"groups with an answer to a parent or child question: {data['entry_id'].nunique()}")
 
-# one value per entry and question; conflicting answers -> missing
-answers = data.groupby(["entry_id", "question_id"])["answer_value"].agg(["nunique", "first"])
-n_conflicting = (answers["nunique"] > 1).sum()
-wide = answers["first"].where(answers["nunique"] == 1).unstack()
-print(f"conflicting answers set to missing: {n_conflicting}")
+# one row per entry, one column per question
+wide = data.pivot(index="entry_id", columns="question_id", values="answer_value")
 
 # sample
 both_yes = wide[(wide[parent_ids] == 1).all(axis=1)][child_ids]

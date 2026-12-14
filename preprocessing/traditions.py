@@ -134,9 +134,6 @@ abrahamic_exclude = {
     441: "Worshipers of Śītalā: Hindu goddess cult; matched via Islamic Traditions under Indic (661)",
     1191: "Religion in Greco-Roman Alexandria: multi-religious city, Jews one group among several",
     1306: "Philistine Religion (-1200 to -600): Philistines, not Israelites; matched via Judeans and Israelites (1308)",
-    # 189: "Israelite Religion (-1200 to -515): Iron Age, before the exile",
-    # 2348: "Ancient Israelite Religion (Iron Age) (-1200 to -500): Iron Age, before the exile",
-    # 1258: "Religion in Judah (-1000 to -586): Iron Age, before the exile (as 189, 2348)",
 }
 
 # entries without a matching tag that we include by hand (entry_id: reason)

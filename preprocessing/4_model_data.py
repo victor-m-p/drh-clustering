@@ -1,11 +1,11 @@
 """
 Step 4 of the preprocessing. The data the models read, for group and text entries:
 - model_data.csv: one row per answer (entry x question), with the entry's variables
-  - the answers of 1_curate_answers.py: family "monitoring" / "shg" (the 36 child questions) or "parent"; conflicting
-    answers are kept, weighted 1/n (weight column)
+  - the answers of 1_curate_answers.py: family "monitoring" / "shg" (the 36 child questions) or "parent"
 - entries.csv: one row per group and text entry in the DRH tables, answered or not (for the sample flow in
   temporal/6_numbers.Rmd)
-Entry variables: poll (group / text), start and end year, world region, Abrahamic, expert, data source (e.g. eHRAF, Pulotu; empty for most entries).
+Entry variables: poll (group / text), start and end year, world region, Abrahamic, expert, data source (e.g. eHRAF,
+Pulotu; empty for most entries).
 The samples (region, time window, sources) are chosen in temporal/common.R and 5_relations_sample.py.
 Run from inside preprocessing/ after 1_curate_answers.py and 3_code_traditions.py.
 """
@@ -40,7 +40,7 @@ model_data = answers.merge(entries.drop(columns="poll"), on="entry_id", how="lef
 
 # sanity checks: every answer has its entry-level variables, and no rows were duplicated
 assert len(model_data) == len(answers)
-assert model_data[["year_from", "world_region", "expert"]].notna().all().all()
+assert model_data[["year_from", "world_region", "abrahamic", "expert"]].notna().all().all()
 
 model_data.to_csv(f"{OUT_DIR}/model_data.csv", index=False)
 print(f"answers: {len(model_data)}, entries: {model_data['entry_id'].nunique()}")
