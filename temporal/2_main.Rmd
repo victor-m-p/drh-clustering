@@ -48,14 +48,6 @@ answers |>
   summarise(groups = n_distinct(entry_id), experts = n_distinct(expert))
 ```
 
-Conflicting answers (both "Yes" and "No"), left out in `preprocessing/1_curate_answers.py`:
-
-```{r data_conflicting}
-read_csv("../data/preprocessed/answers_conflicting.csv", show_col_types = FALSE) |>
-  inner_join(distinct(answers, entry_id, entry_name, region), by = "entry_id") |>
-  select(entry_id, entry_name, region, question_short)
-```
-
 Grouped questions: entries, share "Yes", entries that answered only some questions of the set (partial), and partial
 entries coded "No" (all their answered questions are "No", so the set may still be "Yes"):
 
