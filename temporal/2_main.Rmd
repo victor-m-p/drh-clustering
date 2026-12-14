@@ -18,8 +18,8 @@ answer_value ~ 0 + region + region:time + (1 | expert)
   log-odds at 0 CE.
 - **Expert intercept** `(1 | expert)`: entries by the same expert are not treated as independent. The region
   coefficients then describe a typical expert.
-- **Grouped questions**: two sets of child questions are modelled as one question each (`grouped_questions` in
-  `common.R`). The last section fits their questions one by one.
+- **Grouped questions**: two sets of child questions are modelled as one question each
+  (`preprocessing/5_regression_data.py`). The last section fits their questions one by one.
 
 Writes the fits to `fits/main/`, estimates and curves to `results/main_*.csv`, and figures to `fig/main/`.
 
@@ -36,8 +36,8 @@ dir.create("results", showWarnings = FALSE)
 # Data
 
 ```{r data}
-sample <- read_sample(polls = "group")  # all answers of the entries in the sample
-answers <- model_answers(sample)         # one answer per entry and modelled question
+answers <- read_regression_data(polls = "group")                             # one row per entry and question
+ungrouped_answers <- read_regression_data(polls = "group", ungrouped = TRUE)  # the grouped sets, one by one
 ```
 
 Groups and experts per region (entries in at least one model):
@@ -52,8 +52,7 @@ Conflicting answers (both "Yes" and "No"), left out in `preprocessing/1_curate_a
 
 ```{r data_conflicting}
 read_csv("../data/preprocessed/answers_conflicting.csv", show_col_types = FALSE) |>
-  semi_join(sample, by = "entry_id") |>
-  left_join(distinct(sample, entry_id, entry_name, region), by = "entry_id") |>
+  inner_join(distinct(answers, entry_id, entry_name, region), by = "entry_id") |>
   select(entry_id, entry_name, region, question_short)
 ```
 
@@ -61,15 +60,15 @@ Grouped questions: entries, share "Yes", entries that answered only some questio
 entries coded "No" (all their answered questions are "No", so the set may still be "Yes"):
 
 ```{r data_grouped}
-set_size <- table(grouped_questions)  # number of questions in each set
+set_size <- ungrouped_answers |> distinct(set, question) |> count(set, name = "size")  # questions in each set
 
-sample |>
-  filter(question_short %in% names(grouped_questions)) |>
-  group_by(question = grouped_questions[question_short], entry_id) |>
+ungrouped_answers |>
+  group_by(set, entry_id) |>
   summarise(answered = n(), yes = any(answer_value == 1), .groups = "drop") |>
-  mutate(partial = answered < set_size[question]) |>
-  group_by(question) |>
-  summarise(entries = n(), share_yes = round(mean(yes), 2), partial = sum(partial), partial_no = sum(partial & !yes))
+  left_join(set_size, by = "set") |>
+  mutate(partial = answered < size) |>
+  group_by(set) |>
+  summarise(entries = n(), share_yes = round(mean(yes), 2), partial_no = sum(partial & !yes), partial = sum(partial))
 ```
 
 Entries per question and region, and experts with two or more entries for the question (they carry most of the
@@ -350,11 +349,7 @@ p
 The questions of the two grouped sets, each fitted on its own with the same model (for the SI).
 
 ```{r ungrouped, message = FALSE, results = "hide"}
-ungrouped_answers <- sample |>
-  filter(question_short %in% names(grouped_questions)) |>
-  mutate(question = question_short)
-
-ungrouped_fits <- map(set_names(names(grouped_questions)), function(q) {
+ungrouped_fits <- map(set_names(unique(ungrouped_answers$question)), function(q) {
   fit_question(formula, priors, data = filter(ungrouped_answers, question == q), file = paste0("fits/main/", q))
 })
 ```
@@ -364,7 +359,8 @@ ungrouped_diagnostics <- map_dfr(ungrouped_fits, diagnose, .id = "question")
 write_csv(ungrouped_diagnostics, "results/main_ungrouped_diagnostics.csv")
 ungrouped_diagnostics
 
-ungrouped_estimates <- map_dfr(ungrouped_fits, summarise_fit, .id = "question")
+ungrouped_estimates <- map_dfr(ungrouped_fits, summarise_fit, .id = "question") |>
+  left_join(distinct(ungrouped_answers, question, set), by = "question")
 write_csv(ungrouped_estimates, "results/main_ungrouped_estimates.csv")
 ```
 
@@ -372,8 +368,8 @@ Average slope and region slopes, mean [95% interval], each question and its set:
 
 ```{r ungrouped_table}
 bind_rows(
-  ungrouped_estimates |> mutate(set = grouped_questions[question]),
-  estimates |> filter(question %in% grouped_questions) |> mutate(set = question)
+  ungrouped_estimates,
+  estimates |> filter(question %in% ungrouped_estimates$set) |> mutate(set = question)
 ) |>
   filter(parameter == "slope") |>
   mutate(value = interval(mean, lower, upper)) |>

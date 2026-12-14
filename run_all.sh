@@ -2,7 +2,7 @@
 # Run the pipeline from the DRH tables to the figures, or one part of it:
 #
 #   ./run_all.sh                 everything (preprocessing, temporal, relations)
-#   ./run_all.sh preprocessing   only data/preprocessed/ and preprocessing/tables/
+#   ./run_all.sh preprocessing   only data/preprocessed/
 #   ./run_all.sh temporal        only the temporal models (needs the preprocessing)
 #   ./run_all.sh relations       only the relations models (needs the preprocessing)
 #
@@ -38,9 +38,8 @@ preprocessing() {
   step preprocessing 2_curate_covariates.py
   step preprocessing 3_code_traditions.py
   step preprocessing 4_model_data.py
-  step preprocessing 5_relations_sample.py
-  step preprocessing 6_table_questions.py
-  step preprocessing 7_tradition_sheets.py
+  step preprocessing 5_regression_data.py
+  step preprocessing 6_relations_data.py
 }
 
 temporal() {

@@ -6,7 +6,7 @@ Step 4 of the preprocessing. The data the models read, for group and text entrie
   temporal/6_numbers.Rmd)
 Entry variables: poll (group / text), start and end year, world region, Abrahamic, expert, data source (e.g. eHRAF,
 Pulotu; empty for most entries).
-The samples (region, time window, sources) are chosen in temporal/common.R and 5_relations_sample.py.
+The samples are chosen in 5_regression_data.py (temporal models) and 6_relations_data.py (relations models).
 Run from inside preprocessing/ after 1_curate_answers.py and 3_code_traditions.py.
 """
 

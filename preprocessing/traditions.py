@@ -1,7 +1,6 @@
 """
 The coding of Abrahamic entries from the DRH tagging tree: the tags that count as Abrahamic (Christian, Islamic, Jewish,
-or the tag "Abrahamic"), and the entries included or excluded by hand. Used by 3_code_traditions.py (the coding) and
-7_tradition_sheets.py (the review sheets, which also read the comments next to the tags in this file).
+or the tag "Abrahamic"), and the entries included or excluded by hand. Used by 3_code_traditions.py.
 
 An entry is Abrahamic if any of these tags appears anywhere on the path of any of its tags (so sub-tags count). Tag
 lists were reviewed against the full tag vocabulary of the group entries in SCCSR.v3 (2026-10-12), including the

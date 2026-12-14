@@ -1,10 +1,8 @@
 """
 Sample figure: entries by start year, region and source (groups, texts), Abrahamic vs. other.
 
-Figure 1 of the paper. Same sample as 2_main.Rmd (groups) and 4_texts.Rmd (texts), see read_sample() and
-model_answers() in common.R: start year from 3000 BCE to before 1500 CE, the four regions, no eHRAF or Pulotu entries,
-and at least one answer to a modelled question (conflicting answers are left out in preprocessing). Abrahamic coding
-from preprocessing/3_code_traditions.py.
+Figure 1 of the paper. The entries of the regression models (preprocessing/5_regression_data.py): groups (2_main.Rmd)
+and texts (4_texts.Rmd). Abrahamic coding from preprocessing/3_code_traditions.py.
 One point per entry at its start year, jittered vertically; grey band: 800-200 BCE.
 
 Figure: fig/paper/fig1_sample.jpg
@@ -20,26 +18,16 @@ import matplotlib.pyplot as plt
 # setup
 regions = ["Southwest Asia", "Europe", "Africa", "East Asia"]
 year_min, year_max = -3000, 1500
-parents = ["supernatural monitoring present", "supreme high god present"]
 color_abrahamic = "#7d4fc9"
 color_other = "#a3a29b"
 color_band = "#ecebe6"
 color_text = "#52514e"
 fig_dir = "fig/paper"
-model_data_file = "../data/preprocessed/model_data.csv"  # as in common.R
 os.makedirs(fig_dir, exist_ok=True)
 
-# data (same filters as read_sample() and model_answers() in common.R)
-d = pd.read_csv(model_data_file)
-ds = d["data_source"].fillna("")
-d = d[
-    d["poll"].isin(["group", "text"])
-    & d["world_region"].isin(regions)
-    & (ds != "eHRAF") & ~ds.str.startswith("Pulotu")
-    & d["year_from"].between(year_min, year_max - 1)
-    & ((d["family"] != "parent") | d["question_short"].isin(parents))
-]
-entries = d[["entry_id", "poll", "world_region", "year_from", "abrahamic"]].drop_duplicates()
+# data: one row per entry
+d = pd.read_csv("../data/preprocessed/regression_data.csv")
+entries = d[["entry_id", "poll", "region", "year_from", "abrahamic"]].drop_duplicates().sort_values("entry_id")
 assert entries["entry_id"].is_unique
 print(entries["poll"].value_counts())  # 275 groups, 235 texts
 
@@ -51,7 +39,7 @@ fig, axes = plt.subplots(len(regions), 1, figsize=(8, 7), sharex=True)
 for ax, region in zip(axes, regions):
     ax.axvspan(-800, -200, color=color_band, zorder=0, lw=0)
     for poll, y in rows.items():
-        e = entries[(entries["world_region"] == region) & (entries["poll"] == poll)]
+        e = entries[(entries["region"] == region) & (entries["poll"] == poll)]
         jitter = rng.uniform(-0.22, 0.22, len(e))
         for abr, color in [(0, color_other), (1, color_abrahamic)]:
             sel = (e["abrahamic"] == abr).to_numpy()

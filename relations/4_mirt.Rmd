@@ -6,7 +6,7 @@ output:
     toc_float: true
 ---
 
-Exploratory item response models on the relations sample (`common.R`, from `preprocessing/5_relations_sample.py`): the
+Exploratory item response models on the relations sample (`common.R`, from `preprocessing/6_relations_data.py`): the
 same 316 groups and 36 questions as the latent class and Ising models. Question: which dimensions do the groups vary
 along, and do they give the same picture as the packages S3A to S3C (`1_lca.Rmd`)?
 
@@ -27,11 +27,10 @@ Run from inside `relations/`, after `1_lca.Rmd`. Fits are saved in `fits/mirt/` 
 takes 1 to 2 minutes each).
 
 ```{r setup, message = FALSE}
-source("common.R")  # input, question order, package colours, fit cache (loads tidyverse)
+source("common.R")  # data, question order, package colours, fit cache (loads tidyverse)
 library(mirt)
 
 theme_set(theme_bw(base_size = 11))
-fit_dir <- fits_dir("mirt", inputs = "groups")
 fig_dir <- "fig/mirt"
 out_dir <- "data/mirt"
 dir.create(fig_dir, recursive = TRUE, showWarnings = FALSE)
@@ -49,10 +48,11 @@ save_plot <- function(p, name, width, height) {
 # Data
 
 ```{r data}
-shared <- read_csv(input_files[["groups"]], show_col_types = FALSE)        # one row per group: entry_id + 36 answers
-questions <- read_csv(input_files[["questions"]], show_col_types = FALSE)  # one row per question (column of shared)
-entries <- read_csv(input_files[["entries"]], show_col_types = FALSE)      # one row per group, same order as shared
-stopifnot(identical(names(shared)[-1], questions$column), identical(shared$entry_id, entries$entry_id))
+d <- read_relations_data(polls = "group")  # groups only for now (the texts are in the data too)
+shared <- d$answers       # one row per group: entry_id + 36 answers
+questions <- d$questions  # one row per question (column of shared)
+entries <- d$entries      # one row per group, same order as shared
+fit_dir <- fits_dir("mirt", shared)  # saved fits; refitted when these data change
 packages <- read_csv("data/lca/q_c3.csv", show_col_types = FALSE)  # from 1_lca.Rmd
 stopifnot(identical(shared$entry_id, packages$entry_id))
 

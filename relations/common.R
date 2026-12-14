@@ -1,13 +1,30 @@
-# Shared by the relations models (1_lca.Rmd, 4_mirt.Rmd, 5_ising.Rmd): input files, question order, colours, and the
+# Shared by the relations models (1_lca.Rmd, 4_mirt.Rmd, 5_ising.Rmd): the data, question order, colours, and the
 # cache for fitted models. Sourced at the top of each document; run from inside relations/.
 
 library(tidyverse)
 
-# input: the relations sample, from preprocessing/5_relations_sample.py (groups, both parents "Yes", at most 9 of the
-# 36 child questions missing; no filter on region, time or source)
-input_files <- c(groups = "../data/preprocessed/relations_groups.csv",
-                 questions = "../data/preprocessed/relations_questions.csv",
-                 entries = "../data/preprocessed/relations_entries.csv")
+# The relations sample (preprocessing/6_relations_data.py: both parents "Yes", at most 9 of the 36 child questions
+# missing; no filter on region, time or source), for the polls asked for ("group", "text"). Returns
+# - answers: one row per entry, entry_id + one column per question (0 = No, 1 = Yes, NA = missing)
+# - entries: one row per entry, same order (poll, name, years, Abrahamic, expert)
+# - questions: one row per column of answers, with the share "Yes" and the number of answers on the rarer side
+read_relations_data <- function(polls) {
+  answers <- read_csv("../data/preprocessed/relations_answers.csv", show_col_types = FALSE)
+  entries <- read_csv("../data/preprocessed/relations_entries.csv", show_col_types = FALSE)
+  questions <- read_csv("../data/preprocessed/relations_questions.csv", show_col_types = FALSE)
+  stopifnot(identical(names(answers)[-1], questions$column), identical(answers$entry_id, entries$entry_id))
+
+  keep <- entries$poll %in% polls
+  answers <- answers[keep, ]
+  entries <- entries[keep, ]
+
+  yes <- unname(colSums(answers[-1] == 1, na.rm = TRUE))
+  no <- unname(colSums(answers[-1] == 0, na.rm = TRUE))
+  questions <- mutate(questions, share_yes = round(yes / (yes + no), 3), minority = pmin(yes, no))
+  stopifnot(all(questions$minority > 0))  # no question is constant
+
+  list(answers = answers, entries = entries, questions = questions)
+}
 
 # questions in topic order (as in the package profiles, 2_lca_profiles.py)
 topic_order <- c(
@@ -24,14 +41,19 @@ package_colors <- c(S3A = "#2a78d6", S3B = "#1baf7a", S3C = "#eb6834")  # as in 
 
 # fitted models ----------------------------------------------------------------------------------------------------
 
-# fits/<model>/ holds the saved fits of one document. It is tied to the input files the fits were made from (md5 in
-# fits/<model>/input.md5): when an input changes (e.g. a new DRH release), the saved fits are deleted, so they are
-# refitted. Changes to a model itself (settings, priors) are not detected: delete its folder to refit.
-fits_dir <- function(model, inputs = "groups") {
+# fits/<model>/ holds the saved fits of one document. It is tied to the data the fits were made from (...: one or more
+# data frames; md5 of each, written as csv, in fits/<model>/input.md5): when the data change (e.g. a new DRH release),
+# the saved fits are deleted, so they are refitted. Changes to a model itself (settings, priors) are not detected:
+# delete its folder to refit.
+fits_dir <- function(model, ...) {
   dir <- file.path("fits", model)
   dir.create(dir, recursive = TRUE, showWarnings = FALSE)
   stamp <- file.path(dir, "input.md5")
-  md5 <- unname(tools::md5sum(input_files[inputs]))
+  md5 <- map_chr(list(...), function(data) {
+    file <- tempfile(fileext = ".csv")
+    write_csv(data, file, na = "")
+    unname(tools::md5sum(file))
+  })
   if (file.exists(stamp) && !identical(readLines(stamp), md5)) {
     message("input changed: deleting the saved fits in ", dir)
     unlink(setdiff(list.files(dir, full.names = TRUE), stamp))

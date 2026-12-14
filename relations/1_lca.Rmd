@@ -7,7 +7,7 @@ output:
 ---
 
 Latent class analysis ("packages") with poLCA (Linzer & Lewis 2011) on the relations sample (316 groups on SCCSR.v3, 36
-child questions; `common.R`, from `preprocessing/5_relations_sample.py`). It replaces our earlier EM implementation
+child questions; `common.R`, from `preprocessing/6_relations_data.py`). It replaces our earlier EM implementation
 (`clustering/`, in the git history): with 2 and 3 packages, poLCA gives exactly the same solution (all groups in the
 same package, P(Yes) within .00001); with 4 and 5 a slightly better optimum.
 
@@ -27,12 +27,11 @@ per group). The figures are drawn by `2_lca_profiles.py` and `3_lca_time.py`. Ru
 saved in `fits/lca/` and rerun when the input changes (`fits_dir()` in `common.R`).
 
 ```{r setup, message = FALSE}
-source("common.R")  # input, question order, fit cache (loads tidyverse)
+source("common.R")  # data, question order, fit cache (loads tidyverse)
 library(parallel)
 library(poLCA)
 select <- dplyr::select  # poLCA loads MASS, which masks it
 
-fit_dir <- fits_dir("lca", inputs = "groups")
 out_dir <- "data/lca"
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
@@ -47,10 +46,11 @@ near <- 5         # "near-best": within this of the best logL
 # Data
 
 ```{r data}
-shared <- read_csv(input_files[["groups"]], show_col_types = FALSE)        # one row per group: entry_id + 36 answers
-questions <- read_csv(input_files[["questions"]], show_col_types = FALSE)  # one row per question (column of shared)
-entries <- read_csv(input_files[["entries"]], show_col_types = FALSE)      # one row per group, same order as shared
-stopifnot(identical(names(shared)[-1], questions$column), identical(shared$entry_id, entries$entry_id))
+d <- read_relations_data(polls = "group")  # groups only for now (the texts are in the data too)
+shared <- d$answers       # one row per group: entry_id + 36 answers
+questions <- d$questions  # one row per question (column of shared)
+entries <- d$entries      # one row per group, same order as shared
+fit_dir <- fits_dir("lca", shared)  # saved fits; refitted when these data change
 
 x <- as.data.frame(shared[-1] + 1)  # poLCA codes answers from 1: 1 = No, 2 = Yes
 n <- nrow(x)

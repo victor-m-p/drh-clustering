@@ -59,6 +59,20 @@ shg_questions = [2899, 2910, 2941, 2944, 2948, 2958, 2984, 3192, 3218, 3229, 323
 # Polls included
 polls = ["Religious Group (v6)", "Religious Group (v5)", "Religious Text (v1.0)"]
 
+# Regression models over time (5_regression_data.py): the sample and the grouped questions
+regions = ["Southwest Asia", "Europe", "Africa", "East Asia"]
+year_min, year_max = -3000, 1500  # start year from 3000 BCE up to (not including) 1500 CE
+modelled_parents = ["supernatural monitoring present", "supreme high god present"]
+# sets of child questions modelled as one question ("Yes" if any is "Yes")
+grouped_questions = {
+    "murder other religions": "murder out-group",
+    "murder other polities": "murder out-group",
+    "is monarch fused": "elite ties",
+    "is monarch manifestation": "elite ties",
+    "is kin to elites": "elite ties",
+    "other elite loyalty": "elite ties",
+}
+
 # Covariate yes/no questions (related ids; see 2_curate_covariates.py)
 # short names follow the group wording; several text questions ask something else (question_name is kept per poll)
 covariate_coding = {

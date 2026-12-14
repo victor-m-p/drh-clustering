@@ -7,7 +7,7 @@ output:
 ---
 
 Network of direct links between the 36 questions, on the relations sample (`common.R`, from
-`preprocessing/5_relations_sample.py`): the same 316 groups as the latent class and MIRT models. Question: which features go together
+`preprocessing/6_relations_data.py`): the same 316 groups as the latent class and MIRT models. Question: which features go together
 once all the other questions are taken into account?
 
 **Model.** P(x) ~ exp(sum_i main_i x_i + sum_{i<j} w_ij x_i x_j), with x = 1 (Yes) or 0 (No). There are no latent
@@ -25,11 +25,10 @@ Run from inside `relations/`. Fits are saved in `fits/ising/` and refitted when 
 each for the two main fits).
 
 ```{r setup, message = FALSE}
-source("common.R")  # input, question order, fit cache (loads tidyverse)
+source("common.R")  # data, question order, fit cache (loads tidyverse)
 library(bgms)
 
 theme_set(theme_bw(base_size = 11))
-fit_dir <- fits_dir("ising", inputs = c("groups", "entries"))  # entries: the Abrahamic node
 fig_dir <- "fig/ising"
 out_dir <- "data/ising"
 dir.create(fig_dir, recursive = TRUE, showWarnings = FALSE)
@@ -44,10 +43,12 @@ bf_threshold <- 10
 # Data
 
 ```{r data}
-shared <- read_csv(input_files[["groups"]], show_col_types = FALSE)        # one row per group: entry_id + 36 answers
-questions <- read_csv(input_files[["questions"]], show_col_types = FALSE)  # one row per question (column of shared)
-entries <- read_csv(input_files[["entries"]], show_col_types = FALSE)      # one row per group, same order as shared
-stopifnot(identical(names(shared)[-1], questions$column), identical(shared$entry_id, entries$entry_id))
+d <- read_relations_data(polls = "group")  # groups only for now (the texts are in the data too)
+shared <- d$answers       # one row per group: entry_id + 36 answers
+questions <- d$questions  # one row per question (column of shared)
+entries <- d$entries      # one row per group, same order as shared
+# saved fits; refitted when these data change (the Abrahamic column for the model with an Abrahamic node)
+fit_dir <- fits_dir("ising", shared, select(entries, entry_id, abrahamic))
 
 x <- as.matrix(shared[-1])
 colnames(x) <- questions$question_short

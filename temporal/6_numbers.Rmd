@@ -17,8 +17,8 @@ results (`results/*.csv`). Nothing is fitted here. Run after `2_main.Rmd`, `3_ab
 source("common.R")
 dir.create("tables", showWarnings = FALSE)
 
-groups <- model_answers(read_sample(polls = "group"))            # main and Abrahamic models
-groups_texts <- model_answers(read_sample(polls = c("group", "text")))  # texts model
+groups <- read_regression_data(polls = "group")                    # main and Abrahamic models
+groups_texts <- read_regression_data(polls = c("group", "text"))  # texts model
 texts <- filter(groups_texts, poll == "text")
 
 all_entries <- read_csv("../data/preprocessed/entries.csv", show_col_types = FALSE)  # every group and text entry
@@ -35,23 +35,8 @@ Groups and texts left after each step. The last step keeps the entries with at l
 question (conflicting answers left out).
 
 ```{r sample_flow}
-flow_step <- function(entries, step) {
-  entries |>
-    count(poll) |>
-    pivot_wider(names_from = poll, values_from = n) |>
-    mutate(step = step, .before = 1)
-}
-in_window <- filter(all_entries, year_from >= year_min, year_from < year_max)
-in_regions <- filter(in_window, world_region %in% regions)
-in_sources <- filter(in_regions, is.na(data_source) | (data_source != "eHRAF" & !str_starts(data_source, "Pulotu")))
-
-sample_flow <- bind_rows(
-  flow_step(all_entries, "all entries in the DRH tables"),
-  flow_step(in_window, "start year from 3000 BCE to before 1500 CE"),
-  flow_step(in_regions, "in the four world regions"),
-  flow_step(in_sources, "not from eHRAF or Pulotu"),
-  flow_step(distinct(groups_texts, entry_id, poll), "answering at least one modelled question")
-)
+# from preprocessing/5_regression_data.py
+sample_flow <- read_csv("../data/preprocessed/regression_sample_flow.csv", show_col_types = FALSE)
 write_csv(sample_flow, "tables/s1_sample_flow.csv")
 sample_flow
 ```
@@ -65,7 +50,8 @@ group_entries <- distinct(groups, entry_id, expert, region, year_from, abrahamic
 entries_per_expert <- count(group_entries, expert, name = "entries")
 western <- filter(group_entries, region != "East Asia")  # Southwest Asia, Europe, Africa
 
-abrahamic_tags <- read_tsv("../preprocessing/tables/coding_abrahamic_tags.tsv", show_col_types = FALSE)
+# the tags coded as Abrahamic (preprocessing/3_code_traditions.py)
+abrahamic_tags <- read_csv("../data/preprocessed/abrahamic_tags.csv", show_col_types = FALSE)
 
 numbers_sample <- tribble(
   ~key, ~value, ~description,
@@ -87,7 +73,7 @@ numbers_sample <- tribble(
   "expert_max_groups", max(entries_per_expert$entries), "most groups coded by one expert",
   "abrahamic", sum(group_entries$abrahamic), "Abrahamic groups in the sample",
   "abrahamic_pct", percent(sum(group_entries$abrahamic), nrow(group_entries)), "... percent of the groups",
-  "abrahamic_tags", nrow(abrahamic_tags), "DRH tags coded as Abrahamic (matching groups or texts in the sample)",
+  "abrahamic_tags", nrow(abrahamic_tags), "DRH tags coded as Abrahamic",
   "western_from_0ce", sum(western$year_from >= 0), "groups from 0 CE on in Southwest Asia, Europe and Africa",
   "western_from_0ce_abrahamic", sum(western$year_from >= 0 & western$abrahamic == 1), "... of them Abrahamic",
   "abrahamic_before_0ce", sum(group_entries$year_from < 0 & group_entries$abrahamic == 1), "Abrahamic groups before 0 CE",
@@ -219,8 +205,8 @@ Main model, each question of the two grouped sets on its own, next to the set.
 ```{r table_ungrouped}
 ungrouped <- read_csv("results/main_ungrouped_estimates.csv", show_col_types = FALSE)
 table_ungrouped <- bind_rows(
-  filter(estimates, model == "main", question %in% grouped_questions) |> mutate(set = question),
-  mutate(ungrouped, set = grouped_questions[question])
+  filter(estimates, model == "main", question %in% ungrouped$set) |> mutate(set = question),
+  ungrouped
 ) |>
   filter(parameter == "slope") |>
   mutate(value = interval(mean, lower, upper)) |>

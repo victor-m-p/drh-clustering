@@ -21,12 +21,11 @@ preprocessing/        1_curate_answers.py      answers to the 3 parent and 36 ch
                       2_curate_covariates.py   covariates: literacy, social complexity (editorial recode); not used downstream
                       3_code_traditions.py     Abrahamic (Christian, Islamic, Jewish) or not, from the DRH tags
                       4_model_data.py          model_data.csv (one row per answer) and entries.csv (one per entry)
-                      5_relations_sample.py    the sample of the relations models (relations_*.csv)
-                      6_table_questions.py     table of the questions (tables/questions.tex)
-                      7_tradition_sheets.py    review sheets of the Abrahamic coding, for an expert (tables/coding_*.tsv)
-                      constants.py             question ids, polls, input folder
+                      5_regression_data.py     the sample of the temporal models (regression_*.csv)
+                      6_relations_data.py      the sample of the relations models (relations_*.csv)
+                      constants.py             question ids, polls, temporal sample, input folder
                       traditions.py            Abrahamic tags and hand-coded entries for 3_code_traditions.py
-temporal/             common.R                 sample, questions, fitting, and summaries shared by the documents
+temporal/             common.R                 data reader, questions, fitting, and summaries shared by the documents
                       1_sample.py              Figure 1: entries by start year and region
                       2_main.Rmd               main model: region x time, expert intercept
                       3_abrahamic.Rmd          + Abrahamic term
@@ -69,7 +68,7 @@ several hours (most of it the temporal models and the Ising fits).
 2. Run `./run_all.sh`. Models whose data changed are refitted.
 3. Compare with the previous results: `git diff temporal/tables/numbers.csv` shows which numbers in the text change;
    `git diff --stat` on `data/preprocessed/`, `temporal/results/` and the figures shows what else changed. Counts are
-   also printed in `logs/` (e.g. `logs/preprocessing_5_relations_sample.log` reports the size of the relations sample).
+   also printed in `logs/` (e.g. `logs/preprocessing_6_relations_data.log` reports the size of the relations sample).
 
 Hand-made inputs to check on a new release: the tag lists and hand-coded entries in `traditions.py`, the
 question ids in `constants.py`, and the recode files `literacy_recode.csv` and `social_complexity_recode.csv`.
@@ -83,5 +82,5 @@ question ids in `constants.py`, and the recode files `literacy_recode.csv` and `
   eHRAF or Pulotu entries; entries with both "Yes" and "No" to a question are left out for that question. Two sets of
   child questions are combined ("Yes" if any is "Yes"): murder of out-groups, and elite ties of the high god (also
   fitted one by one, for the SI).
-- Relations sample: groups with both parents "Yes" and at most 9 of the 36 child questions unanswered, any region and
-  time; conflicting answers count as missing.
+- Relations sample: groups and texts with both parents "Yes" and at most 9 of the 36 child questions unanswered, any
+  region and time; conflicting answers count as missing. The models use the groups for now.

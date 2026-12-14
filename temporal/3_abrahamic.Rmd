@@ -39,7 +39,7 @@ dir.create("fig/abrahamic", recursive = TRUE, showWarnings = FALSE)
 Same as `2_main.Rmd`.
 
 ```{r data}
-answers <- model_answers(read_sample(polls = "group"))
+answers <- read_regression_data(polls = "group")
 ```
 
 Groups per region, before and from 0 CE, Abrahamic or not:

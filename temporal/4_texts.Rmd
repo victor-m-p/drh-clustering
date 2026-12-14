@@ -38,7 +38,7 @@ dir.create("fig/texts", recursive = TRUE, showWarnings = FALSE)
 Same as `2_main.Rmd`, with texts.
 
 ```{r data}
-answers <- model_answers(read_sample(polls = c("group", "text")))
+answers <- read_regression_data(polls = c("group", "text"))
 ```
 
 Groups and texts per region (entries in at least one model):

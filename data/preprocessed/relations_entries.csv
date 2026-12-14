@@ -1,317 +1,412 @@
-entry_id,entry_name,year_from,year_to,world_region,abrahamic,expert,data_source,n_missing
-174,Matthew-James-Didache Movement,50,160,Southwest Asia,1,vojtech kase,Database of Religious History (DRH) [default],0
-176,Qumran Movement,-150,68,Southwest Asia,1,jutta jokiranta,Database of Religious History (DRH) [default],1
-182,Pauline Christianity,48,56,Europe,1,anders petersen,Database of Religious History (DRH) [default],2
-196,Pauline Christianity (ca. 45-60 CE),45,60,Europe,1,fred tappenden,Database of Religious History (DRH) [default],7
-211,Amarna Religion,-1350,-1320,Africa,0,thomas schneider,Database of Religious History (DRH) [default],8
-224,Old Norse Fornsed,600,1100,Europe,0,neil price,Database of Religious History (DRH) [default],2
-230,Religion in Mesopotamia,-3300,-539,Southwest Asia,0,karen sonik,Database of Religious History (DRH) [default],6
-263,Irish Catholicism,2000,2015,Europe,1,conn herriott,Database of Religious History (DRH) [default],0
-308,Neo-Assyrian Scholars,-900,-501,Southwest Asia,0,anne-caroline rendu loisel,Database of Religious History (DRH) [default],6
-355,Paul the Apostle,50,60,Europe,1,robyn walsh,Database of Religious History (DRH) [default],6
-358,16th-17th c. Gauḍīya Vaiṣṇava Tradition,1500,1699,South Asia,0,travis chilcott,Database of Religious History (DRH) [default],1
-361,Classical Greek Religion,-500,-300,Europe,0,source: osborne et al.,Database of Religious History (DRH) [default],2
-381,Sikhism: Guru Nanak to Guru Arjan,1469,1606,South Asia,0,toby braden johnson,Database of Religious History (DRH) [default],2
-383,Varkaris,1200,1700,South Asia,0,ravi khangai,Database of Religious History (DRH) [default],1
-390,Dasara,1610,2016,South Asia,0,caleb simmons,Database of Religious History (DRH) [default],0
-392,Sikhism: Guru Hargobind to Guru Gobind Singh,1606,1708,South Asia,0,toby braden johnson,Database of Religious History (DRH) [default],2
-395,International Society for Krishna Consciousness (ISKCON),1966,2016,Africa,0,aleksandar uskokov,Database of Religious History (DRH) [default],3
-400,Singaporean Mega-Churches,1980,2015,Southeast Asia,1,justin lane,Database of Religious History (DRH) [default],0
-416,Edinoverie,1800,1918,Europe,1,james white,Database of Religious History (DRH) [default],0
-420,Swaminarayan Sampraday,1800,2017,Africa,0,bhakti mamtora,Database of Religious History (DRH) [default],2
-424,Achaemenid Religion,-550,-330,Southwest Asia,0,amirardalan emami,Database of Religious History (DRH) [default],1
-439,Śaiva Magic,800,1500,South Asia,0,aaron michael ullrey,Database of Religious History (DRH) [default],3
-441,Worshipers of Śītalā,1690,2017,South Asia,0,jeremy hanes,Database of Religious History (DRH) [default],2
-442,Donatism,311,427,Africa,1,heather barkman,Database of Religious History (DRH) [default],4
-456,The Essenes,-165,75,Southwest Asia,1,carson bay,Database of Religious History (DRH) [default],5
-472,Karma Kagyu or Kamtsang Kagyu,1110,2017,South Asia,0,mriti gyana,Database of Religious History (DRH) [default],0
-476,Cham Bani,1000,2015,Southeast Asia,1,william noseworthy,Database of Religious History (DRH) [default],0
-483,Northern Irish Roman Catholics,2015,2016,Europe,1,samuel ward,Database of Religious History (DRH) [default],3
-484,Northern Irish Protestants,2015,2016,Europe,1,samuel ward,Database of Religious History (DRH) [default],2
-486,Church of Jesus Christ of Latter-day Saints (early),1830,1951,North America,1,kevin pepper,Database of Religious History (DRH) [default],0
-492,Roman Divination,-800,380,Europe,0,paul robertson,Database of Religious History (DRH) [default],0
-520,Cham Ahiér,1600,2015,Southeast Asia,0,william noseworthy,Database of Religious History (DRH) [default],0
-525,Church of Jesus Christ of Latter-day Saints (modern),1951,2018,Africa,1,kevin pepper,Database of Religious History (DRH) [default],0
-526,Hmong Christianity,1900,2018,Southeast Asia,1,seb rumsby,Database of Religious History (DRH) [default],0
-534,Roman Imperial Cult,-42,518,Europe,0,gretel rodríguez,Database of Religious History (DRH) [default],9
-562,Medieval Śrīvaiṣṇavism,1017,1445,South Asia,0,suganya anandakichenin,Database of Religious History (DRH) [default],1
-563,"Gaddi, a Hindu community of the Western Himalayas",1845,2018,South Asia,0,stephen christopher,Database of Religious History (DRH) [default],0
-564,Tribal Christianity (and allied castes) in the Himalayas,1950,2018,South Asia,1,stephen christopher,Database of Religious History (DRH) [default],0
-567,Gay and Lesbian Vaishnava Association (GALVA-108),2001,2024,Europe,0,stephen christopher,Database of Religious History (DRH) [default],0
-570,Supreme Master Ching Hai World Society,1986,2018,Southeast Asia,1,stephen christopher,Database of Religious History (DRH) [default],6
-592,Veerashaivas,1200,2018,South Asia,0,sushumna kannan,Database of Religious History (DRH) [default],0
-624,The Roshaniyya,1550,1640,South Asia,1,william sherman,Database of Religious History (DRH) [default],1
-632,Local Religion at Selinous,-650,-409,Europe,0,ryan johnson,Database of Religious History (DRH) [default],2
-633,Mādhva,1238,2018,South Asia,0,anusha rao,Database of Religious History (DRH) [default],4
-639,Chinese Esoteric Buddhism (Tang Tantrism),716,900,East Asia,0,xing wang,Database of Religious History (DRH) [default],4
-645,"Meo Muslim, Mev, Mewati Muslim",1100,2020,South Asia,1,reena kukreja,Database of Religious History (DRH) [default],3
-661,Congregation of Savigny,1113,1147,Europe,1,jacob doss,Database of Religious History (DRH) [default],0
-676,"The Order of the Holy Trinity for the Redemption of Captives, 1198-1500",1198,1500,Europe,1,hazel j. hunter blair,Database of Religious History (DRH) [default],1
-680,Gujarati Mata Worshipers,1850,2019,South Asia,0,darry dinnell,Database of Religious History (DRH) [default],1
-688,Darul Uloom Deoband,1866,2019,South Asia,1,quinn clark,Database of Religious History (DRH) [default],0
-690,Ahl-e-Sunnat wa Jamaat,1880,2019,South Asia,1,quinn clark,Database of Religious History (DRH) [default],0
-714,Tamil Śaiva Bhakti,550,850,South Asia,0,will sweetman,Database of Religious History (DRH) [default],0
-738,Ancient Egyptian,-3000,300,Africa,0,bethany simpson,Database of Religious History (DRH) [default],0
-771,Muscular Christianity,1762,2020,Europe,1,adam park,Database of Religious History (DRH) [default],0
-788,The Late Bronze Age City-State of Ugarit,-1500,-1200,Southwest Asia,0,shane m. thompson,Database of Religious History (DRH) [default],1
-839,19th century German Protestantism,1788,1914,Europe,1,ryan fitzgerald,Database of Religious History (DRH) [default],1
-842,American Evangelicalism,1730,2020,North America,1,andrew gardner,Database of Religious History (DRH) [default],0
-843,Bnay Qyāmā and Bnāt Qyāmā,300,900,Southwest Asia,1,jonathan warner,Database of Religious History (DRH) [default],0
-849,"""Gaiwiio Religion,"" ""Longhouse Religion,"" or ""The Way of Handsome Lake"" of the Seneca Tribe",1750,1850,North America,0,james waters,Database of Religious History (DRH) [default],0
-851,Sikhism in the United States,1899,2020,North America,0,tejpaul singh bainiwal,Database of Religious History (DRH) [default],1
-854,pre-Christian Irish,-400,900,Europe,0,ronald hicks,Database of Religious History (DRH) [default],2
-855,Middle-Class Migrant Muslims in the UAE,1900,2020,Southwest Asia,1,joud alkorani,Database of Religious History (DRH) [default],0
-857,Wesleyanism,1738,2020,Africa,1,tasi perkins,Database of Religious History (DRH) [default],0
-859,Valentinians,135,400,Europe,1,chance bonar,Database of Religious History (DRH) [default],0
-860,Kimpa Vita,1704,2020,Africa,1,sandry matondo,Database of Religious History (DRH) [default],0
-869,Sichuan Esoteric Buddhist Cult,855,1279,East Asia,0,yi liu,Database of Religious History (DRH) [default],4
-873,The Branch Davidians,1962,1993,North America,1,joanna smith,Database of Religious History (DRH) [default],0
-879,Free Methodist Church,1860,2020,Africa,1,steven lane,Database of Religious History (DRH) [default],0
-880,Egyptian Salafism (inluding North Africa and West Asia),1870,2015,Southwest Asia,1,nareman amin,Database of Religious History (DRH) [default],1
-883,Catholics in the People's Republic of China (PRC),1949,2020,Central Eurasia,1,john lindblom,Database of Religious History (DRH) [default],0
-884,Sub Saharan Africa Pentecostalism,1907,2022,Africa,1,azizou atte-oudeyi,Database of Religious History (DRH) [default],0
-885,Contemporary West African Vodun,1960,2022,Africa,0,azizou atte-oudeyi,Database of Religious History (DRH) [default],0
-886,Pushtimarg (The Path of Grace) in the UK and Gujarat,1990,2020,Europe,0,anishka gheewala lohiya,Database of Religious History (DRH) [default],0
-888,Céli Dé monks,780,900,Europe,1,exequiel monge allen,Database of Religious History (DRH) [default],0
-891,Peruvian Mormons,1956,2020,South America,1,jason palmer,Database of Religious History (DRH) [default],0
-892,Charismatic Renewal Movement in Christianity - Second Wave Pentecostalism,1960,2020,North America,1,nathan womack,Database of Religious History (DRH) [default],0
-894,Universal Fellowship of Metropolitan Community Churches,1968,2020,North America,1,william stell,Database of Religious History (DRH) [default],0
-896,Sannō Shintō,800,1571,East Asia,0,emanuela sala,Database of Religious History (DRH) [default],0
-899,Nahdlatul Ulama (NU),1926,2020,Southeast Asia,1,verena meyer,Database of Religious History (DRH) [default],1
-906,The Church of England,1963,2020,Europe,1,jamie franklin,Database of Religious History (DRH) [default],0
-910,Christian Base Community movement,1968,1998,North America,1,brendan jordan,Database of Religious History (DRH) [default],0
-914,Tariqa Shadhiliyya,1258,2020,Africa,1,john thibdeau,Database of Religious History (DRH) [default],0
-915,Protestantism welcoming People with Disabilities,2000,2020,North America,1,kevin vollrath,Database of Religious History (DRH) [default],0
-919,Catholicism in contemporary Croatia,1995,2020,Europe,1,miguel alcalde,Database of Religious History (DRH) [default],0
-921,Bhils,1700,2020,South Asia,1,maharshi vyas,Database of Religious History (DRH) [default],1
-925,Rabbinic Judaism (Babylonia),220,650,Southwest Asia,1,yoni nadiv,Database of Religious History (DRH) [default],0
-927,Zealots,0,74,Southwest Asia,1,m. john-patrick o’connor,Database of Religious History (DRH) [default],4
-931,The Society of Jesus (Jesuits) in Britain,1580,2020,Europe,1,katherine ajibade,Database of Religious History (DRH) [default],0
-933,Marcionites,144,1000,Europe,1,chance bonar,Database of Religious History (DRH) [default],0
-935,Nigerian Pentecostalism,1910,2020,Africa,1,naomi richman,Database of Religious History (DRH) [default],0
-937,Vestal Virgins,-800,394,Europe,0,juan dopico,Database of Religious History (DRH) [default],1
-941,Chan Buddhists in early Qing period,1600,1700,East Asia,0,nan ouyang,Database of Religious History (DRH) [default],9
-942,African Methodist Episcopal Church,1816,2020,Africa,1,mélena laudig,Database of Religious History (DRH) [default],0
-943,Moravian Missionaries in Nunatsiavut,1752,2020,North America,1,emma gilheany,Database of Religious History (DRH) [default],0
-944,Mohyla's Ukrainian Church,1620,1700,Europe,1,ievgeniia sakal,Database of Religious History (DRH) [default],7
-948,Christianity in Ephesus,120,300,Southwest Asia,1,travis proctor,Database of Religious History (DRH) [default],6
-950,The Religious Society of Friends,1652,2020,Africa,1,andrew taylor,Database of Religious History (DRH) [default],0
-953,Sachchai,1975,2020,South Asia,0,amar bk,Database of Religious History (DRH) [default],0
-958,Society of Jesus,1540,1773,Europe,1,thomas santa maria,Database of Religious History (DRH) [default],1
-961,Romanian Orthodox Church,1885,2020,Europe,1,giuseppe tateo,Database of Religious History (DRH) [default],0
-963,The Knights Templar,1119,1312,Europe,1,emma zürcher,Database of Religious History (DRH) [default],2
-965,Pachomian Monasticism,323,548,Africa,1,tola rodrick,Database of Religious History (DRH) [default],0
-966,"Naqshbandī Order, Naqshbandī Tarīqa, Naqshbandīyyah, Khwājagān,",1318,2020,Central Eurasia,1,adam tyson,Database of Religious History (DRH) [default],1
-968,"Anabaptist Mennonites in North America, 1683-2021",1683,2021,North America,1,sarah bixler,Database of Religious History (DRH) [default],0
-970,Cult of Isis (Mysteries of Isis),-323,500,Europe,0,juan dopico,Database of Religious History (DRH) [default],3
-971,Gāṇapatya,500,2020,South Asia,0,aditya bhattacharjee,Database of Religious History (DRH) [default],0
-972,Nestorian Christianity,431,1500,Southwest Asia,1,srecko koralija,Database of Religious History (DRH) [default],0
-973,The Sarna religion of the Oraons of Jharkhand,1845,2019,South Asia,0,meenakshi munda,Database of Religious History (DRH) [default],0
-974,"Greek Chalcedonian Christians, Nicaea",1204,1261,Southwest Asia,1,nikolas churik,Database of Religious History (DRH) [default],0
-975,Neo-Charismatic Movement - Third Wave Charismatic Movement,1980,2020,North America,1,nathan womack,Database of Religious History (DRH) [default],0
-976,Mising Community,1187,2019,South Asia,0,nimisha thakur,Database of Religious History (DRH) [default],3
-977,Chishti Sufis,1200,2020,South Asia,1,hallie swanson,Database of Religious History (DRH) [default],0
-978,Indonesian Catholicism,1500,2020,Southeast Asia,1,meghan rose donnelly,Database of Religious History (DRH) [default],1
-980,Pure Land Buddhist Schools in Early Medieval Japan,1175,1333,East Asia,0,kentaro ide,Database of Religious History (DRH) [default],0
-982,The Samaritans (Persian to early Roman periods),-499,100,Southwest Asia,1,sara boston,Database of Religious History (DRH) [default],6
-984,Calvinism (Early/Reformation),1520,1565,Europe,1,chelsea williams,Database of Religious History (DRH) [default],0
-987,"Parsis, Zoroastrians of India",1600,2020,South Asia,0,kerman daruwalla,Database of Religious History (DRH) [default],2
-988,Churches of Christ- United States,1832,2020,North America,1,mason lee,Database of Religious History (DRH) [default],1
-989,Opus Dei,1928,2020,Europe,1,margaret freddoso,Database of Religious History (DRH) [default],0
-993,Pontifex Maximus and Pontifices (Pontifical College),-712,380,Europe,0,juan dopico,Database of Religious History (DRH) [default],0
-994,"Monastic Communities of Lower Egypt: Nitria, Kellia, Scetis",330,470,Africa,1,tola rodrick,Database of Religious History (DRH) [default],0
-995,Tamil Neo-Saivism,1841,2020,South Asia,0,collin sibley,Database of Religious History (DRH) [default],1
-1004,Religion in Roman Ostia,-200,300,Europe,0,mark locicero,Database of Religious History (DRH) [default],3
-1012,Inhabitants of Medieval Kurgus,550,1500,Africa,1,loretta kilroe,Database of Religious History (DRH) [default],2
-1013,Estado da Índia Renegades in Deccan,1510,1640,South Asia,1,eduardo nogueira,Database of Religious History (DRH) [default],1
-1024,Universal Salvation Ritual,1200,1920,East Asia,0,jingyu liu,Database of Religious History (DRH) [default],3
-1028,German Pietists (Hasidei Ashkenaz),1100,1250,Europe,1,caroline gruenbaum,Database of Religious History (DRH) [default],7
-1037,Third Intermediate Period in Ancient Egypt,-1100,-650,Africa,0,john taylor,Database of Religious History (DRH) [default],8
-1038,Sino-Muslims in Qing China,1644,1911,East Asia,1,shaodan zhang,Database of Religious History (DRH) [default],0
-1041,Korean Catholicism,1600,2021,East Asia,1,franklin rausch,Database of Religious History (DRH) [default],0
-1043,Islam in Aceh,1500,2020,Southeast Asia,1,joshua gedacht,Database of Religious History (DRH) [default],7
-1044,Han Imperial Cult under Emperor Wu,-141,-87,East Asia,0,rebecca robinson,Database of Religious History (DRH) [default],2
-1051,Religion at Tell el-Dab'a (ancient Avaris) in Ancient Egypt,-1960,-1550,Africa,0,uros matic,Database of Religious History (DRH) [default],3
-1069,Religion at Deir el-Medina,-1504,-1069,Africa,0,iria souto,Database of Religious History (DRH) [default],3
-1076,Inquisitors of Goa's Santo Ofício,1560,1773,South Asia,1,eduardo nogueira,Database of Religious History (DRH) [default],3
-1087,The Bogomils,969,1400,Europe,1,ian randall,Database of Religious History (DRH) [default],6
-1108,Early Christianity and Monasticism in Egypt,0,600,Southwest Asia,1,tim vivian,Database of Religious History (DRH) [default],5
-1127,Anglican Church of Korea,1890,2021,East Asia,1,sean kim,Database of Religious History (DRH) [default],0
-1129,Ancient Thessalians,-700,476,Europe,0,gino canlas,Database of Religious History (DRH) [default],1
-1140,Early Medieval Confucianism,220,589,East Asia,0,keith knapp,Database of Religious History (DRH) [default],0
-1149,Christianity in Tang China,618,906,East Asia,1,dingjian xie,Database of Religious History (DRH) [default],3
-1172,Twofold Mystery (Chongxuan 重玄),500,700,East Asia,0,friederike assandri,Database of Religious History (DRH) [default],1
-1178,Modern Mystery School (MMS),1997,2021,South America,0,stephen christopher,Database of Religious History (DRH) [default],1
-1180,Batak Traditional Religions,1600,2020,Southeast Asia,0,william noseworthy,Database of Religious History (DRH) [default],0
-1192,Kaharingan,1945,2021,Southeast Asia,0,william noseworthy,Database of Religious History (DRH) [default],2
-1218,Yiguan Dao/I-Kuan Tao 一貫道,1870,2021,East Asia,0,yong chen,Database of Religious History (DRH) [default],2
-1229,Three Self Patriotic Movement (TSPM),1950,2021,Central Eurasia,1,mark mcleister,Database of Religious History (DRH) [default],1
-1241,Taiping 太平 Movement,1837,1866,East Asia,1,p. richard bohr,Database of Religious History (DRH) [default],4
-1247,Exovedate,1885,1885,North America,1,patrick miller,Database of Religious History (DRH) [default],0
-1248,Religion in the Old Assyrian Period,-1972,-1718,Southwest Asia,0,trey nation,Database of Religious History (DRH) [default],3
-1258,Religion in Judah,-1000,-586,Southwest Asia,1,kurtis peters,Database of Religious History (DRH) [default],5
-1259,"The LuWang School, the School of Lu Xiangshan and Wang Yangming",1200,1900,Central Eurasia,0,johanna liden,Database of Religious History (DRH) [default],7
-1293,The Zapotec or Ben 'Zaa (The Cloud People),-2000,2022,North America,0,marijke stoll,Database of Religious History (DRH) [default],2
-1295,Donatism,311,600,Africa,1,jesse hoover,Database of Religious History (DRH) [default],3
-1300,"Enlace de Agentes de Pastoral Indígena (EAPI, Network of Indigenous Ministry Agents)",1990,2022,North America,1,eben levey,Database of Religious History (DRH) [default],1
-1307,Southern Baptists,1845,2022,North America,1,nathaniel a. moats,Database of Religious History (DRH) [default],3
-1308,Jews and Jewish-Sympathizers in South Arabia,275,530,Southwest Asia,1,valentina a. grasso,Database of Religious History (DRH) [default],3
-1309,Circumcellions,315,500,Africa,1,chance bonar,Database of Religious History (DRH) [default],3
-1311,Jehovah's Witnesses,1870,2022,North America,1,joanna smith,Database of Religious History (DRH) [default],0
-1321,Mourides (Muridiyya),1853,2022,Africa,1,tasi perkins,Database of Religious History (DRH) [default],0
-1322,Pagans under the Emperor Julian,361,363,Europe,0,jeremy swist,Database of Religious History (DRH) [default],0
-1333,Cult of Thecla,150,600,Europe,1,ryan fitzgerald,Database of Religious History (DRH) [default],0
-1334,No-debt Movement in US Evangelicalism,1980,2022,North America,1,nathan womack,Database of Religious History (DRH) [default],0
-1335,Congregation of the Oratory,1575,1700,Europe,1,thomas santa maria,Database of Religious History (DRH) [default],0
-1341,Muslim Students Association of the United States and Canada,1960,2022,North America,1,sherafgan tareen,Database of Religious History (DRH) [default],0
-1348,Disability-focused Christianity for Palestinians,2012,2022,Southwest Asia,1,kevin vollrath,Database of Religious History (DRH) [default],0
-1352,Śākadvīpīya Brāhmaṇas,2,21,South Asia,0,martina palladino,Database of Religious History (DRH) [default],0
-1357,Encratites,100,400,Southwest Asia,1,naiara leão,Database of Religious History (DRH) [default],6
-1371,Twelver Shi'ism in post-revolutionary Iran,1979,2022,Southwest Asia,1,hasan doagoo,Database of Religious History (DRH) [default],0
-1374,The Reformed Church (Early Orthodoxy),1560,1620,Europe,1,wesley viner,Database of Religious History (DRH) [default],0
-1419,Ancient Egyptian Religion in the Early 18th Dynasty,-1550,-1425,Africa,0,lisa sartini,Database of Religious History (DRH) [default],6
-1426,Early Missionary Christianity in China,1580,1740,East Asia,1,hui-hung chen,Database of Religious History (DRH) [default],2
-1466,Islamic modernists,1800,1980,Africa,1,julian weideman,Database of Religious History (DRH) [default],6
-1517,Tunisian Women's Associations,1936,1962,Africa,1,tatiana hernández-justo,Database of Religious History (DRH) [default],5
-1522,Tijaniyya Tariqa الطريقة التجانية,1781,2022,Africa,1,ali makhlabi,Database of Religious History (DRH) [default],8
-1535,الجمعية الخيرية الإسلامية بمدينة سوق الأربعاء The Islamic Benevolent Society in Souk-el-Arba,1921,1956,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-1544,Ukrainian Greek Catholic Church,1596,2022,Europe,1,kathryn david,Database of Religious History (DRH) [default],0
-1555,Al-Ahbash الأحباش,1970,2022,Southwest Asia,1,ali makhlabi,Database of Religious History (DRH) [default],0
-1570,Tamil Muslims,1900,2024,South Asia,1,harini kumar,Database of Religious History (DRH) [default],0
-1574,Household religion at Ur,-2000,-1800,Southwest Asia,0,frances pinnock,Database of Religious History (DRH) [default],2
-1582,Cult of Bona Dea,-300,500,Europe,0,juan dopico,Database of Religious History (DRH) [default],3
-1607,Zaydism and the state in Yemen,897,1700,Southwest Asia,1,ekaterina pukhovaia,Database of Religious History (DRH) [default],2
-1653,Visigothic Homoian Christianity,341,589,Europe,1,cédrik michel,Database of Religious History (DRH) [default],8
-1654,Le Parti du Mouvement de La Nahda حزب حركة النهضة,1981,2023,Africa,1,ali makhlabi,Database of Religious History (DRH) [default],0
-1677,Royal Hittite Religion,-1650,-1180,Southwest Asia,0,tayfun bilgin,Database of Religious History (DRH) [default],5
-1689,The Isma'ilis in the Ottoman Empire,1516,1919,Southwest Asia,1,amaan merali,Database of Religious History (DRH) [default],1
-1697,Stylite Monks,450,1450,Europe,1,elizabeth zanghi,Database of Religious History (DRH) [default],1
-1701,The Premonstratensian Order in the Middle Ages,1120,2023,Europe,1,yvonne seale,Database of Religious History (DRH) [default],1
-1708,الإباضية  Al-Ibadia,708,2023,Southwest Asia,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-1709,Almohads (al-Muwaḥḥidūn),1115,1269,Africa,1,daniel watling,Database of Religious History (DRH) [default],0
-1737,الإمامية Al-Imamia,661,2023,Southwest Asia,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-1741,Methodism in Zimbabwe or Methodist Church in Zimbabwe,1891,2023,Africa,1,peter masvotore,Database of Religious History (DRH) [default],0
-1759,الطريقة الشاذلية = Attarika Achadoulia,1195,2023,Africa,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-1774,إباضية جزيرة جربة Ibadis of Jerba,1557,1864,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-1776,الطريقة القادرية في البلاد التونسية The Qadiriyya Order in Tunisia,1881,1939,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-1777,الطريقة التّيجانية بالبلاد التونسية The Tijaniyya Order in Tunisia,1881,1939,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],1
-1779,المذهب المالكي بالبلاد التونسية The Maliki school in Tunisia,1956,2023,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],1
-1780,الطريقة الشاذلية في تونس The Shadhiliyya Order in Tunisia,1881,1939,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-1791,"الطريقة القادرية في بغداد: فترة التأسيس ق12 Attarika Al Qadiria à Bagdad: la période fondatrice, le XIIe siècle",1100,1200,Southwest Asia,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-1808,'yan Taru (Women Cadre of the Nana Asma'u),1793,1864,Africa,1,jabir musa,Database of Religious History (DRH) [default],1
-1820,"Cherubim and Seraphim Church Unification, Campus Fellowship",1980,2019,Africa,1,oluwasegun aluko,Database of Religious History (DRH) [default],0
-1829,Cherubim and Seraphim Unification Church of Nigeria (C&SUCN),1986,2019,Africa,1,oluwasegun aluko,Database of Religious History (DRH) [default],0
-1835,"The Cherubim and Seraphim Church of Zion, Ugbonla",1948,2023,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1869,IFA RELIGIOUS GROUP IN ILE- IFE,1930,2015,Africa,0,olusegun oladosu,Personal Expertise,0
-1872,"The Holy Apostles Community, Ayetoro",1947,2023,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1897,"The Episcopal Church of Cherubim and Seraphim, Zion Pepe",1951,2023,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1903,The 'Abbāsids,750,1258,Southwest Asia,1,sara ann knutson,Database of Religious History (DRH) [default],4
-1904,الطريقة القادرية في تونس القرن  19 و20   =  L'ordre Qadiri en Tunisie aux XIXe et XXe siècles,1800,2000,Africa,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-1908,"Buddhist Traders in the Chinese Quarter in Hakata, Japan",1100,1300,East Asia,0,yiwen li,Database of Religious History (DRH) [default],0
-1928,(The gathering of the Messenger of God does not falter)وجمع رسول الله لا يتشعث,1793,1864,Africa,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-1940,"The Holy Apostles Community, Ori-Oke Iwamimo",1950,2023,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1943,Cult of Gauchito Gil,1990,2020,South America,1,ana inés aldazabal,Database of Religious History (DRH) [default],6
-1958,The Apostolic Faith Mission in Zimbabwe,1915,2018,Africa,1,terence mupangwa,Database of Religious History (DRH) [default],2
-1961,"Grace Covenant Centre, Ado-Ekiti",1990,2023,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1966,Cherubim & Seraphim Movement Church (Worldwide) Ayo Ni O,1972,2023,Africa,1,samuel okanlawon,Database of Religious History (DRH) [default],0
-1972,Shepherding Movement,1970,2000,North America,1,nathan womack,Database of Religious History (DRH) [default],0
-1974,"Chapel of Grace, Ile-Ife",1989,2023,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1993,Ancient Boeotians,-600,400,Europe,0,thomas alexander husøy,Database of Religious History (DRH) [default],2
-1994,Nigeria Fellowship of Evangelical Students (NIFES),1968,2023,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-2000,"The Community Church of Apostles Nigeria and Oversea (COCANO), Ajegunle",1933,2023,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-2003,Nigerian Baptist Convention,1914,2023,Africa,1,oyeyemi oyekan,Database of Religious History (DRH) [default],0
-2006,New Life for All Nations Ministries,1972,2023,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-2009,Ancient Arcadians,-800,300,Europe,0,thomas alexander husøy,Database of Religious History (DRH) [default],0
-2011,Scripture Union Nigeria,1885,2023,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-2016,الدولة الفاطمية Fatimid Dynasty,909,1171,Southwest Asia,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2021,The United Missionary Church of Africa,1905,2023,Africa,1,olusegun olawoyin,Database of Religious History (DRH) [default],0
-2023,الدولة الزيرية Zirid Dynasty,971,1152,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2027,Hizb-ut-Tahrir,1953,2023,Europe,1,michele benazzo,Database of Religious History (DRH) [default],6
-2031,الدولة الأغلبية The Aghlabid Dynasty,800,909,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2051,Tibeto-Vietnamese Đạo Mẫu,2022,2024,Southeast Asia,0,stephen christopher,Database of Religious History (DRH) [default],0
-2052,Christ Way Ministries International,1992,2023,Africa,1,enoch gbadegesin,Database of Religious History (DRH) [default],2
-2054,Christ Apostolic Church,1918,2023,Africa,1,michael akande,Database of Religious History (DRH) [default],2
-2061,OYA RELIGIOUS GROUP IN OYO,1800,1900,Africa,0,olusegun oladosu,Personal Expertise,0
-2069,L'ordre Soufi Qasimite Hadfite الطريقة الصوفية القاسميّة الهادفية,1969,2022,Africa,1,barhoumi romdhane,Database of Religious History (DRH) [default],0
-2070,Overcomers Evangelical Mission International (Ori-Oke Asegun),2003,2018,Africa,1,oluwasegun aluko,Database of Religious History (DRH) [default],0
-2084,MAITATSINE: NIGERIA'S BLOODY RELIGIOUS TERRORIST MOVEMENT,1980,1985,Africa,1,jabir musa,Database of Religious History (DRH) [default],5
-2089,L'ordre Soufit karkariya en Tunisie الطريقة الكركرية في تونس,1974,2023,Africa,1,barhoumi romdhane,Database of Religious History (DRH) [default],0
-2104,الطريقة التجانية في تونس ق18-ق19 ATARIKA TJENIA FI TOUNES  XVIII-XIXème siècle,1700,1900,Africa,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2111,Tsinburbura Traditional Religion,700,1463,Africa,0,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2114,Tijaniyyah Sufi Movement in North-Western Nigeria,1837,1990,Africa,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2116,Qadiriyyah Movement in the Sokoto Caliphate.,1804,1923,Africa,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2122,Jama'at Izalat al-Bid'ah wa Iqamat al-Sunnah (JIBWIS),1978,2008,Africa,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2126,Nasrul-lahi-li Fathi Society of Nigeria (NASFAT),1984,2023,Africa,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2133,ANSAR-UD-DEEN SOCIETY OF NIGERIA,1923,2000,Africa,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2138,الجماعة الأحمدية الإسلامية في نيجيريا,1916,2024,Africa,1,jabir musa,Database of Religious History (DRH) [default],0
-2139,Shi'a Group in Nigeria,1980,2020,Africa,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2141,(Ahl al-Sunnah Group for Preaching and Jihad)جماعة أهل السنة للدعوة والجهاد,2002,2022,Africa,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2147,الدولة الحفصية Hafsid Dynasty,1229,1574,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2148,الدولة الحسينية The Husaynid Dynasty,1705,1957,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2149,Judaism in Byzantium,330,1453,Europe,1,ethan schmidt,Database of Religious History (DRH) [default],3
-2157,Blue Light Evangelicals in the Late Eighteenth-Century Royal Navy,1775,1815,North America,1,bethany henderson,Database of Religious History (DRH) [default],0
-2178,Aladura Christianity in Nigeria,1918,2023,Africa,1,oluwasegun aluko,Database of Religious History (DRH) [default],0
-2180,Cao Đài,1921,2024,North America,0,william noseworthy,Database of Religious History (DRH) [default],0
-2194,The Redeemed Christian Church of God,1952,2023,Africa,1,olusegun olawoyin,Database of Religious History (DRH) [default],0
-2209,The Church of Nigeria Anglican Communion,1842,2024,Africa,1,peter adelaja oyebanjo,Database of Religious History (DRH) [default],2
-2210,Living Faith Church Worldwide,1981,2024,Africa,1,enoch gbadegesin,Database of Religious History (DRH) [default],0
-2220,Ansar-ud-deen Society of Nigeria,1923,2023,Africa,1,abdul mumin alawiye,Database of Religious History (DRH) [default],4
-2228,Church of God Mission,1972,2024,Africa,1,oyeyemi oyekan,Database of Religious History (DRH) [default],0
-2232,"Lollards, Lollard, the Lollard movement, Lollardism,  Lollardy, Wycliffites",1350,1500,Europe,1,john gallagher,Database of Religious History (DRH) [default],5
-2233,The Way of Former Heaven (Xiantiandao 先天道),1734,2024,East Asia,0,nikolas broy,Database of Religious History (DRH) [default],3
-2238,XX ــــــــ    ـق  XVIII   الطريقة التجانية في الجزائر :ق,1700,2000,Africa,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2240,"Inka and non-Inka groups in Cusco, Peru",900,1532,South America,0,julia earle,Database of Religious History (DRH) [default],9
-2241,The Cult of Cybele and Attis,-750,400,Europe,0,juan dopico,Database of Religious History (DRH) [default],2
-2243,Hui People,700,2024,Central Eurasia,1,jonathan ouellet,Database of Religious History (DRH) [default],1
-2245,صقلية الإسلامية Islamic Sicily,652,1240,Europe,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2246,المذهب الحنفي بالبلاد التونسية The Hanafi school in Tunisia,819,1957,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2247,الفتح العربي الإسلامي لشمال إفريقيا The Arab-Islamic Conquest of North Africa,647,712,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2248,الدولة المرادية في تونس The Muradid Dynasty in Tunisia,1631,1702,Africa,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2255,Dongxiang,1340,2024,Central Eurasia,1,jonathan ouellet,Database of Religious History (DRH) [default],0
-2256,الطريقة الرحمانية في الجزائر  ق18-ق20,1700,2000,Africa,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2264,Puritans,1560,1720,Europe,1,bethany henderson,Database of Religious History (DRH) [default],0
-2271,The Gideons International in Ngeria,1964,2024,Africa,1,abimbola adesoji,Personal Expertise,0
-2274,Ìjọ Àdìmúlà (An Institutionalised Indigenous Religious Movement in Yorubaland,1920,2023,Africa,0,ebenezer elesemoyo,Database of Religious History (DRH) [default],0
-2278,الطريقة القادرية البودشيشية في المغرب الأقصى,1700,2024,Africa,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2279,The Ndau people of Chimanimani area in Zimbabwe,1890,2024,Africa,0,terence mupangwa,Personal Expertise,1
-2290,الطريقة القادرية في مصر ق13م-ق21م,1200,2024,Africa,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2297,Waldensians (Waldenses),1173,1699,Europe,1,bethany henderson,Database of Religious History (DRH) [default],1
-2299,الحشاشين  ق11-ق13   =   Assassins   XI-XIII,1100,1300,Southwest Asia,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2308,الفتح العربي الإسلامي للأندلس The Arab-Islamic Conquest of the Iberian Peninsula,711,726,Europe,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2309,الدولة الأموية بالأندلس The Umayyad Dynasty in the Iberian Peninsula,756,1031,Europe,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2312,The philosophical system of 'Ubuntu' in Southern Africa,-1800,2024,Africa,0,peter masvotore,Database of Religious History (DRH) [default],0
-2313,Dungan people,600,2024,Central Eurasia,1,jonathan ouellet,Database of Religious History (DRH) [default],0
-2322,الدّولة الأمويّة في المشرق  بين662 م و750م (The Umayyad State in the Mashriq from 662 to 750),661,750,Southwest Asia,1,bou ali malika,Database of Religious History (DRH) [default],0
-2324,"Justice and Development Party (PJD), Morocco",1970,2024,Africa,1,ian vandermeulen,Database of Religious History (DRH) [default],9
-2327,ỌBÀTÁLA RELIGIOUS GROUP AMONG THE YORUBA OF ILÉ-IFẸ̀,1900,2024,Africa,0,ebenezer elesemoyo,Database of Religious History (DRH) [default],0
-2328,Church of Almighty God (Quannengshen jiaohui 全能神教會) / Eastern Lightning (Dongfang shandian 東方閃電),1991,2024,East Asia,1,nikolas broy,Database of Religious History (DRH) [default],4
-2329,Hòa Hảo,1937,2024,Southeast Asia,0,nhung lu rots,Database of Religious History (DRH) [default],2
-2330,Evangelical Church Winning All,1893,2024,Africa,1,oyeyemi oyekan,Database of Religious History (DRH) [default],0
-2331,الدولة العباسيبّة في المشرق  من 750 م الى 1517 م (The Abbasid State in the Mashriq from 750 to 1517),750,1517,Southwest Asia,1,bou ali malika,Database of Religious History (DRH) [default],1
-2335,The Seventh-day Adventist Church in Nigeria,1914,2024,Africa,1,olabode omotosho,Database of Religious History (DRH) [default],0
-2339,Yorùbá Traditional Religion,1100,2024,Africa,0,oyeyemi oyekan,Database of Religious History (DRH) [default],0
-2346,Igbo Traditional Religion,1800,2024,Africa,0,eze ekenedirichukwu,Database of Religious History (DRH) [default],1
-2348,Ancient Israelite Religion (Iron Age),-1200,-500,Southwest Asia,1,matthew saunders,Database of Religious History (DRH) [default],7
-2349,Methodism (Wesleyanism),1738,2024,Africa,1,bethany henderson,Database of Religious History (DRH) [default],0
-2362,الدّولة السلجوقيّة(1037 م - 1194م),1037,1194,Southwest Asia,1,bou ali malika,Database of Religious History (DRH) [default],0
-2363,"L'ordre Soufi Tunisien ""al-Hasaniyya"" الطريقة الحسنية التونسية",1940,2024,Africa,1,ali makhlabi,Database of Religious History (DRH) [default],0
-2365,Moriscos,1502,1614,Africa,1,bethany henderson,Database of Religious History (DRH) [default],0
-2366,Islam in Hausaland,1500,2024,Africa,1,abdul mumin alawiye,Database of Religious History (DRH) [default],0
-2369,Le Mouvement Sanussiyya الحركة السنوسيّة,1787,1977,Africa,1,ali makhlabi,Database of Religious History (DRH) [default],0
-2373,"The London Missionary Society in British Guiana, 1800-1824",1800,1824,South America,1,janet mills,Database of Religious History (DRH) [default],3
-2375,"Quakers in Barbados, 1655-1780",1655,1780,North America,1,janet mills,Database of Religious History (DRH) [default],2
-2376,"Baptists in Jamaica, 1780-1832",1780,1832,North America,1,janet mills,Database of Religious History (DRH) [default],2
-2419,Ecumenical Patriarchate,330,2024,Southwest Asia,1,theodoros tzanatos,Database of Religious History (DRH) [default],4
-2420,Evangelistria of Kipseli Arta,1690,2024,Europe,1,theodoros tzanatos,Database of Religious History (DRH) [default],3
-2429,Vyliza Monastery,1676,2024,Europe,1,theodoros tzanatos,Database of Religious History (DRH) [default],1
-2433,Hellenistic Religion in the Seleucid Empire,-312,-64,Southwest Asia,0,eduardo garcía-molina,Database of Religious History (DRH) [default],4
-2445,Priesthoods in Ptolemaic Thebes (Luxor),-400,-30,Africa,0,lauren dogaer,Database of Religious History (DRH) [default],6
-2451,Ethiopian Orthodox Tewahedo Church,328,2024,Africa,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-2464,Philippine Catholicism,1898,1946,Southeast Asia,1,dezarie aragon,Database of Religious History (DRH) [default],3
-2482,Kala-Kato (Qur'anists),1980,2000,Africa,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2483,Malanda Ma Croix Koma,1964,1971,Africa,1,sandry matondo,Personal Expertise,4
-2490,Wu Zetian's State Buddhism,660,705,Central Eurasia,0,weiyu lin,Database of Religious History (DRH) [default],6
-2518,Mauritius,2019,2025,Africa,1,nachita rosun,Database of Religious History (DRH) [default],2
-2548,Turkana religious practices,1800,2025,Africa,0,mary ngikadelio longor,Database of Religious History (DRH) [default],7
-2567,Zahiriyyah [in the Iberian Peninsula],900,1400,Africa,1,saqib h. khateeb,Database of Religious History (DRH) [default],1
-2614,فيضة (An Overflow of Spiritual Grace),1960,2025,Africa,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
+entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
+174,group,Matthew-James-Didache Movement,50,160,1,vojtech kase
+176,group,Qumran Movement,-150,68,1,jutta jokiranta
+182,group,Pauline Christianity,48,56,1,anders petersen
+196,group,Pauline Christianity (ca. 45-60 CE),45,60,1,fred tappenden
+211,group,Amarna Religion,-1350,-1320,0,thomas schneider
+224,group,Old Norse Fornsed,600,1100,0,neil price
+230,group,Religion in Mesopotamia,-3300,-539,0,karen sonik
+263,group,Irish Catholicism,2000,2015,1,conn herriott
+308,group,Neo-Assyrian Scholars,-900,-501,0,anne-caroline rendu loisel
+355,group,Paul the Apostle,50,60,1,robyn walsh
+358,group,16th-17th c. Gauḍīya Vaiṣṇava Tradition,1500,1699,0,travis chilcott
+361,group,Classical Greek Religion,-500,-300,0,source: osborne et al.
+381,group,Sikhism: Guru Nanak to Guru Arjan,1469,1606,0,toby braden johnson
+383,group,Varkaris,1200,1700,0,ravi khangai
+390,group,Dasara,1610,2016,0,caleb simmons
+392,group,Sikhism: Guru Hargobind to Guru Gobind Singh,1606,1708,0,toby braden johnson
+395,group,International Society for Krishna Consciousness (ISKCON),1966,2016,0,aleksandar uskokov
+400,group,Singaporean Mega-Churches,1980,2015,1,justin lane
+416,group,Edinoverie,1800,1918,1,james white
+420,group,Swaminarayan Sampraday,1800,2017,0,bhakti mamtora
+424,group,Achaemenid Religion,-550,-330,0,amirardalan emami
+439,group,Śaiva Magic,800,1500,0,aaron michael ullrey
+441,group,Worshipers of Śītalā,1690,2017,0,jeremy hanes
+442,group,Donatism,311,427,1,heather barkman
+456,group,The Essenes,-165,75,1,carson bay
+472,group,Karma Kagyu or Kamtsang Kagyu,1110,2017,0,mriti gyana
+476,group,Cham Bani,1000,2015,1,william noseworthy
+483,group,Northern Irish Roman Catholics,2015,2016,1,samuel ward
+484,group,Northern Irish Protestants,2015,2016,1,samuel ward
+486,group,Church of Jesus Christ of Latter-day Saints (early),1830,1951,1,kevin pepper
+492,group,Roman Divination,-800,380,0,paul robertson
+520,group,Cham Ahiér,1600,2015,0,william noseworthy
+525,group,Church of Jesus Christ of Latter-day Saints (modern),1951,2018,1,kevin pepper
+526,group,Hmong Christianity,1900,2018,1,seb rumsby
+534,group,Roman Imperial Cult,-42,518,0,gretel rodríguez
+562,group,Medieval Śrīvaiṣṇavism,1017,1445,0,suganya anandakichenin
+563,group,"Gaddi, a Hindu community of the Western Himalayas",1845,2018,0,stephen christopher
+564,group,Tribal Christianity (and allied castes) in the Himalayas,1950,2018,1,stephen christopher
+567,group,Gay and Lesbian Vaishnava Association (GALVA-108),2001,2024,0,stephen christopher
+570,group,Supreme Master Ching Hai World Society,1986,2018,1,stephen christopher
+592,group,Veerashaivas,1200,2018,0,sushumna kannan
+624,group,The Roshaniyya,1550,1640,1,william sherman
+632,group,Local Religion at Selinous,-650,-409,0,ryan johnson
+633,group,Mādhva,1238,2018,0,anusha rao
+639,group,Chinese Esoteric Buddhism (Tang Tantrism),716,900,0,xing wang
+645,group,"Meo Muslim, Mev, Mewati Muslim",1100,2020,1,reena kukreja
+661,group,Congregation of Savigny,1113,1147,1,jacob doss
+676,group,"The Order of the Holy Trinity for the Redemption of Captives, 1198-1500",1198,1500,1,hazel j. hunter blair
+680,group,Gujarati Mata Worshipers,1850,2019,0,darry dinnell
+688,group,Darul Uloom Deoband,1866,2019,1,quinn clark
+690,group,Ahl-e-Sunnat wa Jamaat,1880,2019,1,quinn clark
+714,group,Tamil Śaiva Bhakti,550,850,0,will sweetman
+738,group,Ancient Egyptian,-3000,300,0,bethany simpson
+771,group,Muscular Christianity,1762,2020,1,adam park
+788,group,The Late Bronze Age City-State of Ugarit,-1500,-1200,0,shane m. thompson
+839,group,19th century German Protestantism,1788,1914,1,ryan fitzgerald
+842,group,American Evangelicalism,1730,2020,1,andrew gardner
+843,group,Bnay Qyāmā and Bnāt Qyāmā,300,900,1,jonathan warner
+849,group,"""Gaiwiio Religion,"" ""Longhouse Religion,"" or ""The Way of Handsome Lake"" of the Seneca Tribe",1750,1850,0,james waters
+851,group,Sikhism in the United States,1899,2020,0,tejpaul singh bainiwal
+854,group,pre-Christian Irish,-400,900,0,ronald hicks
+855,group,Middle-Class Migrant Muslims in the UAE,1900,2020,1,joud alkorani
+857,group,Wesleyanism,1738,2020,1,tasi perkins
+859,group,Valentinians,135,400,1,chance bonar
+860,group,Kimpa Vita,1704,2020,1,sandry matondo
+869,group,Sichuan Esoteric Buddhist Cult,855,1279,0,yi liu
+873,group,The Branch Davidians,1962,1993,1,joanna smith
+879,group,Free Methodist Church,1860,2020,1,steven lane
+880,group,Egyptian Salafism (inluding North Africa and West Asia),1870,2015,1,nareman amin
+883,group,Catholics in the People's Republic of China (PRC),1949,2020,1,john lindblom
+884,group,Sub Saharan Africa Pentecostalism,1907,2022,1,azizou atte-oudeyi
+885,group,Contemporary West African Vodun,1960,2022,0,azizou atte-oudeyi
+886,group,Pushtimarg (The Path of Grace) in the UK and Gujarat,1990,2020,0,anishka gheewala lohiya
+888,group,Céli Dé monks,780,900,1,exequiel monge allen
+891,group,Peruvian Mormons,1956,2020,1,jason palmer
+892,group,Charismatic Renewal Movement in Christianity - Second Wave Pentecostalism,1960,2020,1,nathan womack
+894,group,Universal Fellowship of Metropolitan Community Churches,1968,2020,1,william stell
+896,group,Sannō Shintō,800,1571,0,emanuela sala
+899,group,Nahdlatul Ulama (NU),1926,2020,1,verena meyer
+906,group,The Church of England,1963,2020,1,jamie franklin
+910,group,Christian Base Community movement,1968,1998,1,brendan jordan
+914,group,Tariqa Shadhiliyya,1258,2020,1,john thibdeau
+915,group,Protestantism welcoming People with Disabilities,2000,2020,1,kevin vollrath
+919,group,Catholicism in contemporary Croatia,1995,2020,1,miguel alcalde
+921,group,Bhils,1700,2020,1,maharshi vyas
+925,group,Rabbinic Judaism (Babylonia),220,650,1,yoni nadiv
+927,group,Zealots,0,74,1,m. john-patrick o’connor
+931,group,The Society of Jesus (Jesuits) in Britain,1580,2020,1,katherine ajibade
+933,group,Marcionites,144,1000,1,chance bonar
+935,group,Nigerian Pentecostalism,1910,2020,1,naomi richman
+937,group,Vestal Virgins,-800,394,0,juan dopico
+941,group,Chan Buddhists in early Qing period,1600,1700,0,nan ouyang
+942,group,African Methodist Episcopal Church,1816,2020,1,mélena laudig
+943,group,Moravian Missionaries in Nunatsiavut,1752,2020,1,emma gilheany
+944,group,Mohyla's Ukrainian Church,1620,1700,1,ievgeniia sakal
+948,group,Christianity in Ephesus,120,300,1,travis proctor
+950,group,The Religious Society of Friends,1652,2020,1,andrew taylor
+953,group,Sachchai,1975,2020,0,amar bk
+958,group,Society of Jesus,1540,1773,1,thomas santa maria
+961,group,Romanian Orthodox Church,1885,2020,1,giuseppe tateo
+963,group,The Knights Templar,1119,1312,1,emma zürcher
+965,group,Pachomian Monasticism,323,548,1,tola rodrick
+966,group,"Naqshbandī Order, Naqshbandī Tarīqa, Naqshbandīyyah, Khwājagān,",1318,2020,1,adam tyson
+968,group,"Anabaptist Mennonites in North America, 1683-2021",1683,2021,1,sarah bixler
+970,group,Cult of Isis (Mysteries of Isis),-323,500,0,juan dopico
+971,group,Gāṇapatya,500,2020,0,aditya bhattacharjee
+972,group,Nestorian Christianity,431,1500,1,srecko koralija
+973,group,The Sarna religion of the Oraons of Jharkhand,1845,2019,0,meenakshi munda
+974,group,"Greek Chalcedonian Christians, Nicaea",1204,1261,1,nikolas churik
+975,group,Neo-Charismatic Movement - Third Wave Charismatic Movement,1980,2020,1,nathan womack
+976,group,Mising Community,1187,2019,0,nimisha thakur
+977,group,Chishti Sufis,1200,2020,1,hallie swanson
+978,group,Indonesian Catholicism,1500,2020,1,meghan rose donnelly
+980,group,Pure Land Buddhist Schools in Early Medieval Japan,1175,1333,0,kentaro ide
+982,group,The Samaritans (Persian to early Roman periods),-499,100,1,sara boston
+984,group,Calvinism (Early/Reformation),1520,1565,1,chelsea williams
+987,group,"Parsis, Zoroastrians of India",1600,2020,0,kerman daruwalla
+988,group,Churches of Christ- United States,1832,2020,1,mason lee
+989,group,Opus Dei,1928,2020,1,margaret freddoso
+993,group,Pontifex Maximus and Pontifices (Pontifical College),-712,380,0,juan dopico
+994,group,"Monastic Communities of Lower Egypt: Nitria, Kellia, Scetis",330,470,1,tola rodrick
+995,group,Tamil Neo-Saivism,1841,2020,0,collin sibley
+1004,group,Religion in Roman Ostia,-200,300,0,mark locicero
+1012,group,Inhabitants of Medieval Kurgus,550,1500,1,loretta kilroe
+1013,group,Estado da Índia Renegades in Deccan,1510,1640,1,eduardo nogueira
+1024,group,Universal Salvation Ritual,1200,1920,0,jingyu liu
+1028,group,German Pietists (Hasidei Ashkenaz),1100,1250,1,caroline gruenbaum
+1037,group,Third Intermediate Period in Ancient Egypt,-1100,-650,0,john taylor
+1038,group,Sino-Muslims in Qing China,1644,1911,1,shaodan zhang
+1041,group,Korean Catholicism,1600,2021,1,franklin rausch
+1043,group,Islam in Aceh,1500,2020,1,joshua gedacht
+1044,group,Han Imperial Cult under Emperor Wu,-141,-87,0,rebecca robinson
+1051,group,Religion at Tell el-Dab'a (ancient Avaris) in Ancient Egypt,-1960,-1550,0,uros matic
+1058,text,Syŏnggyŏng chikhae kwang-ik,1780,1920,0,deberniere torrey
+1069,group,Religion at Deir el-Medina,-1504,-1069,0,iria souto
+1076,group,Inquisitors of Goa's Santo Ofício,1560,1773,1,eduardo nogueira
+1087,group,The Bogomils,969,1400,1,ian randall
+1098,text,Shuzi gua excavated material,-1200,300,0,flaminia pischedda
+1108,group,Early Christianity and Monasticism in Egypt,0,600,1,tim vivian
+1127,group,Anglican Church of Korea,1890,2021,1,sean kim
+1129,group,Ancient Thessalians,-700,476,0,gino canlas
+1140,group,Early Medieval Confucianism,220,589,0,keith knapp
+1149,group,Christianity in Tang China,618,906,1,dingjian xie
+1158,text,Early Daoist text—Commands and Admonitions for the Families of the Great Dao (Dadaojia lingjie大道家令戒),200,500,0,wei wu
+1172,group,Twofold Mystery (Chongxuan 重玄),500,700,0,friederike assandri
+1178,group,Modern Mystery School (MMS),1997,2021,0,stephen christopher
+1180,group,Batak Traditional Religions,1600,2020,0,william noseworthy
+1192,group,Kaharingan,1945,2021,0,william noseworthy
+1218,group,Yiguan Dao/I-Kuan Tao 一貫道,1870,2021,0,yong chen
+1229,group,Three Self Patriotic Movement (TSPM),1950,2021,1,mark mcleister
+1241,group,Taiping 太平 Movement,1837,1866,1,p. richard bohr
+1243,text,Shengjing zhijie,1636,1900,1,yanrong chen
+1247,group,Exovedate,1885,1885,1,patrick miller
+1248,group,Religion in the Old Assyrian Period,-1972,-1718,0,trey nation
+1258,group,Religion in Judah,-1000,-586,1,kurtis peters
+1259,group,"The LuWang School, the School of Lu Xiangshan and Wang Yangming",1200,1900,0,johanna liden
+1265,text,Mozi 墨子,-400,200,0,maddalena poli
+1290,text,4QInstruction,-100,50,1,anna shirav hamernik
+1293,group,The Zapotec or Ben 'Zaa (The Cloud People),-2000,2022,0,marijke stoll
+1294,text,The Autobiography of Adad-guppi,-649,-539,0,heidi fessler
+1295,group,Donatism,311,600,1,jesse hoover
+1297,text,Chen-Wei Texts,56,907,0,zongli lu
+1300,group,"Enlace de Agentes de Pastoral Indígena (EAPI, Network of Indigenous Ministry Agents)",1990,2022,1,eben levey
+1307,group,Southern Baptists,1845,2022,1,nathaniel a. moats
+1308,group,Jews and Jewish-Sympathizers in South Arabia,275,530,1,valentina a. grasso
+1309,group,Circumcellions,315,500,1,chance bonar
+1311,group,Jehovah's Witnesses,1870,2022,1,joanna smith
+1321,group,Mourides (Muridiyya),1853,2022,1,tasi perkins
+1322,group,Pagans under the Emperor Julian,361,363,0,jeremy swist
+1324,text,Taiping jing,150,2022,0,barbara hendrischke
+1333,group,Cult of Thecla,150,600,1,ryan fitzgerald
+1334,group,No-debt Movement in US Evangelicalism,1980,2022,1,nathan womack
+1335,group,Congregation of the Oratory,1575,1700,1,thomas santa maria
+1341,group,Muslim Students Association of the United States and Canada,1960,2022,1,sherafgan tareen
+1348,group,Disability-focused Christianity for Palestinians,2012,2022,1,kevin vollrath
+1352,group,Śākadvīpīya Brāhmaṇas,2,21,0,martina palladino
+1357,group,Encratites,100,400,1,naiara leão
+1367,text,Targums,70,601,1,srecko koralija
+1371,group,Twelver Shi'ism in post-revolutionary Iran,1979,2022,1,hasan doagoo
+1374,group,The Reformed Church (Early Orthodoxy),1560,1620,1,wesley viner
+1375,text,Epic of Gilgamesh,-1900,-130,0,sophus helle
+1387,text,Spring and Autumn annals of Master Lü,-247,-239,0,ori tavor
+1401,text,"The ""On the Divine Names"" of Pseudo Denys the Areopagite",485,528,1,lampros alexopoulos
+1419,group,Ancient Egyptian Religion in the Early 18th Dynasty,-1550,-1425,0,lisa sartini
+1426,group,Early Missionary Christianity in China,1580,1740,1,hui-hung chen
+1429,text,Enheduana's Exaltation of Inana,-2300,-1700,0,sophus helle
+1466,group,Islamic modernists,1800,1980,1,julian weideman
+1471,text,Book of Ezekiel,-593,-100,1,rosanne liebermann
+1508,text,Zaytuna Magazine/ المجلة الزيتونية,1936,1955,1,julian weideman
+1513,text,Imrā’atu-nā fī l-šarīʻa wa-l-muŷtamaʻ / امرأتنا في الشريعة والمجتمع,1927,1930,1,tatiana hernández-justo
+1517,group,Tunisian Women's Associations,1936,1962,1,tatiana hernández-justo
+1522,group,Tijaniyya Tariqa الطريقة التجانية,1781,2022,1,ali makhlabi
+1523,text,Tafsīr al-taḥrīr wa al-tanwīr,1936,2022,1,tatiana hernández-justo
+1534,text,Shorter Sukhāvatīvyūha Sūtra,100,2022,0,guanxiong qi
+1535,group,الجمعية الخيرية الإسلامية بمدينة سوق الأربعاء The Islamic Benevolent Society in Souk-el-Arba,1921,1956,1,helmi ghazouani
+1539,text,Maqāṣid al-šarī῾a al-islāmiyya,1947,2022,1,tatiana hernández-justo
+1540,text,The Sanskrit Yasna,1100,1400,0,martina palladino
+1544,group,Ukrainian Greek Catholic Church,1596,2022,1,kathryn david
+1546,text,4QPseudo Ezekiel,-150,-25,1,anna shirav hamernik
+1555,group,Al-Ahbash الأحباش,1970,2022,1,ali makhlabi
+1560,text,‘Ara’is al-Majalis fi Qasas al-Anbiya' عَرَائِسُ الْمَجَالِسِ فِي قَصَصِ الْأَنْبِيَاءِ,1036,2022,1,ali makhlabi
+1570,group,Tamil Muslims,1900,2024,1,harini kumar
+1574,group,Household religion at Ur,-2000,-1800,0,frances pinnock
+1575,text,L’esprit libéral du Coran,1905,1956,1,tatiana hernández-justo
+1576,text,Book of Amos,-760,-100,1,rosanne liebermann
+1582,group,Cult of Bona Dea,-300,500,0,juan dopico
+1584,text,Tafattuq al-aḥkām,1890,1956,1,tatiana hernández-justo
+1588,text,In the Shade of the Qur'an في ظلال القرآن,1951,2023,1,ali makhlabi
+1589,text,Peshitta,2,21,1,srecko koralija
+1595,text,The Five Yi Yin Texts,-335,-275,0,boqun zhou
+1607,group,Zaydism and the state in Yemen,897,1700,1,ekaterina pukhovaia
+1618,text,Diya'u al-Ta'aweel fee Ma'ani al-Tanzeel (The Bright interpretation of the meanings of the Qur'an),1766,1828,1,jabir musa
+1628,text,Bad' al-Khalq wa Qasas al-Anbiya' of Kisa'i كتاب بدء الخلق وقصص الأنبياء للكسائي,1100,2023,1,ali makhlabi
+1650,text,"كتاب"" المقدّمة ""لابن  خلدون livre  Mou qaddîma d'Abd Al Rahman Ibn Khaldoun",1332,1406,1,bou ali malika
+1652,text,Le Livre de al-'Ibana 'an 'Usul al-Diyana de al-Ash'ari كتاب الإبانة عن أصول الديانة للأشعري,874,936,1,ali makhlabi
+1653,group,Visigothic Homoian Christianity,341,589,1,cédrik michel
+1654,group,Le Parti du Mouvement de La Nahda حزب حركة النهضة,1981,2023,1,ali makhlabi
+1677,group,Royal Hittite Religion,-1650,-1180,0,tayfun bilgin
+1683,text,Book of Leviticus,-800,-400,1,john mellison
+1686,text,L'islam et les origines de la gouvernance Ali Abdel Razek الإسلام وأصول الحكم علي عبد الرازق,1924,2023,1,ali makhlabi
+1689,group,The Isma'ilis in the Ottoman Empire,1516,1919,1,amaan merali
+1695,text,"Xiaojing ""Classic of Filial Piety""",-230,1911,0,keith knapp
+1697,group,Stylite Monks,450,1450,1,elizabeth zanghi
+1700,text,The Book of Hosea,-800,-500,1,morganne ottobre
+1701,group,The Premonstratensian Order in the Middle Ages,1120,2023,1,yvonne seale
+1708,group,الإباضية  Al-Ibadia,708,2023,1,ltaief zorgui
+1709,group,Almohads (al-Muwaḥḥidūn),1115,1269,1,daniel watling
+1735,text,كتاب الملل والنحل لعبد الكريم ابو الفتح الشهرستاني,1127,2023,1,bou ali malika
+1736,text,Ihya'u Sunnah wa Ikhmadul Bid'ah,1754,1817,1,jabir musa
+1737,group,الإمامية Al-Imamia,661,2023,1,ltaief zorgui
+1741,group,Methodism in Zimbabwe or Methodist Church in Zimbabwe,1891,2023,1,peter masvotore
+1759,group,الطريقة الشاذلية = Attarika Achadoulia,1195,2023,1,ltaief zorgui
+1763,text,Uḍḍīśatantra,1400,2009,0,aaron michael ullrey
+1771,text,إنفاق الميسور في تاريخ بلاد التكرار,1781,1837,1,jabir musa
+1774,group,إباضية جزيرة جربة Ibadis of Jerba,1557,1864,1,helmi ghazouani
+1776,group,الطريقة القادرية في البلاد التونسية The Qadiriyya Order in Tunisia,1881,1939,1,helmi ghazouani
+1777,group,الطريقة التّيجانية بالبلاد التونسية The Tijaniyya Order in Tunisia,1881,1939,1,helmi ghazouani
+1778,text,Le Conflit d'Adam et Eve contre Satan ou The first and the Second hidden book of Adam and Eve صراع آدم وحوّاء ضدّ الشيطان,300,990,1,ali makhlabi
+1779,group,المذهب المالكي بالبلاد التونسية The Maliki school in Tunisia,1956,2023,1,helmi ghazouani
+1780,group,الطريقة الشاذلية في تونس The Shadhiliyya Order in Tunisia,1881,1939,1,helmi ghazouani
+1791,group,"الطريقة القادرية في بغداد: فترة التأسيس ق12 Attarika Al Qadiria à Bagdad: la période fondatrice, le XIIe siècle",1100,1200,1,ltaief zorgui
+1795,text,‘Adhwā‘ Al-Bayān fi ‘Idhāḥ Al-Qur‘ān bi Al-Qur‘ān: أضواء البيان في إيضاح القرآن بالقرآن,1965,2023,1,ali makhlabi
+1808,group,'yan Taru (Women Cadre of the Nana Asma'u),1793,1864,1,jabir musa
+1810,text,Shang Oracle Bone Inscriptions,-1200,-1046,0,henry jacobs
+1811,text,كتاب قصيدة المرثية (Kitab Qasidat al-Marsiyyah).,1793,1864,1,bilyaminu muhammad
+1818,text,(Urjuzat al-Wildan) أرجوزة الولدان,1403,1445,1,bilyaminu muhammad
+1820,group,"Cherubim and Seraphim Church Unification, Campus Fellowship",1980,2019,1,oluwasegun aluko
+1829,group,Cherubim and Seraphim Unification Church of Nigeria (C&SUCN),1986,2019,1,oluwasegun aluko
+1835,group,"The Cherubim and Seraphim Church of Zion, Ugbonla",1948,2023,1,adegbola tolu adefi
+1855,text,Atra-Hasīs,-1700,-600,0,maria de fátima rosa
+1869,group,IFA RELIGIOUS GROUP IN ILE- IFE,1930,2015,0,olusegun oladosu
+1871,text,Inana's descent to the nether world,-1900,-1600,0,isabel gomes de almeida
+1872,group,"The Holy Apostles Community, Ayetoro",1947,2023,1,adegbola tolu adefi
+1897,group,"The Episcopal Church of Cherubim and Seraphim, Zion Pepe",1951,2023,1,adegbola tolu adefi
+1903,group,The 'Abbāsids,750,1258,1,sara ann knutson
+1904,group,الطريقة القادرية في تونس القرن  19 و20   =  L'ordre Qadiri en Tunisie aux XIXe et XXe siècles,1800,2000,1,ltaief zorgui
+1905,text,(A brief introduction to the Islamic jurisprudence on the Maliki school of law)مختصر الأخضري في مذهب الإمام مالك,1514,1575,1,bilyaminu muhammad
+1906,text,"(Acceptable means of praising the Prophet, may God bless him and grant him peace)الوسائل المتقبلة في مدح النبي صلى الله عليه و سلم",1872,1895,1,bilyaminu muhammad
+1907,text,A treatise on the rulings of the people of Dhimma (رسالة في أحكام اهل الذمة),1425,1505,1,bilyaminu muhammad
+1908,group,"Buddhist Traders in the Chinese Quarter in Hakata, Japan",1100,1300,0,yiwen li
+1924,text,The Deuteronomistic History,-700,-300,1,morganne ottobre
+1928,group,(The gathering of the Messenger of God does not falter)وجمع رسول الله لا يتشعث,1793,1864,1,bilyaminu muhammad
+1940,group,"The Holy Apostles Community, Ori-Oke Iwamimo",1950,2023,1,adegbola tolu adefi
+1943,group,Cult of Gauchito Gil,1990,2020,1,ana inés aldazabal
+1958,group,The Apostolic Faith Mission in Zimbabwe,1915,2018,1,terence mupangwa
+1961,group,"Grace Covenant Centre, Ado-Ekiti",1990,2023,1,adegbola tolu adefi
+1966,group,Cherubim & Seraphim Movement Church (Worldwide) Ayo Ni O,1972,2023,1,samuel okanlawon
+1972,group,Shepherding Movement,1970,2000,1,nathan womack
+1974,group,"Chapel of Grace, Ile-Ife",1989,2023,1,adegbola tolu adefi
+1976,text,Who is not assisted by the religious scholar(The Jurist) (Man La Yahdhuruhu al-Faqih) من لا يحضره الفقيه,916,991,1,ali makhlabi
+1981,text,(Guiding the traveler to the most honorable path in the jurisprudence of Imam Malik.)إرشاد السالك إلى أشرف المسالك في فقه الإمام مالك,1246,1332,1,bilyaminu muhammad
+1991,text,(Laws of Sharia rulings and issues of the branches of jurisprudence.) قوانين الأحكام الشرعية ومسائل الفروع الفقهية,1804,1903,1,bilyaminu muhammad
+1993,group,Ancient Boeotians,-600,400,0,thomas alexander husøy
+1994,group,Nigeria Fellowship of Evangelical Students (NIFES),1968,2023,1,adegbola tolu adefi
+1997,text,Hundred and eighty precepts of Lord Lao,300,500,0,johan rols
+1998,text,The Chinese Christian Scroll Pelliot chinois 3847,635,1000,1,daniel sheridan
+2000,group,"The Community Church of Apostles Nigeria and Oversea (COCANO), Ajegunle",1933,2023,1,adegbola tolu adefi
+2001,text,The Book of Deuteronomy,-700,-500,1,morganne ottobre
+2003,group,Nigerian Baptist Convention,1914,2023,1,oyeyemi oyekan
+2006,group,New Life for All Nations Ministries,1972,2023,1,adegbola tolu adefi
+2008,text,(The beginning of the diligent and the end of the frugal) بداية المجتهد ونهاية المقتصد,1804,1903,1,bilyaminu muhammad
+2009,group,Ancient Arcadians,-800,300,0,thomas alexander husøy
+2011,group,Scripture Union Nigeria,1885,2023,1,adegbola tolu adefi
+2016,group,الدولة الفاطمية Fatimid Dynasty,909,1171,1,helmi ghazouani
+2021,group,The United Missionary Church of Africa,1905,2023,1,olusegun olawoyin
+2023,group,الدولة الزيرية Zirid Dynasty,971,1152,1,helmi ghazouani
+2027,group,Hizb-ut-Tahrir,1953,2023,1,michele benazzo
+2031,group,الدولة الأغلبية The Aghlabid Dynasty,800,909,1,helmi ghazouani
+2032,text,(The light of the rulers regarding what is best for them and on them) ضياء الحكام فيما لهم وعليهم من الأحكم,1767,1828,1,bilyaminu muhammad
+2039,text,Psalm 109,-1000,50,1,jennifer singletary
+2040,text,(Condolences to the Al-Azhar community) المقدمة العزية للجماعة الأزهرية,1752,1804,1,bilyaminu muhammad
+2046,text,L'Interprétation du Coran Intitulé Tafsir al-Manar تفسير المنار,1905,1935,1,ali makhlabi
+2051,group,Tibeto-Vietnamese Đạo Mẫu,2022,2024,0,stephen christopher
+2052,group,Christ Way Ministries International,1992,2023,1,enoch gbadegesin
+2053,text,(Alert the unwary)تنبيه الغافلين,1804,1903,1,bilyaminu muhammad
+2054,group,Christ Apostolic Church,1918,2023,1,michael akande
+2055,text,An Akkadian Tamitu-Query,-1800,-600,0,alan lenzi
+2059,text,(The Garden of Knowers)بستان العارفين,1804,1903,1,bilyaminu muhammad
+2061,group,OYA RELIGIOUS GROUP IN OYO,1800,1900,0,olusegun oladosu
+2064,text,Sha'rawi interpretation of the Coran تفسير محمّد متولّي الشعراوي,1911,1998,1,barhoumi romdhane
+2069,group,L'ordre Soufi Qasimite Hadfite الطريقة الصوفية القاسميّة الهادفية,1969,2022,1,barhoumi romdhane
+2070,group,Overcomers Evangelical Mission International (Ori-Oke Asegun),2003,2018,1,oluwasegun aluko
+2071,text,"Songs of the Sage (4Q510, 4Q511)",-30,30,1,joseph angel
+2075,text,Tafsir  Al-Jami' li Ahkam Al Coran par Al-Qurtubi تفسير الجامع لأحكام القرآن للقرطبي,1214,1273,1,bou ali malika
+2078,text,"L'Interprétation du Coran ""Clés de l'Invisible"" تفسير ""مفاتيح الغيب""",1149,1208,1,barhoumi romdhane
+2079,text,(Jewels of meanings and fulfillment of wishes)جواهر المعاني و بلوغ الأماني,1804,1903,1,bilyaminu muhammad
+2080,text,Daily Communal Petitions (Tefillah/Amidah),50,1000,1,ruth langer
+2081,text,Ben Sira 36:1–22,-200,100,1,benjamin wright
+2082,text,(The spears of the Merciful Party on the Throat of the Servants of the Merciful.) رماح حزب الرحيم على نحور حزب الرحيم,1804,1903,1,bilyaminu muhammad
+2083,text,(The spirit of Morality)روح الأدب,1900,1975,1,bilyaminu muhammad
+2084,group,MAITATSINE: NIGERIA'S BLOODY RELIGIOUS TERRORIST MOVEMENT,1980,1985,1,jabir musa
+2087,text,"Al-Tabari’s interpretation of the Qur’an تفسير الطبري""جامع البيان في تأويل آي القرآن """,839,923,1,bou ali malika
+2089,group,L'ordre Soufit karkariya en Tunisie الطريقة الكركرية في تونس,1974,2023,1,barhoumi romdhane
+2092,text,Interpretation of Imam Ibn Arafaتفسير الامام ابن عرفة الورغمّي,1316,1401,1,bou ali malika
+2104,group,الطريقة التجانية في تونس ق18-ق19 ATARIKA TJENIA FI TOUNES  XVIII-XIXème siècle,1700,1900,1,ltaief zorgui
+2111,group,Tsinburbura Traditional Religion,700,1463,0,bilyaminu muhammad
+2114,group,Tijaniyyah Sufi Movement in North-Western Nigeria,1837,1990,1,bilyaminu muhammad
+2116,group,Qadiriyyah Movement in the Sokoto Caliphate.,1804,1923,1,bilyaminu muhammad
+2118,text,Samaritan Hymn by Amram Dare,200,1800,1,laura lieber
+2122,group,Jama'at Izalat al-Bid'ah wa Iqamat al-Sunnah (JIBWIS),1978,2008,1,bilyaminu muhammad
+2124,text,إراءة عرائس شموس فلك الحقائق العرفانية بأصابع حق ماهية التربية بالطريقة التجانية,1934,2024,1,ltaief zorgui
+2126,group,Nasrul-lahi-li Fathi Society of Nigeria (NASFAT),1984,2023,1,bilyaminu muhammad
+2133,group,ANSAR-UD-DEEN SOCIETY OF NIGERIA,1923,2000,1,bilyaminu muhammad
+2138,group,الجماعة الأحمدية الإسلامية في نيجيريا,1916,2024,1,jabir musa
+2139,group,Shi'a Group in Nigeria,1980,2020,1,bilyaminu muhammad
+2140,text,"St. John Chrysostom, Homilies On the Incomprehensible Nature of God",347,407,1,lampros alexopoulos
+2141,group,(Ahl al-Sunnah Group for Preaching and Jihad)جماعة أهل السنة للدعوة والجهاد,2002,2022,1,bilyaminu muhammad
+2147,group,الدولة الحفصية Hafsid Dynasty,1229,1574,1,helmi ghazouani
+2148,group,الدولة الحسينية The Husaynid Dynasty,1705,1957,1,helmi ghazouani
+2149,group,Judaism in Byzantium,330,1453,1,ethan schmidt
+2157,group,Blue Light Evangelicals in the Late Eighteenth-Century Royal Navy,1775,1815,1,bethany henderson
+2177,text,The Covenant Ceremony in the Community Rule (1QS),-100,0,1,jennifer singletary
+2178,group,Aladura Christianity in Nigeria,1918,2023,1,oluwasegun aluko
+2180,group,Cao Đài,1921,2024,0,william noseworthy
+2181,text,Communal Petitions for Days of the Week: Prayer for Friday (4Q504),-150,70,1,daniel falk
+2187,text,1 Samuel 2:1-10,-900,-500,1,taylor gray
+2194,group,The Redeemed Christian Church of God,1952,2023,1,olusegun olawoyin
+2208,text,The Book of Judith,-160,80,1,joseph scales
+2209,group,The Church of Nigeria Anglican Communion,1842,2024,1,peter adelaja oyebanjo
+2210,group,Living Faith Church Worldwide,1981,2024,1,enoch gbadegesin
+2220,group,Ansar-ud-deen Society of Nigeria,1923,2023,1,abdul mumin alawiye
+2228,group,Church of God Mission,1972,2024,1,oyeyemi oyekan
+2231,text,جواهر المعاني وبلوغ الأماني,1798,2024,1,ltaief zorgui
+2232,group,"Lollards, Lollard, the Lollard movement, Lollardism,  Lollardy, Wycliffites",1350,1500,1,john gallagher
+2233,group,The Way of Former Heaven (Xiantiandao 先天道),1734,2024,0,nikolas broy
+2236,text,الرّسالة المفصّلة لأحوال المتعلّمين وأحكام المعلّمين والمتعلّمين لأبي الحسن  علي القابسي,935,1012,1,bou ali malika
+2238,group,XX ــــــــ    ـق  XVIII   الطريقة التجانية في الجزائر :ق,1700,2000,1,ltaief zorgui
+2240,group,"Inka and non-Inka groups in Cusco, Peru",900,1532,0,julia earle
+2241,group,The Cult of Cybele and Attis,-750,400,0,juan dopico
+2243,group,Hui People,700,2024,1,jonathan ouellet
+2245,group,صقلية الإسلامية Islamic Sicily,652,1240,1,helmi ghazouani
+2246,group,المذهب الحنفي بالبلاد التونسية The Hanafi school in Tunisia,819,1957,1,helmi ghazouani
+2247,group,الفتح العربي الإسلامي لشمال إفريقيا The Arab-Islamic Conquest of North Africa,647,712,1,helmi ghazouani
+2248,group,الدولة المرادية في تونس The Muradid Dynasty in Tunisia,1631,1702,1,helmi ghazouani
+2255,group,Dongxiang,1340,2024,1,jonathan ouellet
+2256,group,الطريقة الرحمانية في الجزائر  ق18-ق20,1700,2000,1,ltaief zorgui
+2262,text,Le Commencement et la Fin البداية والنهاية de Ibn Kathir لابن كثير,1301,1373,1,ali makhlabi
+2264,group,Puritans,1560,1720,1,bethany henderson
+2265,text,القرآن الكريم Le Noble Coran,610,2024,1,ali makhlabi
+2271,group,The Gideons International in Ngeria,1964,2024,1,abimbola adesoji
+2272,text,Abou Hamid Al-Ghazali:   Le livre d'Al-Jam Al-Awam sur la science de la théologie الجام العوام عن علم الكلام,1058,1111,1,bou ali malika
+2274,group,Ìjọ Àdìmúlà (An Institutionalised Indigenous Religious Movement in Yorubaland,1920,2023,0,ebenezer elesemoyo
+2278,group,الطريقة القادرية البودشيشية في المغرب الأقصى,1700,2024,1,ltaief zorgui
+2279,group,The Ndau people of Chimanimani area in Zimbabwe,1890,2024,0,terence mupangwa
+2280,text,Enki and Ninmaḫ,-1900,-1600,0,isabel gomes de almeida
+2285,text,Enki and Ninḫursaĝa,-1900,-1600,0,isabel gomes de almeida
+2290,group,الطريقة القادرية في مصر ق13م-ق21م,1200,2024,1,ltaief zorgui
+2297,group,Waldensians (Waldenses),1173,1699,1,bethany henderson
+2299,group,الحشاشين  ق11-ق13   =   Assassins   XI-XIII,1100,1300,1,ltaief zorgui
+2308,group,الفتح العربي الإسلامي للأندلس The Arab-Islamic Conquest of the Iberian Peninsula,711,726,1,helmi ghazouani
+2309,group,الدولة الأموية بالأندلس The Umayyad Dynasty in the Iberian Peninsula,756,1031,1,helmi ghazouani
+2312,group,The philosophical system of 'Ubuntu' in Southern Africa,-1800,2024,0,peter masvotore
+2313,group,Dungan people,600,2024,1,jonathan ouellet
+2322,group,الدّولة الأمويّة في المشرق  بين662 م و750م (The Umayyad State in the Mashriq from 662 to 750),661,750,1,bou ali malika
+2324,group,"Justice and Development Party (PJD), Morocco",1970,2024,1,ian vandermeulen
+2327,group,ỌBÀTÁLA RELIGIOUS GROUP AMONG THE YORUBA OF ILÉ-IFẸ̀,1900,2024,0,ebenezer elesemoyo
+2328,group,Church of Almighty God (Quannengshen jiaohui 全能神教會) / Eastern Lightning (Dongfang shandian 東方閃電),1991,2024,1,nikolas broy
+2329,group,Hòa Hảo,1937,2024,0,nhung lu rots
+2330,group,Evangelical Church Winning All,1893,2024,1,oyeyemi oyekan
+2331,group,الدولة العباسيبّة في المشرق  من 750 م الى 1517 م (The Abbasid State in the Mashriq from 750 to 1517),750,1517,1,bou ali malika
+2335,group,The Seventh-day Adventist Church in Nigeria,1914,2024,1,olabode omotosho
+2339,group,Yorùbá Traditional Religion,1100,2024,0,oyeyemi oyekan
+2346,group,Igbo Traditional Religion,1800,2024,0,eze ekenedirichukwu
+2348,group,Ancient Israelite Religion (Iron Age),-1200,-500,1,matthew saunders
+2349,group,Methodism (Wesleyanism),1738,2024,1,bethany henderson
+2350,text,L'ordre de L'Islam de Taqi al-Din al-Nabhani نظام الإسلام لتقي الدين النبهاني,1958,2024,1,ali makhlabi
+2356,text,"Popol Vuh, El libro de la estera, El libro del consejo",1500,1600,0,nelda issa marengo camacho
+2362,group,الدّولة السلجوقيّة(1037 م - 1194م),1037,1194,1,bou ali malika
+2363,group,"L'ordre Soufi Tunisien ""al-Hasaniyya"" الطريقة الحسنية التونسية",1940,2024,1,ali makhlabi
+2365,group,Moriscos,1502,1614,1,bethany henderson
+2366,group,Islam in Hausaland,1500,2024,1,abdul mumin alawiye
+2368,text,'Uyun akhbar al-Ridha de Shaykh as-Saduq عيون أخبار الرضا للشيخ الصدوق,992,2024,1,ali makhlabi
+2369,group,Le Mouvement Sanussiyya الحركة السنوسيّة,1787,1977,1,ali makhlabi
+2373,group,"The London Missionary Society in British Guiana, 1800-1824",1800,1824,1,janet mills
+2375,group,"Quakers in Barbados, 1655-1780",1655,1780,1,janet mills
+2376,group,"Baptists in Jamaica, 1780-1832",1780,1832,1,janet mills
+2419,group,Ecumenical Patriarchate,330,2024,1,theodoros tzanatos
+2420,group,Evangelistria of Kipseli Arta,1690,2024,1,theodoros tzanatos
+2429,group,Vyliza Monastery,1676,2024,1,theodoros tzanatos
+2433,group,Hellenistic Religion in the Seleucid Empire,-312,-64,0,eduardo garcía-molina
+2445,group,Priesthoods in Ptolemaic Thebes (Luxor),-400,-30,0,lauren dogaer
+2451,group,Ethiopian Orthodox Tewahedo Church,328,2024,1,adegbola tolu adefi
+2464,group,Philippine Catholicism,1898,1946,1,dezarie aragon
+2482,group,Kala-Kato (Qur'anists),1980,2000,1,bilyaminu muhammad
+2483,group,Malanda Ma Croix Koma,1964,1971,1,sandry matondo
+2488,text,Zhuangzi 莊子,-350,-221,0,davide andrea zappulli
+2490,group,Wu Zetian's State Buddhism,660,705,0,weiyu lin
+2518,group,Mauritius,2019,2025,1,nachita rosun
+2548,group,Turkana religious practices,1800,2025,0,mary ngikadelio longor
+2567,group,Zahiriyyah [in the Iberian Peninsula],900,1400,1,saqib h. khateeb
+2614,group,فيضة (An Overflow of Spiritual Grace),1960,2025,1,bilyaminu muhammad

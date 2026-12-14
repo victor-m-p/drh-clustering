@@ -1,32 +1,32 @@
-# Shared by the temporal documents: the sample, the questions, the model fitting, and summaries and plots used in
-# more than one document. Each document sources this file first; run everything from inside temporal/.
+# Shared by the temporal documents: reading the data, the questions, the model fitting, and summaries and plots used
+# in more than one document. Each document sources this file first; run everything from inside temporal/.
 
 library(tidyverse)
 
-# Sample ------------------------------------------------------------------------------------------------------------
+# Data --------------------------------------------------------------------------------------------------------------
 
-model_data_file <- "../data/preprocessed/model_data.csv"  # written by preprocessing/4_model_data.py
-
+# The sample is chosen in preprocessing/5_regression_data.py; here only for the order of the regions and the x axis
 regions <- c("Southwest Asia", "Europe", "Africa", "East Asia")
 year_min <- -3000  # entries that start from 3000 BCE ...
 year_max <- 1500   # ... up to (not including) 1500 CE
+
+# One row per entry and question (preprocessing/5_regression_data.py). polls: "group", or c("group", "text").
+# ungrouped = TRUE: the 6 questions of the two grouped sets, one by one.
+read_regression_data <- function(polls, ungrouped = FALSE) {
+  file <- if (ungrouped) "regression_data_ungrouped.csv" else "regression_data.csv"
+  data <- read_csv(file.path("../data/preprocessed", file), show_col_types = FALSE) |>
+    filter(poll %in% polls) |>
+    mutate(region = factor(region, levels = regions))
+  stopifnot(ungrouped || setequal(data$question, all_questions))  # the same questions as the lists below
+  data
+}
 
 # Questions ---------------------------------------------------------------------------------------------------------
 
 parents <- c(monitoring = "supernatural monitoring present", shg = "supreme high god present")
 
-# Child questions are answered only when their parent is "Yes". Some are modelled as one question, "Yes" if any of
-# them is "Yes" (an entry that answers only some of them is kept).
-grouped_questions <- c(
-  "murder other religions"   = "murder out-group",
-  "murder other polities"    = "murder out-group",
-  "is monarch fused"         = "elite ties",
-  "is monarch manifestation" = "elite ties",
-  "is kin to elites"         = "elite ties",
-  "other elite loyalty"      = "elite ties"
-)
-
-# the modelled child questions, in the order of the figures
+# the modelled child questions, in the order of the figures ("murder out-group" and "elite ties" are sets of child
+# questions combined in preprocessing/5_regression_data.py)
 monitoring_children <- c(
   "murder coreligionists", "murder out-group", "non-lethal fighting", "prosocial norm adherence", "lying",
   "honouring oaths", "property crimes", "economic fairness", "gossiping", "laziness", "shirking risk",
@@ -49,47 +49,6 @@ question_panel <- function(question) {
     TRUE ~ "supreme\nhigh god"
   )
   factor(panel, levels = c("parent", "monitoring", "supreme\nhigh god"))
-}
-
-# Data --------------------------------------------------------------------------------------------------------------
-
-# All answers of the entries in the sample: the four regions, start year in [year_min, year_max), no eHRAF or Pulotu
-# entries. polls: "group", or c("group", "text").
-read_sample <- function(polls) {
-  read_csv(model_data_file, show_col_types = FALSE) |>
-    filter(
-      poll %in% polls,
-      world_region %in% regions,
-      year_from >= year_min, year_from < year_max,
-      is.na(data_source) | (data_source != "eHRAF" & !str_starts(data_source, "Pulotu"))
-    ) |>
-    mutate(
-      region = factor(world_region, levels = regions),
-      time = year_from / 1000,  # thousands of years from 0 CE
-      text = as.integer(poll == "text")
-    )
-}
-
-# One answer per entry and modelled question; grouped questions are combined. (Conflicting answers are left out in
-# preprocessing/1_curate_answers.py.)
-model_answers <- function(sample) {
-  answers <- sample |>
-    filter(question_short %in% c(all_questions, names(grouped_questions)))
-  stopifnot(!anyDuplicated(answers[c("entry_id", "question_short")]))
-
-  single <- answers |>
-    filter(!question_short %in% names(grouped_questions)) |>
-    mutate(question = question_short)
-  grouped <- answers |>
-    filter(question_short %in% names(grouped_questions)) |>
-    group_by(question = grouped_questions[question_short],
-             entry_id, entry_name, poll, expert, region, year_from, time, text, abrahamic) |>
-    summarise(answer_value = max(answer_value), .groups = "drop")  # 1 if any is 1
-
-  result <- bind_rows(single, grouped) |>
-    select(question, entry_id, entry_name, poll, expert, region, year_from, time, text, abrahamic, answer_value)
-  stopifnot(setequal(unique(result$question), all_questions))
-  result
 }
 
 # Fitting -----------------------------------------------------------------------------------------------------------
