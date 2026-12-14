@@ -1,0 +1,244 @@
+---
+title: "Main model + texts"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+Do the trends change when religious texts are added to the religious groups? Same window, questions and model as
+`2_main.Rmd`, fitted to groups and texts together, with one added term:
+
+```
+answer_value ~ 0 + region + region:time + text + (1 | expert)
+```
+
+- **`text`** (1 for texts) is a difference in level (log-odds) at the same region, time and expert. Texts answer
+  "Yes" much less often than groups for many questions (probably "No" where a text is silent), so they need their own
+  level. Prior normal(0, 2), as for the Abrahamic term; other priors as in `2_main.Rmd`.
+- **Region slopes** are shared by groups and texts; the model assumes they differ in level only (checked visually at
+  the end).
+- **The expert intercept spans both polls**: some experts code groups and texts, often of the same tradition.
+- **A text's time is its start year**, presumably when it was written; a text may describe an earlier period.
+
+Run after `2_main.Rmd` (its estimates are the comparison). Writes the fits to `fits/texts/`, estimates and curves to
+`results/texts_*.csv`, and figures to `fig/texts/`.
+
+```{r setup, message = FALSE}
+source("common.R")
+library(brms)
+
+options(mc.cores = 4, brms.backend = "cmdstanr")
+dir.create("fits/texts", recursive = TRUE, showWarnings = FALSE)
+dir.create("fig/texts", recursive = TRUE, showWarnings = FALSE)
+```
+
+# Data
+
+Same as `2_main.Rmd`, with texts.
+
+```{r data}
+answers <- model_answers(read_sample(polls = c("group", "text")))
+```
+
+Groups and texts per region (entries in at least one model):
+
+```{r data_regions}
+answers |>
+  distinct(entry_id, poll, region) |>
+  count(region, poll) |>
+  pivot_wider(names_from = poll, values_from = n, values_fill = 0)
+```
+
+Experts by the polls they code:
+
+```{r data_experts}
+answers |>
+  distinct(entry_id, poll, expert) |>
+  group_by(expert) |>
+  summarise(polls = paste(sort(unique(poll)), collapse = " + "), entries = n(), texts = sum(poll == "text")) |>
+  group_by(polls) |>
+  summarise(experts = n(), experts_2plus = sum(entries >= 2), entries = sum(entries), texts = sum(texts))
+```
+
+Entries per question and share "Yes", groups and texts:
+
+```{r data_questions}
+answers |>
+  group_by(question, poll) |>
+  summarise(n = n(), yes = round(mean(answer_value), 2), .groups = "drop") |>
+  pivot_wider(names_from = poll, values_from = c(n, yes)) |>
+  arrange(match(question, all_questions)) |>
+  print(n = Inf)
+```
+
+# Model and fit
+
+```{r fit, message = FALSE, results = "hide"}
+formula <- answer_value ~ 0 + region + region:time + text + (1 | expert)
+
+priors <- c(
+  prior(normal(0, 1.5), class = b, coef = regionSouthwestAsia),
+  prior(normal(0, 1.5), class = b, coef = regionEurope),
+  prior(normal(0, 1.5), class = b, coef = regionAfrica),
+  prior(normal(0, 1.5), class = b, coef = regionEastAsia),
+  prior(normal(0, 2), class = b, coef = text),
+  prior(normal(0, 1), class = b),   # all other coefficients: the region slopes
+  prior(normal(0, 1), class = sd)   # expert SD (half-normal)
+)
+
+fits <- map(set_names(all_questions), function(q) {
+  fit_question(formula, priors, data = filter(answers, question == q), file = paste0("fits/texts/", q))
+})
+```
+
+# Diagnostics
+
+```{r diagnostics}
+diagnostics <- map_dfr(fits, diagnose, .id = "question")
+write_csv(diagnostics, "results/texts_diagnostics.csv")
+
+diagnostics |>
+  summarise(max_rhat = max(max_rhat), min_ess_bulk = min(min_ess_bulk), min_ess_tail = min(min_ess_tail),
+            divergences = sum(divergences))
+
+# fits with any problem
+diagnostics |> filter(max_rhat > 1.01 | min_ess_bulk < 400 | min_ess_tail < 400 | divergences > 0)
+```
+
+# Estimates
+
+```{r estimates}
+estimates <- map_dfr(fits, summarise_fit, term = "text", .id = "question")
+write_csv(estimates, "results/texts_estimates.csv")
+
+main_estimates <- read_csv("results/main_estimates.csv", show_col_types = FALSE)
+model_colors_here <- c("main model (groups)" = "#a3a29b", "groups and texts" = model_colors[["+ texts"]])
+slopes <- bind_rows(
+  main_estimates |> mutate(model = "main model (groups)"),
+  estimates |> mutate(model = "groups and texts")
+) |>
+  filter(parameter == "slope") |>
+  mutate(region = factor(region, levels = c("average", regions)))
+```
+
+## Text coefficient
+
+Difference in log-odds between texts and groups at the same region, time and expert (mean and 95% interval).
+Dashed: ±2, one prior SD.
+
+```{r text_effect, fig.width = 7, fig.height = 10}
+p_effect <- estimates |>
+  filter(parameter == "text") |>
+  mutate(question = factor(question, levels = rev(all_questions)), panel = question_panel(question)) |>
+  ggplot(aes(mean, question)) +
+  geom_vline(xintercept = 0, colour = "grey60") +
+  geom_vline(xintercept = c(-2, 2), colour = "grey80", linetype = "22") +
+  geom_pointrange(aes(xmin = lower, xmax = upper), size = 0.15, colour = poll_colors[["texts"]]) +
+  facet_grid(panel ~ ., scales = "free_y", space = "free_y") +
+  labs(x = "Texts vs. groups (log-odds)", y = NULL) +
+  theme_bw(base_size = 11) +
+  theme(strip.text.y = element_text(angle = 0))
+ggsave("fig/texts/text_effect.jpg", p_effect, width = 7, height = 10, dpi = 300)
+p_effect
+```
+
+## Average of the region slopes, with and without texts
+
+```{r slopes_average, fig.width = 8, fig.height = 11}
+p_average <- compare_slopes_plot(filter(slopes, region == "average"), model_colors_here) +
+  facet_grid(panel ~ ., scales = "free_y", space = "free_y")
+ggsave("fig/texts/slopes_average.jpg", p_average, width = 8, height = 11, dpi = 300)
+p_average
+```
+
+Per question: mean [95% interval] and P(> 0) of the average slope in both models, the change in its mean, the text
+coefficient, and the expert SD (posterior mean) in both models.
+
+```{r slopes_table}
+interval <- function(mean, lower, upper) sprintf("%.2f [%.2f, %.2f]", mean, lower, upper)
+main <- main_estimates |> filter(region == "average" | parameter == "expert SD")
+here <- estimates |> filter(region == "average" | parameter %in% c("expert SD", "text"))
+
+tibble(question = all_questions) |>
+  left_join(main |> filter(parameter == "slope") |>
+              transmute(question, slope_main = interval(mean, lower, upper), p_main = round(p_positive, 3),
+                        mean_main = mean), by = "question") |>
+  left_join(here |> filter(parameter == "slope") |>
+              transmute(question, slope_texts = interval(mean, lower, upper), p_texts = round(p_positive, 3),
+                        mean_texts = mean), by = "question") |>
+  left_join(here |> filter(parameter == "text") |>
+              transmute(question, text_effect = interval(mean, lower, upper)), by = "question") |>
+  left_join(main |> filter(parameter == "expert SD") |> transmute(question, sd_main = round(mean, 2)), by = "question") |>
+  left_join(here |> filter(parameter == "expert SD") |> transmute(question, sd_texts = round(mean, 2)), by = "question") |>
+  mutate(change = round(mean_texts - mean_main, 2), .after = p_texts) |>
+  select(-mean_main, -mean_texts) |>
+  print(n = Inf, width = Inf)
+```
+
+## Slopes per region, with and without texts
+
+Texts add most in Southwest Asia and East Asia, least in Europe.
+
+```{r slopes_region, fig.width = 16, fig.height = 12}
+p_region <- compare_slopes_plot(filter(slopes, region != "average"), model_colors_here) +
+  facet_grid(panel ~ region, scales = "free_y", space = "free_y")
+ggsave("fig/texts/slopes_region.jpg", p_region, width = 16, height = 12, dpi = 300)
+p_region
+```
+
+# Curves over time: groups and texts
+
+A check of the assumption that groups and texts share the trend and differ in level only.
+
+- **Lines:** the typical region (average of the region intercepts and of the slopes), averaged over experts as in
+  `2_main.Rmd`, for groups (grey) and texts (blue), each over the years where these entries have data for the
+  question; bands: 95% intervals.
+- **Points:** observed share "Yes" in 500-year bins of start year, all four regions pooled, sized by the number of
+  entries.
+
+If the points of one poll clearly run against its line, the assumption does not hold for that question.
+
+```{r curves}
+answers <- answers |> mutate(kind = if_else(text == 1, "texts", "groups"))
+
+curves <- imap_dfr(fits, function(fit, q) {
+  draws <- as.data.frame(fit)
+  a <- rowMeans(draws[intercept_names])
+  b <- rowMeans(draws[slope_names])
+  bind_rows(
+    probability_curve(a, b, draws$sd_expert__Intercept) |> mutate(kind = "groups"),
+    probability_curve(a + draws$b_text, b, draws$sd_expert__Intercept) |> mutate(kind = "texts")
+  ) |>
+    mutate(question = q)
+})
+
+# each line only over its data: first to last start year, rounded out to 50 years
+data_range <- answers |>
+  group_by(question, kind) |>
+  summarise(from = floor(min(year_from) / 50) * 50, to = ceiling(max(year_from) / 50) * 50, .groups = "drop")
+curves <- curves |>
+  inner_join(data_range, by = c("question", "kind")) |>
+  filter(year >= from, year <= to) |>
+  select(question, kind, year, mean, lower, upper)
+write_csv(curves, "results/texts_curves.csv")
+
+binned <- binned_shares(answers, kind)
+write_csv(binned, "results/texts_binned.csv")
+```
+
+## Supernatural monitoring
+
+```{r curves_monitoring, fig.width = 7.5, fig.height = 7.6}
+p <- kind_curves_plot(curves, binned, poll_colors, c(parents[["monitoring"]], monitoring_children))
+ggsave("fig/texts/curves_monitoring.jpg", p, width = 7.5, height = 7.6, dpi = 300)
+p
+```
+
+## Supreme high god
+
+```{r curves_shg, fig.width = 7.5, fig.height = 6}
+p <- kind_curves_plot(curves, binned, poll_colors, c(parents[["shg"]], shg_children))
+ggsave("fig/texts/curves_shg.jpg", p, width = 7.5, height = 6, dpi = 300)
+p
+```

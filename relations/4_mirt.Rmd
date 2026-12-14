@@ -1,0 +1,475 @@
+---
+title: "MIRT: 1, 2 and 3 dimensions"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+Exploratory item response models on the relations sample (`common.R`, from `preprocessing/5_relations_sample.py`): the
+same 316 groups and 36 questions as the latent class and Ising models. Question: which dimensions do the groups vary
+along, and do they give the same picture as the packages S3A to S3C (`1_lca.Rmd`)?
+
+**Model.** P(Yes) on question i = logistic(a_i . theta + d_i), with theta (the positions of a group) standard normal.
+Missing answers are left out of the likelihood (assumes missing at random), as in the latent class model.
+
+**Prior.** Without one, near-duplicate and near-constant questions give runaway slopes and the 2D and 3D fits do not
+converge (seen in an earlier exploration). Here every slope gets a normal(0, 2) prior (slopes can be negative). This is
+a MAP fit, so AIC and BIC are only approximate.
+
+**Rotation.** The axes of a 2D or 3D solution are arbitrary. They are rotated with oblimin (dimensions may correlate) to
+make each question load mainly on one dimension.
+
+**Checks.** The 2D and 3D fits are repeated with (1) a tighter and a looser prior, (2) the near-constant questions left
+out, (3) random starting values.
+
+Run from inside `relations/`, after `1_lca.Rmd`. Fits are saved in `fits/mirt/` and refitted when the input changes (3D
+takes 1 to 2 minutes each).
+
+```{r setup, message = FALSE}
+source("common.R")  # input, question order, package colours, fit cache (loads tidyverse)
+library(mirt)
+
+theme_set(theme_bw(base_size = 11))
+fit_dir <- fits_dir("mirt", inputs = "groups")
+fig_dir <- "fig/mirt"
+out_dir <- "data/mirt"
+dir.create(fig_dir, recursive = TRUE, showWarnings = FALSE)
+dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+
+prior_sd <- 2
+min_minority <- 15  # near-constant: fewer answers than this on the rarer side
+
+save_plot <- function(p, name, width, height) {
+  ggsave(file.path(fig_dir, paste0(name, ".png")), p, width = width, height = height, dpi = 200)
+  p
+}
+```
+
+# Data
+
+```{r data}
+shared <- read_csv(input_files[["groups"]], show_col_types = FALSE)        # one row per group: entry_id + 36 answers
+questions <- read_csv(input_files[["questions"]], show_col_types = FALSE)  # one row per question (column of shared)
+entries <- read_csv(input_files[["entries"]], show_col_types = FALSE)      # one row per group, same order as shared
+stopifnot(identical(names(shared)[-1], questions$column), identical(shared$entry_id, entries$entry_id))
+packages <- read_csv("data/lca/q_c3.csv", show_col_types = FALSE)  # from 1_lca.Rmd
+stopifnot(identical(shared$entry_id, packages$entry_id))
+
+x <- as.matrix(shared[-1])
+colnames(x) <- questions$question_short
+near_constant <- questions$question_short[questions$minority < min_minority]
+dim(x)
+near_constant
+```
+
+# Fits
+
+```{r fit-functions}
+# 2PL with D exploratory dimensions and a normal(0, sd) prior on every slope
+fit_mirt <- function(x, D, sd = prior_sd, random_start = FALSE, seed = 1) {
+  pars <- mirt(x, D, itemtype = "2PL", pars = "values")
+  slope <- grepl("^a[0-9]", pars$name) & pars$est
+  pars$prior.type[slope] <- "norm"
+  pars$prior_1[slope] <- 0
+  pars$prior_2[slope] <- sd
+  if (random_start) {
+    set.seed(seed)
+    pars$value[slope] <- rnorm(sum(slope), 0, 1)
+  }
+  mirt(x, D, itemtype = "2PL", pars = pars, quadpts = c(61, 31, 15)[D], verbose = FALSE, technical = list(NCYCLES = 5000))
+}
+
+
+max_slope <- function(f) {
+  a <- coef(f, simplify = TRUE)$items
+  max(abs(a[, grepl("^a[0-9]", colnames(a))]))
+}
+```
+
+```{r fit}
+fits <- map(1:3, \(D) cached(fit_dir, paste0("main_", D, "D"), fit_mirt(x, D))) |> set_names(paste0(1:3, "D"))
+```
+
+Fit, next to the latent class model with about the same number of parameters (same data, so the log-likelihoods are
+comparable; the latent class model is maximum likelihood, the MIRT fits are held back by the prior):
+
+```{r fit-table}
+lca <- read_csv("data/lca/selection.csv", show_col_types = FALSE)
+bind_rows(
+  imap(fits, \(f, m) tibble(model = paste("MIRT", m), parameters = extract.mirt(f, "nest"),
+                            logLik = extract.mirt(f, "logLik"), converged = extract.mirt(f, "converged"),
+                            max_slope = max_slope(f))) |> list_rbind(),
+  lca |> filter(c %in% 2:4) |> transmute(model = paste("LCA,", c, "packages"), parameters = k, logLik = logL)
+) |>
+  mutate(BIC = log(nrow(x)) * parameters - 2 * logLik) |>
+  arrange(parameters) |>
+  knitr::kable(digits = 1)
+```
+
+# Dimensions
+
+```{r rotate}
+# oblimin loadings (standardised) and scores (EAP) of one fit
+solution <- function(f) {
+  D <- extract.mirt(f, "nfact")
+  rotate <- if (D == 1) "none" else "oblimin"
+  s <- summary(f, rotate = rotate, verbose = FALSE)
+  F <- matrix(s$rotF, ncol = D, dimnames = list(rownames(s$rotF), NULL))
+  S <- fscores(f, rotate = rotate, method = "EAP")[, 1:D, drop = FALSE]
+  phi <- if (D == 1) matrix(1) else unname(s$fcor)
+  list(F = F, S = S, phi = phi)
+}
+
+# reorder and flip the dimensions of a solution
+arrange_dims <- function(sol, order, sign, names) {
+  out <- list(F = sweep(sol$F[, order, drop = FALSE], 2, sign, `*`), S = sweep(sol$S[, order, drop = FALSE], 2, sign, `*`),
+              phi = sol$phi[order, order, drop = FALSE] * outer(sign, sign))
+  colnames(out$F) <- colnames(out$S) <- names
+  dimnames(out$phi) <- list(names, names)
+  out
+}
+
+# main solutions: each dimension is identified by a marker question, which gets a positive loading
+markers <- list(`1D` = c(A = "gossiping"), `2D` = c(A = "gossiping", B = "ritual observance"),
+                `3D` = c(A = "gossiping", B = "positive emotion", C = "ritual observance"))
+main <- imap(fits, \(f, m) {
+  sol <- solution(f)
+  L <- sol$F[markers[[m]], , drop = FALSE]
+  order <- apply(abs(L), 1, which.max)
+  stopifnot(!anyDuplicated(order))
+  arrange_dims(sol, order, sign(L[cbind(seq_along(order), order)]), paste0(m, " ", names(markers[[m]])))
+})
+map(main[2:3], \(s) round(s$phi, 2))  # correlations between the dimensions
+```
+
+Standardised loadings (questions by topic, as in the package profiles):
+
+```{r loadings, fig.width = 8, fig.height = 9}
+stopifnot(setequal(topic_order, colnames(x)))
+
+loadings <- imap(main, \(s, m) as_tibble(s$F, rownames = "question") |>
+                   pivot_longer(-question, names_to = "dimension", values_to = "loading") |> mutate(model = m)) |>
+  list_rbind() |>
+  mutate(question = factor(question, levels = rev(topic_order)),
+         family = if_else(question %in% questions$question_short[questions$family == "mon"], "monitoring", "high god") |>
+           factor(levels = c("monitoring", "high god")),
+         dimension = str_remove(dimension, "^.D "))
+p <- ggplot(loadings, aes(dimension, question, fill = loading)) +
+  geom_tile(color = "white", linewidth = 0.4) +
+  geom_text(aes(label = sprintf("%.2f", loading)), size = 2.9) +
+  facet_grid(family ~ model, scales = "free", space = "free") +
+  scale_fill_gradient2(low = "#2a78d6", mid = "#f7f7f5", high = "#eb6834", limits = c(-1, 1)) +
+  labs(x = "dimension", y = NULL, title = "MIRT loadings, 1 to 3 dimensions") +
+  theme(panel.grid = element_blank())
+save_plot(p, "loadings", 8, 9)
+```
+
+# Groups on the map
+
+Positions on the first two dimensions of the 3D solution, coloured by the most likely package (3 packages, `1_lca.Rmd`).
+
+```{r map, fig.width = 7.5, fig.height = 5.5}
+groups <- bind_cols(packages |> select(entry_id, entry_name, year_from, abrahamic, package), as_tibble(main$`3D`$S)) |>
+  rename_with(\(n) str_remove(n, "^3D "), starts_with("3D ")) |>
+  mutate(tradition = if_else(abrahamic == 1, "Abrahamic", "other"))
+p <- ggplot(groups, aes(A, B, color = package, shape = tradition)) +
+  geom_point(size = 2, alpha = 0.8) +
+  scale_color_manual(values = package_colors) +
+  scale_shape_manual(values = c(Abrahamic = 16, other = 2)) +
+  labs(x = "dimension A", y = "dimension B", color = "package", shape = NULL,
+       title = "Groups on dimensions A and B (3D MIRT)")
+save_plot(p, "map_3d_AB", 7.5, 5.5)
+
+groups |>
+  summarise(groups = n(), across(c(A, B, C), mean), .by = c(package, tradition)) |>
+  arrange(package, tradition) |>
+  knitr::kable(digits = 2)
+```
+
+The same map with some groups labelled. The labels are picked by hand: well-known groups, mostly at the ends of the two
+dimensions, a few in the middle.
+
+```{r map-labelled, fig.width = 10, fig.height = 7.5}
+# dx, dy, hjust: where the label goes, relative to the point
+map_labels <- tribble(
+  ~entry_id, ~label,                             ~dx,  ~dy, ~hjust,
+  # low A
+  224,  "Old Norse",                            0.08,    0, 0,
+  361,  "Classical Greek religion",                0, -0.13, 0.5,
+  788,  "Ugarit",                                  0,  0.13, 0.5,
+  1044, "Han imperial cult (Emperor Wu)",       0.08,    0, 0,
+  230,  "Mesopotamia",                          0.08,    0, 0,
+  1140, "Early medieval Confucianism",         -0.15, -0.13, 0,
+  859,  "Valentinians",                        -0.10,    0, 1,
+  1943, "Cult of Gauchito Gil",                 0.08,    0, 0,
+  # high B
+  1037, "Egypt, Third Intermediate Period",     0.08,    0, 0,
+  2433, "Seleucid Empire",                     -0.08,    0, 1,
+  492,  "Roman divination",                    -0.08,    0, 1,
+  937,  "Vestal Virgins",                      -0.08,    0, 1,
+  358,  "Gauḍīya Vaiṣṇava",                     0.08,    0, 0,
+  1677, "Royal Hittite religion",              -0.08,    0, 1,
+  2346, "Igbo",                                 0.08,    0, 0,
+  2349, "Methodism",                            0.02,  0.13, 0.5,
+  # high A
+  2451, "Ethiopian Orthodox",                   0.12,    0, 0,
+  486,  "Latter-day Saints (early)",            0.10,  0.12, 0.5,
+  # low B
+  950,  "Quakers",                             -0.08, -0.16, 0.5,
+  1371, "Twelver Shi'ism",                      0.08, -0.16, 0,
+  977,  "Chishti Sufis",                           0, -0.13, 0.5,
+  987,  "Parsis",                               0.02,  0.13, 0.5,
+  849,  "Handsome Lake (Seneca)",              -0.08,    0, 1,
+  # middle
+  424,  "Achaemenid religion",                 -0.08,  0.08, 1,
+  174,  "Matthew-James-Didache",                0.00, -0.14, 0.5)
+stopifnot(map_labels$entry_id %in% groups$entry_id, !anyDuplicated(map_labels$entry_id))
+
+labelled <- groups |> inner_join(map_labels, by = "entry_id")
+p <- ggplot(groups, aes(A, B, color = package, shape = tradition)) +
+  geom_point(data = \(d) filter(d, !entry_id %in% map_labels$entry_id), size = 1.8, alpha = 0.35) +
+  geom_point(data = labelled, size = 2.8, stroke = 1) +
+  ggrepel::geom_text_repel(  # force = 0: no automatic placement, only used for the white outline
+    data = labelled, aes(label = label), nudge_x = labelled$dx, nudge_y = labelled$dy, hjust = labelled$hjust, force = 0,
+    force_pull = 0, box.padding = 0, point.padding = 0, max.overlaps = Inf, min.segment.length = Inf, color = "grey15",
+    size = 3.3, bg.color = "white", bg.r = 0.15, show.legend = FALSE) +
+  scale_x_continuous(breaks = -3:1, expand = expansion(mult = c(0.05, 0.12))) +
+  scale_color_manual(values = package_colors) +
+  scale_shape_manual(values = c(Abrahamic = 16, other = 2)) +
+  labs(x = "A:  narrow monitoring, other gods permitted   \u2192   broad monitoring, good and exclusive god",
+       y = "B:  god without emotions, not human-like   \u2192   emotional, human-like, ruler-linked god",
+       color = "package", shape = NULL, title = "Groups on dimensions A and B (3D MIRT)")
+save_plot(p, "map_3d_AB_labelled", 10, 7.5)
+```
+
+# Groups over time
+
+Exploratory. Same set-up as the time plot of the packages (`3_lca_time.py`): a group counts at its start year, in 500-year
+windows moved in steps of 100 years, from 800 BCE. Line = mean position of the groups in the window; band = 95% bootstrap
+interval (groups resampled, positions kept fixed, so the uncertainty of the positions themselves is not included).
+Abrahamic and other groups are also shown separately, because the mix of the two changes a lot over time. Windows with fewer
+than `min_groups` groups are left out.
+
+```{r time, fig.width = 9, fig.height = 6.5}
+window <- 500
+min_groups <- 8
+centres <- seq(-800, (max(groups$year_from) - window / 2) %/% 100 * 100, 100)
+
+window_means <- function(d, n_boot = 2000) {
+  map(centres, \(m) {
+    P <- d |> filter(abs(year_from - m) <= window / 2) |> select(A, B, C) |> as.matrix()
+    if (nrow(P) < min_groups) return(tibble(centre = m, n = nrow(P), dimension = c("A", "B", "C"), mean = NA_real_, low = NA_real_, high = NA_real_))
+    boot <- replicate(n_boot, colMeans(P[sample(nrow(P), replace = TRUE), ]))
+    tibble(centre = m, n = nrow(P), dimension = colnames(P), mean = colMeans(P), low = apply(boot, 1, quantile, 0.025),
+           high = apply(boot, 1, quantile, 0.975))
+  }) |> list_rbind()
+}
+set.seed(1)
+over_time <- bind_rows(`all groups` = window_means(groups), Abrahamic = window_means(filter(groups, abrahamic == 1)),
+                       other = window_means(filter(groups, abrahamic == 0)), .id = "who") |>
+  mutate(who = factor(who, levels = c("all groups", "Abrahamic", "other")))
+write_csv(over_time, file.path(out_dir, "time_3d.csv"))
+
+dimension_names <- c(A = "A: broad monitoring, good and exclusive god", B = "B: emotional, human-like, ruler-linked god")
+year_label <- \(y) case_when(y < 0 ~ paste(-y, "BCE"), y == 0 ~ "0", .default = paste(y, "CE"))
+p <- over_time |>
+  filter(dimension %in% names(dimension_names)) |>
+  ggplot(aes(centre, mean, color = who, fill = who)) +
+  geom_hline(yintercept = 0, color = "grey70", linewidth = 0.3) +
+  geom_ribbon(aes(ymin = low, ymax = high), alpha = 0.13, color = NA) +
+  geom_line(aes(linewidth = who)) +
+  facet_wrap(~ dimension, ncol = 1, labeller = as_labeller(dimension_names)) +
+  scale_color_manual(values = c(`all groups` = "grey20", Abrahamic = "#7a4fc4", other = "#b5761a"), aesthetics = c("color", "fill")) +
+  scale_linewidth_manual(values = c(`all groups` = 1.1, Abrahamic = 0.8, other = 0.8)) +
+  scale_x_continuous(breaks = seq(-500, 1500, 500), labels = year_label) +
+  labs(x = "start year (centre of 500-year window)", y = "mean position", color = NULL, fill = NULL, linewidth = NULL,
+       title = "Positions on A and B by start year (3D MIRT)") +
+  theme(panel.grid.minor = element_blank(), legend.position = "top", strip.text = element_text(hjust = 0))
+save_plot(p, "time_3d_AB", 9, 6.5)
+```
+
+The A/B map per period. Coloured: groups that start in the period; grey: all other groups; black cross: mean of the period.
+
+```{r time-map, fig.width = 10, fig.height = 8}
+periods <- groups |>
+  mutate(period = cut(year_from, c(-Inf, 0, 1000, 1800, Inf), right = FALSE,
+                      labels = c("before 0 CE", "0 to 999 CE", "1000 to 1799 CE", "1800 CE and later"))) |>
+  mutate(period = fct_relabel(period, \(l) paste0(l, " (", table(period)[l], " groups)")))
+background <- map(levels(periods$period), \(l) periods |> filter(period != l) |> transmute(A, B, period = factor(l, levels(periods$period)))) |>
+  list_rbind()
+period_means <- periods |> summarise(across(c(A, B), mean), .by = period)
+p <- ggplot(periods, aes(A, B)) +
+  geom_point(data = background, color = "grey88", size = 1.1) +
+  geom_point(aes(color = package, shape = tradition), size = 1.9, alpha = 0.85) +
+  geom_point(data = period_means, shape = 4, size = 4.5, stroke = 1.6) +
+  facet_wrap(~ period) +
+  scale_color_manual(values = package_colors) +
+  scale_shape_manual(values = c(Abrahamic = 16, other = 2)) +
+  labs(x = "A:  narrow monitoring, other gods permitted   \u2192   broad monitoring, good and exclusive god",
+       y = "B:  god without emotions, not human-like   \u2192   emotional, human-like, ruler-linked god",
+       color = "package", shape = NULL, title = "Groups on A and B, by start year (3D MIRT)")
+save_plot(p, "map_3d_AB_time", 10, 8)
+```
+
+The same four panels with examples. The labels are picked by hand to cover each panel (the edges, the area around the mean,
+Abrahamic and other groups), not to make a point.
+
+```{r time-map-labelled, fig.width = 13, fig.height = 10.5}
+# dx, dy, hjust: where the label goes, relative to the point
+time_labels <- tribble(
+  ~entry_id, ~label,                       ~dx,   ~dy, ~hjust,
+  # before 0 CE
+  1044, "Han imperial cult",              0.08,     0, 0,
+  361,  "Classical Greek religion",          0, -0.14, 0.5,
+  230,  "Mesopotamia",                   -0.08,     0, 1,
+  492,  "Roman divination",              -0.08,     0, 1,
+  211,  "Amarna religion",                0.08,     0, 0,
+  424,  "Achaemenid religion",           -0.08,     0, 1,
+  1677, "Royal Hittite religion",         0.08,     0, 0,
+  1037, "Egypt, Third Interm. Period",    0.08,     0, 0,
+  1258, "Judah",                          0.00, -0.14, 0.5,
+  982,  "Samaritans",                     0.04,  0.14, 0.5,
+  456,  "Essenes",                        0.00, -0.14, 0.5,
+  # 0 to 999 CE
+  224,  "Old Norse",                      0.08,     0, 0,
+  1140, "Early medieval Confucianism",    0.00,  0.14, 0.5,
+  714,  "Tamil Śaiva Bhakti",             0.08,     0, 0,
+  859,  "Valentinians",                  -0.08,     0, 1,
+  182,  "Pauline Christianity",           0.08,     0, 0,
+  925,  "Rabbinic Judaism",              -0.08, -0.04, 1,
+  1653, "Visigothic Christianity",       -0.08,     0, 1,
+  2245, "Islamic Sicily",                 0.00,  0.14, 0.5,
+  2451, "Ethiopian Orthodox",             0.08,     0, 0,
+  1903, "'Abbāsids",                     -0.08, -0.04, 1,
+  2243, "Hui",                           -0.08,     0, 1,
+  # 1000 to 1799 CE
+  390,  "Dasara",                        -0.08,     0, 1,
+  383,  "Varkaris",                      -0.08,     0, 1,
+  860,  "Kimpa Vita",                    -0.08,     0, 1,
+  520,  "Cham Ahiér",                    -0.08,     0, 1,
+  2339, "Yorùbá",                         0.08,     0, 0,
+  358,  "Gauḍīya Vaiṣṇava",               0.00,  0.14, 0.5,
+  2264, "Puritans",                       0.08,     0, 0,
+  984,  "Calvinism",                      0.08, -0.04, 0,
+  977,  "Chishti Sufis",                  0.00, -0.14, 0.5,
+  1709, "Almohads",                      -0.04,  0.14, 0.5,
+  950,  "Quakers",                        0.00, -0.14, 0.5,
+  # 1800 CE and later
+  1943, "Cult of Gauchito Gil",           0.08,     0, 0,
+  2548, "Turkana",                       -0.08,     0, 1,
+  2180, "Cao Đài",                       -0.08,     0, 1,
+  2346, "Igbo",                           0.08,  0.04, 0,
+  395,  "Hare Krishna (ISKCON)",          0.00,  0.16, 0.5,
+  899,  "Nahdlatul Ulama",               -0.08,     0, 1,
+  1307, "Southern Baptists",             -0.08, -0.12, 0.7,
+  989,  "Opus Dei",                      -0.08,     0, 1,
+  486,  "Latter-day Saints",              0.08,     0, 0,
+  1371, "Twelver Shi'ism",                0.00, -0.16, 0.5)
+stopifnot(time_labels$entry_id %in% groups$entry_id, !anyDuplicated(time_labels$entry_id))
+
+labelled <- periods |> inner_join(time_labels, by = "entry_id")
+p <- p +
+  geom_point(data = labelled, shape = 17, size = 3.6, color = "white") +  # hides the smaller marker underneath
+  geom_point(data = labelled, aes(color = package, shape = tradition), size = 3, stroke = 1.1, show.legend = FALSE) +
+  ggrepel::geom_text_repel(  # force = 0: no automatic placement, only used for the white outline
+    data = labelled, aes(label = label), nudge_x = labelled$dx, nudge_y = labelled$dy, hjust = labelled$hjust, force = 0,
+    force_pull = 0, box.padding = 0, point.padding = 0, max.overlaps = Inf, min.segment.length = Inf, color = "grey10",
+    size = 3.4, bg.color = "white", bg.r = 0.15) +
+  scale_x_continuous(breaks = -3:1, expand = expansion(mult = c(0.05, 0.22)))
+save_plot(p, "map_3d_AB_time_labelled", 13, 10.5)
+```
+
+## Raw answers over time
+
+The "two steps" without the MIRT model: first broad monitoring with a good, exclusive god, later also a god without emotions. Share "Yes"
+on the raw answers, by start year and tradition (n = groups answering; periods with fewer than 5 are left out). The last two panels combine answers:
+*good and exclusive god, broad monitoring* = unquestionably good, other gods not permitted, and at least 90% of the answered monitoring questions "Yes";
+*the same, and no emotions* = also "No" on both emotion questions.
+
+```{r raw-time, fig.width = 10, fig.height = 8}
+raw <- as_tibble(x) |>
+  mutate(entry_id = shared$entry_id,
+         monitoring = rowMeans(x[, questions$question_short[questions$family == "mon"]], na.rm = TRUE)) |>
+  left_join(select(groups, entry_id, year_from, kind = tradition), by = "entry_id") |>
+  left_join(select(entries, entry_id, religion = tradition), by = "entry_id") |>
+  mutate(who = case_when(religion == "christian" ~ "Christian", religion == "islamic" ~ "Islamic", religion == "jewish" ~ "Jewish", .default = "other"),
+         period = cut(year_from, c(-Inf, 0, 600, 1200, 1800, Inf), right = FALSE,
+                      labels = c("before 0", "0-599", "600-1199", "1200-1799", "1800+")),
+         step1 = `is unquestionably good` == 1 & `permissible to worship other god?` == 0 & monitoring >= 0.9,
+         step2 = step1 & `positive emotion` == 0 & `negative emotion` == 0)
+raw_panels <- c(monitoring = "share of monitoring questions Yes", `is unquestionably good` = "unquestionably good",
+                `permissible to worship other god?` = "other gods permitted", `is anthropomorphic` = "human-like",
+                `positive emotion` = "positive emotion", `negative emotion` = "negative emotion",
+                step1 = "good and exclusive god, broad monitoring", step2 = "the same, and no emotions")
+raw_time <- raw |>
+  select(who, period, all_of(names(raw_panels))) |>
+  mutate(across(all_of(names(raw_panels)), as.numeric)) |>
+  pivot_longer(all_of(names(raw_panels)), names_to = "variable", values_to = "value") |>
+  filter(!is.na(value)) |>
+  summarise(n = n(), share = mean(value), .by = c(who, period, variable)) |>
+  mutate(variable = factor(raw_panels[variable], levels = raw_panels))
+write_csv(raw_time, file.path(out_dir, "raw_time.csv"))
+p <- raw_time |>
+  filter(n >= 5) |>
+  ggplot(aes(period, share, color = who, group = who)) +
+  geom_line(linewidth = 0.8) +
+  geom_point(aes(size = n)) +
+  facet_wrap(~ variable, ncol = 2) +
+  scale_color_manual(values = c(Christian = "#7a4fc4", Islamic = "#1b8a6b", Jewish = "#c43d6b", other = "#b5761a")) +
+  scale_size_area(max_size = 4.5, breaks = c(10, 30, 60)) +
+  scale_y_continuous(labels = scales::percent, limits = c(0, 1)) +
+  labs(x = "start year", y = NULL, color = NULL, size = "groups", title = "Raw answers by start year and tradition") +
+  theme(panel.grid.minor = element_blank())
+save_plot(p, "raw_time", 10, 10)
+```
+
+# Dimensions and packages
+
+How much of each dimension do the packages account for (R2 of the scores on the package)?
+
+```{r r2}
+map_dbl(c(A = "A", B = "B", C = "C"), \(k) summary(lm(reformulate("package", k), groups))$r.squared) |> round(2)
+```
+
+# Checks
+
+Each variant is compared with the main solution of the same size, after matching the dimensions (order and sign):
+
+- `congruence`: Tucker's congruence of the loadings on the shared questions (1 = same dimension; > .95 is usually read as equal,
+  .85 to .94 as fairly similar);
+- `r_scores`: correlation of the positions of the groups.
+
+```{r checks}
+congruence <- function(a, b) sum(a * b) / sqrt(sum(a^2) * sum(b^2))
+permutations <- function(v) {
+  if (length(v) == 1) return(list(v))
+  unlist(lapply(seq_along(v), \(i) lapply(permutations(v[-i]), \(p) c(v[i], p))), recursive = FALSE)
+}
+
+compare <- function(f, ref) {
+  sol <- solution(f)
+  shared_q <- intersect(rownames(sol$F), rownames(ref$F))
+  D <- ncol(ref$F)
+  C <- outer(1:D, 1:D, Vectorize(\(i, j) congruence(ref$F[shared_q, i], sol$F[shared_q, j])))
+  perms <- permutations(1:D)
+  best <- perms[[which.max(map_dbl(perms, \(p) sum(abs(C[cbind(1:D, p)]))))]]
+  sign <- sign(C[cbind(1:D, best)])
+  tibble(dimension = str_remove(colnames(ref$F), "^.D "), congruence = C[cbind(1:D, best)] * sign,
+         r_scores = map_dbl(1:D, \(i) cor(ref$S[, i], sol$S[, best[i]] * sign[i])),
+         logLik = extract.mirt(f, "logLik"), converged = extract.mirt(f, "converged"))
+}
+
+variants <- list()
+for (D in 2:3) {
+  m <- paste0(D, "D")
+  variants[[paste(m, "prior sd 1")]] <- cached(fit_dir, paste0("sd1_", m), fit_mirt(x, D, sd = 1))
+  variants[[paste(m, "prior sd 4")]] <- cached(fit_dir, paste0("sd4_", m), fit_mirt(x, D, sd = 4))
+  variants[[paste(m, "no near-constant")]] <-
+    cached(fit_dir, paste0("noconst_", m), fit_mirt(x[, setdiff(colnames(x), near_constant)], D))
+  for (s in 1:4) variants[[paste(m, "random start", s)]] <-
+    cached(fit_dir, paste0("start", s, "_", m), fit_mirt(x, D, random_start = TRUE, seed = s))
+}
+checks <- imap(variants, \(f, v) compare(f, main[[str_sub(v, 1, 2)]]) |> mutate(variant = v, .before = 1)) |> list_rbind()
+checks |> knitr::kable(digits = 2)
+```

@@ -1,3 +1,9 @@
+# Folders, relative to preprocessing/ (the scripts are run from there).
+# DATA_DIR: the DRH tables (unzipped SCCSR dump). For a new dump, point this at its folder.
+# OUT_DIR: everything the preprocessing writes; temporal/ and relations/ read from here.
+DATA_DIR = "../data/sccsrv3"
+OUT_DIR = "../data/preprocessed"
+
 question_coding = {
     # monitoring (n=20)
     "2861": "murder other religions", 
@@ -56,7 +62,7 @@ infer_yes = [3218]
 # Polls included
 polls = ["Religious Group (v6)", "Religious Group (v5)", "Religious Text (v1.0)"]
 
-# Covariate yes/no questions (related ids; see curate_covariates.py)
+# Covariate yes/no questions (related ids; see 2_curate_covariates.py)
 # short names follow the group wording; several text questions ask something else (question_name is kept per poll)
 covariate_coding = {
     # religion and politics
@@ -112,60 +118,3 @@ social_complexity_levels = {
 social_complexity_labels = {1: "band", 2: "tribe", 3: "chiefdom", 4: "state", 5: "empire"}
 # "A band" is translated as "a group" (French, Chinese), and chosen for e.g. Wu Zetian's State Buddhism: not coded
 social_complexity_mistranslated = ["Un groupe", "一个团体"]
-
-# Manually going through inconsistent answers (2024-04-09)
-correct_answers = [
-    # entry_id, question_id, answer
-    [211, 3218, 0],
-    [211, 3218, 1],
-    [439, 2883, 1],
-    [439, 2883, 0],
-    [439, 2902, 0],
-    [439, 2911, 0],
-    [439, 2917, 1],
-    [439, 2917, 0],
-    [439, 2970, 1], # matters: but also seeing 0 on website (2026)
-    [441, 2928, 1],
-    [441, 2928, 0],
-    [580, 2941, 1],
-    [580, 2941, 0],
-    [645, 4962, 1],
-    [645, 4963, 1],
-    [645, 4970, 1],
-    [645, 4980, 1],
-    [684, 4849, 1],
-    [684, 4849, 0],
-    [1038, 4849, 1],
-    [1038, 4858, 1],
-    [1101, 4833, 0],
-    [1234, 4972, 1],
-    [1268, 4978, 1],
-    [1508, 8150, 1],
-    [1508, 8151, 1],
-    [1508, 8152, 1],
-    [1508, 8165, -1],
-    [1508, 8167, 1],
-    [1508, 8171, 1],
-    [1535, 4835, 0],
-    [1535, 4855, 0],
-    [1785, 8150, 1],
-    [1785, 8173, 1],
-    [1875, 7993, 1],
-    [1985, 4853, -1], # matters: not sure whether correct.
-    [1985, 4854, -1], # matters: not sure whether correct.
-    [2052, 4830, 0],
-    [2052, 4830, 1],
-    [2052, 4854, 0],
-    [2052, 4854, 1],
-    [2054, 4833, 0],
-    [2054, 4833, 1],
-    [2054, 4849, 0],
-    [2054, 4849, 1],
-    [2059, 8017, 1], # matters (but only text): check again.
-    [2059, 8018, 1], # matters (but only text): check again.
-    [2059, 8023, 1], # matters (but only text): check again.
-    [2074, 4827, 1], # this is superquestion so might not matter.
-    [2079, 8018, 1],
-    [2272, 7998, 1],
-    [2272, 7998, 0],
-]

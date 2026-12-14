@@ -1,0 +1,441 @@
+question,kind,year,share,n
+causal efficacy the world,Abrahamic,-250,0.8,5
+causal efficacy the world,Abrahamic,250,0.9428571428571428,35
+causal efficacy the world,Abrahamic,750,1,24
+causal efficacy the world,Abrahamic,1250,0.9629629629629629,27
+causal efficacy the world,not Abrahamic,-2750,1,2
+causal efficacy the world,not Abrahamic,-2250,1,1
+causal efficacy the world,not Abrahamic,-1750,1,9
+causal efficacy the world,not Abrahamic,-1250,1,8
+causal efficacy the world,not Abrahamic,-750,1,18
+causal efficacy the world,not Abrahamic,-250,0.9375,16
+causal efficacy the world,not Abrahamic,250,0.75,8
+causal efficacy the world,not Abrahamic,750,0.8181818181818182,11
+causal efficacy the world,not Abrahamic,1250,0.75,4
+communicates with living,Abrahamic,-250,0.8,5
+communicates with living,Abrahamic,250,0.9333333333333333,30
+communicates with living,Abrahamic,750,0.9130434782608695,23
+communicates with living,Abrahamic,1250,0.88,25
+communicates with living,not Abrahamic,-2750,0.5,2
+communicates with living,not Abrahamic,-2250,1,1
+communicates with living,not Abrahamic,-1750,1,9
+communicates with living,not Abrahamic,-1250,1,5
+communicates with living,not Abrahamic,-750,0.9375,16
+communicates with living,not Abrahamic,-250,0.8,15
+communicates with living,not Abrahamic,250,0.6,5
+communicates with living,not Abrahamic,750,0.8,10
+communicates with living,not Abrahamic,1250,0.75,4
+conversion non-religionists,Abrahamic,250,0.7692307692307693,26
+conversion non-religionists,Abrahamic,750,0.95,20
+conversion non-religionists,Abrahamic,1250,0.8823529411764706,17
+conversion non-religionists,not Abrahamic,-2750,0,3
+conversion non-religionists,not Abrahamic,-2250,0,3
+conversion non-religionists,not Abrahamic,-1750,0.16666666666666669,6
+conversion non-religionists,not Abrahamic,-1250,0,8
+conversion non-religionists,not Abrahamic,-750,0.052631578947368425,19
+conversion non-religionists,not Abrahamic,-250,0.2666666666666667,15
+conversion non-religionists,not Abrahamic,250,0.6,5
+conversion non-religionists,not Abrahamic,750,0.5714285714285714,7
+conversion non-religionists,not Abrahamic,1250,0.4,5
+disrespecting elders,Abrahamic,-250,1,3
+disrespecting elders,Abrahamic,250,0.875,24
+disrespecting elders,Abrahamic,750,1,19
+disrespecting elders,Abrahamic,1250,0.9411764705882353,17
+disrespecting elders,not Abrahamic,-2750,1,3
+disrespecting elders,not Abrahamic,-2250,1,1
+disrespecting elders,not Abrahamic,-1750,0.8571428571428571,7
+disrespecting elders,not Abrahamic,-1250,0.875,8
+disrespecting elders,not Abrahamic,-750,0.6923076923076923,13
+disrespecting elders,not Abrahamic,-250,0.7058823529411765,17
+disrespecting elders,not Abrahamic,250,0.8333333333333334,6
+disrespecting elders,not Abrahamic,750,0.7142857142857143,7
+disrespecting elders,not Abrahamic,1250,1,6
+economic fairness,Abrahamic,-250,1,3
+economic fairness,Abrahamic,250,0.8181818181818181,22
+economic fairness,Abrahamic,750,0.8571428571428571,21
+economic fairness,Abrahamic,1250,1,16
+economic fairness,not Abrahamic,-2750,0.5,2
+economic fairness,not Abrahamic,-2250,1,3
+economic fairness,not Abrahamic,-1750,0.7142857142857143,7
+economic fairness,not Abrahamic,-1250,0.5714285714285714,7
+economic fairness,not Abrahamic,-750,0.26666666666666666,15
+economic fairness,not Abrahamic,-250,0.3076923076923077,13
+economic fairness,not Abrahamic,250,0.5,4
+economic fairness,not Abrahamic,750,0.8571428571428571,7
+economic fairness,not Abrahamic,1250,0.5,4
+elite ties,Abrahamic,-250,0.16666666666666669,6
+elite ties,Abrahamic,250,0.32432432432432434,37
+elite ties,Abrahamic,750,0.5,24
+elite ties,Abrahamic,1250,0.24137931034482757,29
+elite ties,not Abrahamic,-2750,0.5,2
+elite ties,not Abrahamic,-2250,0,1
+elite ties,not Abrahamic,-1750,0.7,10
+elite ties,not Abrahamic,-1250,0.5,8
+elite ties,not Abrahamic,-750,0.55,20
+elite ties,not Abrahamic,-250,0.8125,16
+elite ties,not Abrahamic,250,0.2857142857142857,7
+elite ties,not Abrahamic,750,0.5454545454545454,11
+elite ties,not Abrahamic,1250,0.8,5
+gossiping,Abrahamic,-250,1,1
+gossiping,Abrahamic,250,0.8260869565217391,23
+gossiping,Abrahamic,750,0.8947368421052632,19
+gossiping,Abrahamic,1250,0.9411764705882353,17
+gossiping,not Abrahamic,-2750,0.5,2
+gossiping,not Abrahamic,-2250,1,1
+gossiping,not Abrahamic,-1750,0.6,5
+gossiping,not Abrahamic,-1250,0.5,6
+gossiping,not Abrahamic,-750,0.2857142857142857,14
+gossiping,not Abrahamic,-250,0,8
+gossiping,not Abrahamic,250,0.5,4
+gossiping,not Abrahamic,750,0.5,6
+gossiping,not Abrahamic,1250,0.8,5
+honouring oaths,Abrahamic,-250,1,4
+honouring oaths,Abrahamic,250,0.9259259259259259,27
+honouring oaths,Abrahamic,750,0.9047619047619048,21
+honouring oaths,Abrahamic,1250,0.8823529411764706,17
+honouring oaths,not Abrahamic,-2750,1,3
+honouring oaths,not Abrahamic,-2250,1,3
+honouring oaths,not Abrahamic,-1750,0.875,8
+honouring oaths,not Abrahamic,-1250,1,11
+honouring oaths,not Abrahamic,-750,0.9473684210526315,19
+honouring oaths,not Abrahamic,-250,0.8947368421052632,19
+honouring oaths,not Abrahamic,250,0.8,5
+honouring oaths,not Abrahamic,750,0.8571428571428571,7
+honouring oaths,not Abrahamic,1250,0.8333333333333334,6
+indirect causal efficacy the world,Abrahamic,-250,0.8,5
+indirect causal efficacy the world,Abrahamic,250,0.875,32
+indirect causal efficacy the world,Abrahamic,750,0.43478260869565216,23
+indirect causal efficacy the world,Abrahamic,1250,0.7407407407407407,27
+indirect causal efficacy the world,not Abrahamic,-2750,1,2
+indirect causal efficacy the world,not Abrahamic,-1750,0.8571428571428571,7
+indirect causal efficacy the world,not Abrahamic,-1250,1,5
+indirect causal efficacy the world,not Abrahamic,-750,1,14
+indirect causal efficacy the world,not Abrahamic,-250,1,12
+indirect causal efficacy the world,not Abrahamic,250,0.875,8
+indirect causal efficacy the world,not Abrahamic,750,0.8888888888888888,9
+indirect causal efficacy the world,not Abrahamic,1250,0.25,4
+is anthropomorphic,Abrahamic,-250,0.2,5
+is anthropomorphic,Abrahamic,250,0.7222222222222222,36
+is anthropomorphic,Abrahamic,750,0.34782608695652184,23
+is anthropomorphic,Abrahamic,1250,0.5555555555555557,27
+is anthropomorphic,not Abrahamic,-2750,1,2
+is anthropomorphic,not Abrahamic,-2250,1,1
+is anthropomorphic,not Abrahamic,-1750,0.9,10
+is anthropomorphic,not Abrahamic,-1250,1,5
+is anthropomorphic,not Abrahamic,-750,0.9473684210526315,19
+is anthropomorphic,not Abrahamic,-250,0.8571428571428571,21
+is anthropomorphic,not Abrahamic,250,0.6666666666666666,9
+is anthropomorphic,not Abrahamic,750,0.8,10
+is anthropomorphic,not Abrahamic,1250,1,5
+is chthonic,Abrahamic,-250,0.16666666666666669,6
+is chthonic,Abrahamic,250,0.02702702702702705,37
+is chthonic,Abrahamic,750,0.08333333333333333,24
+is chthonic,Abrahamic,1250,0.10344827586206896,29
+is chthonic,not Abrahamic,-2750,0.5,2
+is chthonic,not Abrahamic,-2250,0,1
+is chthonic,not Abrahamic,-1750,0.3,10
+is chthonic,not Abrahamic,-1250,0.16666666666666666,6
+is chthonic,not Abrahamic,-750,0.2777777777777778,18
+is chthonic,not Abrahamic,-250,0.20000000000000004,15
+is chthonic,not Abrahamic,250,0.14285714285714288,7
+is chthonic,not Abrahamic,750,0.1818181818181818,11
+is chthonic,not Abrahamic,1250,0,5
+is sky deity,Abrahamic,-250,0.16666666666666669,6
+is sky deity,Abrahamic,250,0.5,38
+is sky deity,Abrahamic,750,0.33333333333333337,24
+is sky deity,Abrahamic,1250,0.3928571428571429,28
+is sky deity,not Abrahamic,-2750,1,2
+is sky deity,not Abrahamic,-2250,1,1
+is sky deity,not Abrahamic,-1750,0.9,10
+is sky deity,not Abrahamic,-1250,1,5
+is sky deity,not Abrahamic,-750,0.631578947368421,19
+is sky deity,not Abrahamic,-250,0.95,20
+is sky deity,not Abrahamic,250,0.625,8
+is sky deity,not Abrahamic,750,0.5,12
+is sky deity,not Abrahamic,1250,0.6,5
+is unquestionably good,Abrahamic,-250,0.8,5
+is unquestionably good,Abrahamic,250,0.9705882352941176,34
+is unquestionably good,Abrahamic,750,1,24
+is unquestionably good,Abrahamic,1250,1,28
+is unquestionably good,not Abrahamic,-2750,0,2
+is unquestionably good,not Abrahamic,-2250,0,1
+is unquestionably good,not Abrahamic,-1750,0.5555555555555556,9
+is unquestionably good,not Abrahamic,-1250,0.6,5
+is unquestionably good,not Abrahamic,-750,0.4117647058823529,17
+is unquestionably good,not Abrahamic,-250,0.5714285714285714,14
+is unquestionably good,not Abrahamic,250,0.625,8
+is unquestionably good,not Abrahamic,750,0.8,10
+is unquestionably good,not Abrahamic,1250,1,4
+knowledge this world,Abrahamic,-250,0.8,5
+knowledge this world,Abrahamic,250,0.9722222222222222,36
+knowledge this world,Abrahamic,750,1,24
+knowledge this world,Abrahamic,1250,1,29
+knowledge this world,not Abrahamic,-2750,1,2
+knowledge this world,not Abrahamic,-2250,1,1
+knowledge this world,not Abrahamic,-1750,1,10
+knowledge this world,not Abrahamic,-1250,1,9
+knowledge this world,not Abrahamic,-750,1,18
+knowledge this world,not Abrahamic,-250,0.9473684210526315,19
+knowledge this world,not Abrahamic,250,0.8888888888888888,9
+knowledge this world,not Abrahamic,750,1,11
+knowledge this world,not Abrahamic,1250,1,6
+laziness,Abrahamic,-250,1,2
+laziness,Abrahamic,250,0.7916666666666666,24
+laziness,Abrahamic,750,1,20
+laziness,Abrahamic,1250,0.9411764705882353,17
+laziness,not Abrahamic,-2750,1,2
+laziness,not Abrahamic,-2250,1,1
+laziness,not Abrahamic,-1750,0.6666666666666666,6
+laziness,not Abrahamic,-1250,0.5,4
+laziness,not Abrahamic,-750,0.46153846153846156,13
+laziness,not Abrahamic,-250,0.4615384615384615,13
+laziness,not Abrahamic,250,0.6,5
+laziness,not Abrahamic,750,0.7142857142857143,7
+laziness,not Abrahamic,1250,0.75,4
+lying,Abrahamic,-250,1,3
+lying,Abrahamic,250,0.96,25
+lying,Abrahamic,750,1,20
+lying,Abrahamic,1250,1,18
+lying,not Abrahamic,-2750,1,2
+lying,not Abrahamic,-2250,1,2
+lying,not Abrahamic,-1750,0.8571428571428571,7
+lying,not Abrahamic,-1250,0.875,8
+lying,not Abrahamic,-750,0.6,15
+lying,not Abrahamic,-250,0.8,15
+lying,not Abrahamic,250,0.7142857142857143,7
+lying,not Abrahamic,750,0.7142857142857143,7
+lying,not Abrahamic,1250,0.8,5
+murder coreligionists,Abrahamic,-250,1,3
+murder coreligionists,Abrahamic,250,0.8888888888888888,27
+murder coreligionists,Abrahamic,750,0.8947368421052632,19
+murder coreligionists,Abrahamic,1250,0.7222222222222221,18
+murder coreligionists,not Abrahamic,-2750,1,2
+murder coreligionists,not Abrahamic,-2250,1,2
+murder coreligionists,not Abrahamic,-1750,0.75,8
+murder coreligionists,not Abrahamic,-1250,0.8571428571428571,7
+murder coreligionists,not Abrahamic,-750,0.8888888888888888,18
+murder coreligionists,not Abrahamic,-250,0.5625,16
+murder coreligionists,not Abrahamic,250,0.75,4
+murder coreligionists,not Abrahamic,750,0.8571428571428571,7
+murder coreligionists,not Abrahamic,1250,0.8333333333333334,6
+murder out-group,Abrahamic,-250,0.6666666666666666,3
+murder out-group,Abrahamic,250,0.8461538461538461,26
+murder out-group,Abrahamic,750,0.8947368421052632,19
+murder out-group,Abrahamic,1250,0.7222222222222221,18
+murder out-group,not Abrahamic,-2750,0.6666666666666666,3
+murder out-group,not Abrahamic,-2250,1,1
+murder out-group,not Abrahamic,-1750,0.5714285714285714,7
+murder out-group,not Abrahamic,-1250,0.25,4
+murder out-group,not Abrahamic,-750,0.7857142857142857,14
+murder out-group,not Abrahamic,-250,0.5333333333333333,15
+murder out-group,not Abrahamic,250,0.75,4
+murder out-group,not Abrahamic,750,0.7142857142857143,7
+murder out-group,not Abrahamic,1250,0.6666666666666666,6
+negative emotion,Abrahamic,-250,1,5
+negative emotion,Abrahamic,250,0.78125,32
+negative emotion,Abrahamic,750,0.8695652173913043,23
+negative emotion,Abrahamic,1250,0.6538461538461539,26
+negative emotion,not Abrahamic,-2750,1,2
+negative emotion,not Abrahamic,-2250,1,1
+negative emotion,not Abrahamic,-1750,1,8
+negative emotion,not Abrahamic,-1250,0.8,5
+negative emotion,not Abrahamic,-750,0.875,16
+negative emotion,not Abrahamic,-250,0.9166666666666666,12
+negative emotion,not Abrahamic,250,0.5,6
+negative emotion,not Abrahamic,750,0.3,10
+negative emotion,not Abrahamic,1250,0.25,4
+non-lethal fighting,Abrahamic,-250,1,1
+non-lethal fighting,Abrahamic,250,0.8421052631578947,19
+non-lethal fighting,Abrahamic,750,1,18
+non-lethal fighting,Abrahamic,1250,0.8823529411764706,17
+non-lethal fighting,not Abrahamic,-2750,1,2
+non-lethal fighting,not Abrahamic,-2250,1,1
+non-lethal fighting,not Abrahamic,-1750,0.6666666666666666,6
+non-lethal fighting,not Abrahamic,-1250,0.25,4
+non-lethal fighting,not Abrahamic,-750,0.33333333333333337,15
+non-lethal fighting,not Abrahamic,-250,0.25,12
+non-lethal fighting,not Abrahamic,250,0.25,4
+non-lethal fighting,not Abrahamic,750,0.8333333333333334,6
+non-lethal fighting,not Abrahamic,1250,0.6,5
+performance of rituals,Abrahamic,-250,1,3
+performance of rituals,Abrahamic,250,0.9615384615384616,26
+performance of rituals,Abrahamic,750,1,21
+performance of rituals,Abrahamic,1250,1,18
+performance of rituals,not Abrahamic,-2750,1,4
+performance of rituals,not Abrahamic,-2250,1,3
+performance of rituals,not Abrahamic,-1750,1,7
+performance of rituals,not Abrahamic,-1250,1,12
+performance of rituals,not Abrahamic,-750,1,21
+performance of rituals,not Abrahamic,-250,0.9523809523809523,21
+performance of rituals,not Abrahamic,250,1,8
+performance of rituals,not Abrahamic,750,0.8888888888888888,9
+performance of rituals,not Abrahamic,1250,1,6
+permissible to worship other god?,Abrahamic,-250,0,5
+permissible to worship other god?,Abrahamic,250,0.13888888888888892,36
+permissible to worship other god?,Abrahamic,750,0.2608695652173913,23
+permissible to worship other god?,Abrahamic,1250,0.10344827586206898,29
+permissible to worship other god?,not Abrahamic,-2750,1,2
+permissible to worship other god?,not Abrahamic,-2250,1,1
+permissible to worship other god?,not Abrahamic,-1750,0.8888888888888888,9
+permissible to worship other god?,not Abrahamic,-1250,0.8571428571428571,7
+permissible to worship other god?,not Abrahamic,-750,0.95,20
+permissible to worship other god?,not Abrahamic,-250,1,16
+permissible to worship other god?,not Abrahamic,250,0.8333333333333334,6
+permissible to worship other god?,not Abrahamic,750,1,11
+permissible to worship other god?,not Abrahamic,1250,0.5,4
+personal hygiene,Abrahamic,-250,1,2
+personal hygiene,Abrahamic,250,0.5263157894736843,19
+personal hygiene,Abrahamic,750,0.8947368421052632,19
+personal hygiene,Abrahamic,1250,0.7692307692307693,13
+personal hygiene,not Abrahamic,-2750,1,3
+personal hygiene,not Abrahamic,-2250,1,1
+personal hygiene,not Abrahamic,-1750,0.8333333333333334,6
+personal hygiene,not Abrahamic,-1250,0.5,6
+personal hygiene,not Abrahamic,-750,0.5714285714285714,14
+personal hygiene,not Abrahamic,-250,0.5625,16
+personal hygiene,not Abrahamic,250,0.25,4
+personal hygiene,not Abrahamic,750,0.8571428571428571,7
+personal hygiene,not Abrahamic,1250,0.8333333333333334,6
+positive emotion,Abrahamic,-250,1,5
+positive emotion,Abrahamic,250,0.9393939393939394,33
+positive emotion,Abrahamic,750,1,23
+positive emotion,Abrahamic,1250,0.8928571428571429,28
+positive emotion,not Abrahamic,-2750,1,2
+positive emotion,not Abrahamic,-2250,1,1
+positive emotion,not Abrahamic,-1750,1,8
+positive emotion,not Abrahamic,-1250,0.8,5
+positive emotion,not Abrahamic,-750,0.9375,16
+positive emotion,not Abrahamic,-250,0.9166666666666666,12
+positive emotion,not Abrahamic,250,0.6666666666666666,6
+positive emotion,not Abrahamic,750,0.7272727272727273,11
+positive emotion,not Abrahamic,1250,0.75,4
+possesses hunger,Abrahamic,-250,0,5
+possesses hunger,Abrahamic,250,0.05555555555555554,36
+possesses hunger,Abrahamic,750,0.391304347826087,23
+possesses hunger,Abrahamic,1250,0.20689655172413796,29
+possesses hunger,not Abrahamic,-2750,0,1
+possesses hunger,not Abrahamic,-2250,1,1
+possesses hunger,not Abrahamic,-1750,0.75,8
+possesses hunger,not Abrahamic,-1250,0.75,4
+possesses hunger,not Abrahamic,-750,0.6363636363636364,11
+possesses hunger,not Abrahamic,-250,0.6666666666666666,12
+possesses hunger,not Abrahamic,250,0.4,5
+possesses hunger,not Abrahamic,750,0.10000000000000002,10
+possesses hunger,not Abrahamic,1250,0,4
+property crimes,Abrahamic,-250,1,3
+property crimes,Abrahamic,250,0.8695652173913043,23
+property crimes,Abrahamic,750,1,20
+property crimes,Abrahamic,1250,1,17
+property crimes,not Abrahamic,-2750,1,3
+property crimes,not Abrahamic,-2250,1,2
+property crimes,not Abrahamic,-1750,0.875,8
+property crimes,not Abrahamic,-1250,0.8333333333333334,6
+property crimes,not Abrahamic,-750,1,16
+property crimes,not Abrahamic,-250,0.6842105263157895,19
+property crimes,not Abrahamic,250,0.6666666666666666,6
+property crimes,not Abrahamic,750,0.8571428571428571,7
+property crimes,not Abrahamic,1250,0.8333333333333334,6
+prosocial norm adherence,Abrahamic,-250,1,4
+prosocial norm adherence,Abrahamic,250,0.967741935483871,31
+prosocial norm adherence,Abrahamic,750,1,21
+prosocial norm adherence,Abrahamic,1250,1,18
+prosocial norm adherence,not Abrahamic,-2750,1,5
+prosocial norm adherence,not Abrahamic,-2250,1,4
+prosocial norm adherence,not Abrahamic,-1750,1,10
+prosocial norm adherence,not Abrahamic,-1250,0.6363636363636364,11
+prosocial norm adherence,not Abrahamic,-750,0.95,20
+prosocial norm adherence,not Abrahamic,-250,0.8518518518518519,27
+prosocial norm adherence,not Abrahamic,250,1,7
+prosocial norm adherence,not Abrahamic,750,0.7777777777777778,9
+prosocial norm adherence,not Abrahamic,1250,0.7142857142857143,7
+ritual observance,Abrahamic,-250,1,3
+ritual observance,Abrahamic,250,0.9615384615384616,26
+ritual observance,Abrahamic,750,0.8095238095238095,21
+ritual observance,Abrahamic,1250,0.9444444444444444,18
+ritual observance,not Abrahamic,-2750,1,3
+ritual observance,not Abrahamic,-2250,1,3
+ritual observance,not Abrahamic,-1750,0.8888888888888888,9
+ritual observance,not Abrahamic,-1250,1,13
+ritual observance,not Abrahamic,-750,1,21
+ritual observance,not Abrahamic,-250,1,23
+ritual observance,not Abrahamic,250,1,6
+ritual observance,not Abrahamic,750,0.8888888888888888,9
+ritual observance,not Abrahamic,1250,1,7
+sex,Abrahamic,-250,1,3
+sex,Abrahamic,250,0.9615384615384616,26
+sex,Abrahamic,750,1,20
+sex,Abrahamic,1250,1,18
+sex,not Abrahamic,-2750,1,2
+sex,not Abrahamic,-2250,1,2
+sex,not Abrahamic,-1750,0.5714285714285714,7
+sex,not Abrahamic,-1250,0.75,8
+sex,not Abrahamic,-750,0.8235294117647058,17
+sex,not Abrahamic,-250,0.5333333333333333,15
+sex,not Abrahamic,250,0.6666666666666666,3
+sex,not Abrahamic,750,0.625,8
+sex,not Abrahamic,1250,0.8,5
+shirking risk,Abrahamic,-250,1,1
+shirking risk,Abrahamic,250,0.5263157894736842,19
+shirking risk,Abrahamic,750,0.9411764705882353,17
+shirking risk,Abrahamic,1250,0.8666666666666667,15
+shirking risk,not Abrahamic,-2750,0,2
+shirking risk,not Abrahamic,-2250,0,1
+shirking risk,not Abrahamic,-1750,0.6,5
+shirking risk,not Abrahamic,-1250,0.33333333333333337,3
+shirking risk,not Abrahamic,-750,0.3,10
+shirking risk,not Abrahamic,-250,0.4615384615384615,13
+shirking risk,not Abrahamic,250,0.6,5
+shirking risk,not Abrahamic,750,0.5,6
+shirking risk,not Abrahamic,1250,0.5,4
+sorcery,Abrahamic,-250,1,2
+sorcery,Abrahamic,250,0.9565217391304348,23
+sorcery,Abrahamic,750,1,20
+sorcery,Abrahamic,1250,1,18
+sorcery,not Abrahamic,-2750,0.33333333333333337,3
+sorcery,not Abrahamic,-2250,0.6666666666666666,3
+sorcery,not Abrahamic,-1750,0.6666666666666666,6
+sorcery,not Abrahamic,-1250,0.6,5
+sorcery,not Abrahamic,-750,0.5333333333333333,15
+sorcery,not Abrahamic,-250,0.3529411764705882,17
+sorcery,not Abrahamic,250,0.75,4
+sorcery,not Abrahamic,750,0.625,8
+sorcery,not Abrahamic,1250,0.4,5
+supernatural monitoring present,Abrahamic,-250,0.8,5
+supernatural monitoring present,Abrahamic,250,0.8000000000000002,45
+supernatural monitoring present,Abrahamic,750,0.88,25
+supernatural monitoring present,Abrahamic,1250,0.625,32
+supernatural monitoring present,not Abrahamic,-2750,0.8333333333333334,6
+supernatural monitoring present,not Abrahamic,-2250,1,5
+supernatural monitoring present,not Abrahamic,-1750,0.8461538461538461,13
+supernatural monitoring present,not Abrahamic,-1250,0.9333333333333333,15
+supernatural monitoring present,not Abrahamic,-750,0.8518518518518519,27
+supernatural monitoring present,not Abrahamic,-250,0.9047619047619049,42
+supernatural monitoring present,not Abrahamic,250,0.6428571428571429,14
+supernatural monitoring present,not Abrahamic,750,0.7333333333333333,15
+supernatural monitoring present,not Abrahamic,1250,0.7777777777777778,9
+supreme high god present,Abrahamic,-250,1,6
+supreme high god present,Abrahamic,250,0.9743589743589743,39
+supreme high god present,Abrahamic,750,1,24
+supreme high god present,Abrahamic,1250,1,30
+supreme high god present,not Abrahamic,-2750,0.4,5
+supreme high god present,not Abrahamic,-2250,0.33333333333333337,3
+supreme high god present,not Abrahamic,-1750,0.9166666666666666,12
+supreme high god present,not Abrahamic,-1250,0.75,16
+supreme high god present,not Abrahamic,-750,0.7241379310344828,29
+supreme high god present,not Abrahamic,-250,0.7586206896551724,29
+supreme high god present,not Abrahamic,250,0.8461538461538461,13
+supreme high god present,not Abrahamic,750,0.8125,16
+supreme high god present,not Abrahamic,1250,0.6666666666666666,9
+taboos,Abrahamic,-250,1,3
+taboos,Abrahamic,250,0.75,24
+taboos,Abrahamic,750,0.9523809523809523,21
+taboos,Abrahamic,1250,0.9375,16
+taboos,not Abrahamic,-2750,1,2
+taboos,not Abrahamic,-2250,1,2
+taboos,not Abrahamic,-1750,1,5
+taboos,not Abrahamic,-1250,0.8888888888888888,9
+taboos,not Abrahamic,-750,0.7777777777777778,18
+taboos,not Abrahamic,-250,0.8421052631578947,19
+taboos,not Abrahamic,250,0.8,5
+taboos,not Abrahamic,750,0.8888888888888888,9
+taboos,not Abrahamic,1250,0.8333333333333334,6

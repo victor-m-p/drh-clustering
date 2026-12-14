@@ -28,14 +28,17 @@ Rplots*.pdf
 .Rproj.user/
 *.Rcheck/
 rsconnect/
-modeling/fits/
+# saved model fits (large; refitted by the pipeline)
+temporal/fits/
+relations/fits/
 
 # R Markdown (intermediate files, knitr cache, rendered html)
 *.knit.md
 *.utf8.md
 *_files/
 *_cache/
-modeling/*.html
+temporal/*.html
+relations/*.html
 
 # OS and editors
 .DS_Store
@@ -49,6 +52,9 @@ Thumbs.db
 ~$*
 .~lock.*#
 *.log
+
+# pipeline logs (run_all.sh)
+logs/
 
 # quick look-ups
 scratch/

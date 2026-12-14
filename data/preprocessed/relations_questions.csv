@@ -1,0 +1,37 @@
+question_id,question_short,family,column,answered,share_yes,minority
+2899,other elite loyalty,shg,shg_other_elite_loyalty,305,0.19,58
+2910,is kin to elites,shg,shg_is_kin_to_elites,315,0.098,31
+2941,is anthropomorphic,shg,shg_is_anthropomorphic,314,0.605,124
+2944,is chthonic,shg,shg_is_chthonic,312,0.122,38
+2948,is sky deity,shg,shg_is_sky_deity,312,0.535,145
+2958,is monarch fused,shg,shg_is_monarch_fused,308,0.127,39
+2984,is unquestionably good,shg,shg_is_unquestionably_good,311,0.904,30
+3192,positive emotion,shg,shg_positive_emotion,307,0.883,36
+3218,permissible to worship other god?,shg,shg_permissible_to_worship_other_god,312,0.349,109
+3229,negative emotion,shg,shg_negative_emotion,304,0.773,69
+3233,knowledge this world,shg,shg_knowledge_this_world,314,0.997,1
+3247,causal efficacy the world,shg,shg_causal_efficacy_the_world,311,0.974,8
+3283,possesses hunger,shg,shg_possesses_hunger,301,0.289,87
+3288,indirect causal efficacy the world,shg,shg_indirect_causal_efficacy_the_world,297,0.798,60
+3296,communicates with living,shg,shg_communicates_with_living,302,0.957,13
+3328,is monarch manifestation,shg,shg_is_monarch_manifestation,307,0.215,66
+2861,murder other religions,mon,mon_murder_other_religions,301,0.837,49
+2883,murder coreligionists,mon,mon_murder_coreligionists,310,0.9,31
+2887,honouring oaths,mon,mon_honouring_oaths,314,0.946,17
+2898,ritual observance,mon,mon_ritual_observance,314,0.917,26
+2902,non-lethal fighting,mon,mon_non_lethal_fighting,282,0.798,57
+2911,lying,mon,mon_lying,310,0.919,25
+2917,laziness,mon,mon_laziness,294,0.83,50
+2921,property crimes,mon,mon_property_crimes,305,0.921,24
+2923,shirking risk,mon,mon_shirking_risk,259,0.687,81
+2928,prosocial norm adherence,mon,mon_prosocial_norm_adherence,308,0.951,15
+2930,performance of rituals,mon,mon_performance_of_rituals,311,0.936,20
+2939,personal hygiene,mon,mon_personal_hygiene,280,0.746,71
+2942,gossiping,mon,mon_gossiping,288,0.816,53
+2962,sorcery,mon,mon_sorcery,299,0.86,42
+2970,taboos,mon,mon_taboos,304,0.822,54
+2972,murder other polities,mon,mon_murder_other_polities,302,0.821,54
+2974,disrespecting elders,mon,mon_disrespecting_elders,301,0.924,23
+2978,sex,mon,mon_sex,311,0.884,36
+2982,conversion non-religionists,mon,mon_conversion_non_religionists,302,0.719,85
+2985,economic fairness,mon,mon_economic_fairness,297,0.825,52

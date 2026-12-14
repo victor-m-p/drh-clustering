@@ -1,0 +1,631 @@
+q1,q2,link,pip,log_bf,verdict,fragile,robust,block,observed_cor
+positive emotion,negative emotion,6.338705873177077,1,324.7152679755362,presence,FALSE,TRUE,within high god,0.6780706105714867
+ritual observance,performance of rituals,5.152029937846383,1,171.2953526923637,presence,FALSE,TRUE,within monitoring,0.6783773004652218
+murder other religions,murder other polities,4.5890008865476215,1,111.05821019092643,presence,FALSE,TRUE,within monitoring,0.8327903327837984
+murder other religions,murder coreligionists,3.763086028250443,0.9999296289254704,9.561657878830106,presence,FALSE,TRUE,within monitoring,0.7370512243108859
+property crimes,disrespecting elders,3.7512026669662575,0.9999996372805561,14.82963581910499,presence,FALSE,TRUE,within monitoring,0.6873818781170431
+positive emotion,causal efficacy the world,3.720602756801575,0.9991482828181867,7.067403952369752,presence,FALSE,TRUE,within high god,0.2574900659656685
+is unquestionably good,conversion non-religionists,3.6944968000475105,0.9999386085328186,9.69817831010443,presence,FALSE,TRUE,high god - monitoring,0.5240709690474479
+honouring oaths,gossiping,-3.49114130029887,0.9889144548041102,4.490965806152798,presence,FALSE,FALSE,within monitoring,0.15832216478290662
+is unquestionably good,permissible to worship other god?,-3.448871005572519,0.9997584844585051,8.328335188216581,presence,FALSE,TRUE,within high god,-0.44672000687311025
+is kin to elites,murder coreligionists,3.2749058232654042,0.9998784459859604,9.015030272534661,presence,FALSE,TRUE,high god - monitoring,0.03673572540915641
+murder coreligionists,murder other polities,3.2411158378689753,0.9993844123412265,7.392317426460744,presence,FALSE,TRUE,within monitoring,0.7240032432249116
+negative emotion,communicates with living,3.130849916966359,0.9999999968266362,19.568473585346972,presence,FALSE,TRUE,within high god,0.32067601626715025
+lying,disrespecting elders,2.9610843614459816,0.992357699793269,4.866384994714326,presence,FALSE,TRUE,within monitoring,0.5432185378108746
+shirking risk,gossiping,2.957110689248346,0.9999999873359897,18.18450168993306,presence,FALSE,TRUE,within monitoring,0.5854834084870569
+knowledge this world,causal efficacy the world,2.8839238958343,0.8925976497983773,2.1175538546755437,undecided,FALSE,FALSE,within high god,0.37426489483089975
+communicates with living,lying,-2.5671202056986804,0.9068027754681441,2.2752070378096043,undecided,TRUE,FALSE,high god - monitoring,-4.1462926331526804e-4
+is kin to elites,shirking risk,2.559742972432037,0.9911138336211228,4.7143336671117435,presence,FALSE,TRUE,high god - monitoring,-0.04291596697654135
+is chthonic,is sky deity,2.5191625922590757,0.9999999999999385,30.412757230231243,presence,FALSE,TRUE,within high god,0.2708047573543621
+communicates with living,disrespecting elders,2.512556669267458,0.9597902686436529,3.1726057505600487,presence,FALSE,FALSE,high god - monitoring,0.1529816004795728
+sorcery,disrespecting elders,-2.4513479367961564,0.9842497892572525,4.135025970034242,presence,FALSE,FALSE,within monitoring,0.26303879915157125
+causal efficacy the world,honouring oaths,2.447032484801733,0.9178553249590592,2.413557757686389,presence,FALSE,FALSE,high god - monitoring,0.14583912071486071
+property crimes,personal hygiene,2.4259321587034033,0.993332732963056,5.003855650058471,presence,FALSE,TRUE,within monitoring,0.4046718779461358
+is anthropomorphic,is unquestionably good,-2.4253608092386267,0.9958621277199768,5.483427108318401,presence,FALSE,TRUE,within high god,-0.21901562563113952
+is kin to elites,gossiping,-2.408556218222474,0.9903669363325627,4.63287420415786,presence,FALSE,TRUE,high god - monitoring,-0.2877737232010932
+honouring oaths,ritual observance,2.4040912017883924,0.995990394354849,5.515044719686599,presence,FALSE,TRUE,within monitoring,0.2341697963432555
+murder coreligionists,conversion non-religionists,2.3802311957285407,0.9947137734613172,5.237350359294408,presence,FALSE,TRUE,within monitoring,0.3753775289513496
+possesses hunger,lying,-2.3446543406525913,0.982304768993642,4.016606446988049,presence,FALSE,TRUE,high god - monitoring,-0.275253649499677
+negative emotion,possesses hunger,2.3406132115018523,0.9999972765416484,12.813605308617017,presence,FALSE,TRUE,within high god,0.2739943740852233
+possesses hunger,property crimes,-2.2965529658941475,0.9762841804359581,3.717611394890141,presence,FALSE,TRUE,high god - monitoring,-0.21361960598630125
+causal efficacy the world,conversion non-religionists,2.233161892882643,0.9612463881450356,3.2110068027402097,presence,FALSE,FALSE,high god - monitoring,0.1763674027958094
+is kin to elites,murder other polities,-2.225541803763508,0.9986317978785193,6.59288858210367,presence,FALSE,TRUE,high god - monitoring,-0.24039511103389766
+is anthropomorphic,is chthonic,-2.212653886351011,0.9999999976735459,19.878917503592234,presence,FALSE,TRUE,within high god,-0.17939179128467392
+non-lethal fighting,sorcery,2.164833526992137,0.999922735918213,9.468204103188365,presence,FALSE,TRUE,within monitoring,0.541496154285864
+is monarch manifestation,personal hygiene,2.1510628887019605,0.9996828208309692,8.055726512272253,presence,FALSE,TRUE,high god - monitoring,0.22209565811690088
+is monarch fused,is monarch manifestation,2.1481395274784463,0.9999999993417205,21.141381345107586,presence,FALSE,TRUE,within high god,0.3913462160989647
+murder coreligionists,honouring oaths,2.083228044073254,0.9093637919723893,2.305891444989822,presence,TRUE,FALSE,within monitoring,0.34461547882780835
+honouring oaths,lying,2.0424768905669546,0.9105795125531975,2.3207314018074587,presence,TRUE,FALSE,within monitoring,0.3540685596426255
+knowledge this world,communicates with living,2.0349114724724005,0.774103276322752,1.231627376681974,undecided,FALSE,FALSE,within high god,0.2964264716351166
+non-lethal fighting,laziness,2.0127735442327737,0.9991922044580708,7.120393451638054,presence,FALSE,TRUE,within monitoring,0.6229466568828624
+lying,prosocial norm adherence,1.9363195182468416,0.9038166484131838,2.2403702350020893,undecided,TRUE,FALSE,within monitoring,0.38376034603119497
+lying,gossiping,1.9357980421048124,0.9163203903384729,2.3933707389812557,presence,TRUE,FALSE,within monitoring,0.5347751424222851
+causal efficacy the world,shirking risk,-1.9250593230246993,0.7887832316508692,1.3176066007404277,undecided,FALSE,FALSE,high god - monitoring,0.02792954238520687
+lying,sorcery,1.8947964206369932,0.9608781673465117,3.2011669329385297,presence,FALSE,FALSE,within monitoring,0.46795714649329767
+is kin to elites,is anthropomorphic,1.8711255649309784,0.9964119069978391,5.626539869129607,presence,FALSE,TRUE,within high god,0.20295464292793403
+negative emotion,honouring oaths,-1.866096440731375,0.8745957492008052,1.9422192531443674,undecided,FALSE,FALSE,high god - monitoring,-0.05026253258630476
+causal efficacy the world,gossiping,1.8549774204207063,0.8416212911828741,1.6703410838094914,undecided,FALSE,FALSE,high god - monitoring,0.10089862622866255
+non-lethal fighting,murder other polities,1.8542020925680827,0.9723248086516444,3.5591535212248946,presence,FALSE,TRUE,within monitoring,0.4305485104472433
+lying,personal hygiene,-1.8474914987567408,0.9444983891317148,2.834241936430116,presence,FALSE,FALSE,within monitoring,0.18580301072534858
+personal hygiene,economic fairness,1.8382453480720797,0.9989711427606409,6.878277182135447,presence,FALSE,TRUE,within monitoring,0.3684049329255473
+is monarch manifestation,shirking risk,1.799755412817755,0.9858411575472709,4.243155906566778,presence,FALSE,TRUE,high god - monitoring,0.20951397064659866
+is kin to elites,indirect causal efficacy the world,1.7584904527263054,0.9423677602327599,2.7943134727330836,presence,FALSE,TRUE,within high god,0.13790529350595976
+other elite loyalty,murder other polities,-1.7582141524622996,0.9966525966542098,5.696217335929624,presence,FALSE,TRUE,high god - monitoring,-0.25760719549910466
+lying,laziness,1.7577104699143842,0.9261530308154293,2.5290445130714447,presence,FALSE,FALSE,within monitoring,0.5146895618750089
+possesses hunger,disrespecting elders,1.7286515177392452,0.8836807977176646,2.0277577530709827,undecided,FALSE,FALSE,high god - monitoring,-0.08637234095707393
+is chthonic,prosocial norm adherence,1.719058345275565,0.8083035649779153,1.4390246339657615,undecided,FALSE,FALSE,high god - monitoring,0.08304547985374056
+permissible to worship other god?,negative emotion,-1.7168384071986476,0.9997783605976207,8.414237146325037,presence,FALSE,TRUE,within high god,-0.004651833736323551
+negative emotion,personal hygiene,-1.7125309938750584,0.9981463417920317,6.28873880431862,presence,FALSE,TRUE,high god - monitoring,-0.09559816493536455
+is unquestionably good,gossiping,1.7002019138274758,0.8959659050103471,2.153183677953262,undecided,FALSE,FALSE,high god - monitoring,0.5766069085706083
+is chthonic,lying,-1.6945790777981915,0.9316490103079211,2.6123001025401544,presence,FALSE,FALSE,high god - monitoring,-0.07476894792606292
+is sky deity,ritual observance,1.6525480724591035,0.9878984346465535,4.402245081233705,presence,FALSE,TRUE,high god - monitoring,0.23152889393450496
+is anthropomorphic,negative emotion,1.6397474676118082,0.9999358874195479,9.654805835685574,presence,FALSE,TRUE,within high god,0.3198546819116523
+murder coreligionists,shirking risk,-1.6339036414944865,0.8841414944557886,2.032247444652466,undecided,FALSE,FALSE,within monitoring,0.12043403495376272
+gossiping,disrespecting elders,1.5967688385725738,0.9038902632453797,2.241217332977813,undecided,TRUE,FALSE,within monitoring,0.4783825596850889
+is anthropomorphic,is monarch fused,1.5780144159187555,0.9993454240465677,7.330868140975663,presence,FALSE,TRUE,within high god,0.19340708199142512
+communicates with living,sorcery,1.5734160504374823,0.875198059822613,1.947722212718709,undecided,FALSE,FALSE,high god - monitoring,0.1709339731794746
+is chthonic,is unquestionably good,-1.561125956268842,0.8983286509491892,2.1787904392435973,undecided,FALSE,FALSE,within high god,-0.08706238124318343
+permissible to worship other god?,possesses hunger,1.5507407581919501,0.9999482193180304,9.86844163061597,presence,FALSE,TRUE,within high god,0.38884162700734615
+positive emotion,taboos,-1.5295248656699691,0.9178071800971135,2.4129193759573404,presence,TRUE,FALSE,high god - monitoring,-0.08079192887002919
+honouring oaths,laziness,1.5188782812469572,0.8478988279633987,1.718215417094143,undecided,FALSE,FALSE,within monitoring,0.2900204642520779
+permissible to worship other god?,knowledge this world,1.5152553011036185,0.7066765481147954,0.879297130599733,undecided,FALSE,FALSE,within high god,0.041301386393082035
+honouring oaths,conversion non-religionists,-1.5134144295160443,0.8381097005743401,1.6442300577068636,undecided,FALSE,FALSE,within monitoring,0.1365513471623203
+possesses hunger,communicates with living,1.5133407114508552,0.7444169816426033,1.069054055086621,undecided,FALSE,FALSE,within high god,0.13890731952246752
+sorcery,sex,1.4495309473052236,0.9635098409079348,3.2735400911901698,presence,FALSE,TRUE,within monitoring,0.40584105226918693
+negative emotion,prosocial norm adherence,-1.4374419622176595,0.7810702058121377,1.2719139340677152,undecided,FALSE,FALSE,high god - monitoring,-0.038663047024951436
+property crimes,gossiping,1.4252179532274631,0.8111460070017406,1.4574738785150725,undecided,FALSE,FALSE,within monitoring,0.5462452677668937
+is kin to elites,is chthonic,1.421688453401482,0.9584873110710239,3.139357186251541,presence,FALSE,TRUE,within high god,0.11088986308341596
+personal hygiene,sorcery,1.4166969642940757,0.9690365972037229,3.443496427066842,presence,FALSE,TRUE,within monitoring,0.2943481744584855
+is sky deity,murder other polities,-1.4106399384868429,0.9529467111930445,3.008278221346764,presence,FALSE,TRUE,high god - monitoring,-0.24439738585626403
+shirking risk,conversion non-religionists,1.3964951402198171,0.9773904872845688,3.76651551778452,presence,FALSE,TRUE,within monitoring,0.4108099608544504
+laziness,shirking risk,1.39590096689763,0.9383364123194726,2.7224149275764935,presence,FALSE,TRUE,within monitoring,0.5230024238175262
+is anthropomorphic,disrespecting elders,-1.392944770990285,0.8878585349745343,2.069051267975855,undecided,FALSE,FALSE,high god - monitoring,-0.10186311310256842
+lying,economic fairness,1.3907990637085628,0.8460565508600465,1.7040008807630311,undecided,FALSE,FALSE,within monitoring,0.46644156092169653
+other elite loyalty,taboos,1.3875586560276465,0.9791751634743324,3.850564209222206,presence,FALSE,TRUE,high god - monitoring,0.11237109770046168
+sex,conversion non-religionists,1.3624639046467795,0.9667227271008391,3.369037050717308,presence,FALSE,TRUE,within monitoring,0.37787163824624553
+is kin to elites,possesses hunger,1.3570583633912296,0.9605332595198295,3.192030304852274,presence,FALSE,TRUE,within high god,0.2385134769987283
+performance of rituals,sex,-1.353274405612565,0.7670846814400114,1.1919222534736562,undecided,FALSE,FALSE,within monitoring,-0.009349469900084617
+conversion non-religionists,economic fairness,1.3525068045977044,0.9776399616005707,3.7778660992199002,presence,FALSE,TRUE,within monitoring,0.46560172581156617
+permissible to worship other god?,conversion non-religionists,-1.3301284951350882,0.9994304464710836,7.470088070842904,presence,FALSE,TRUE,high god - monitoring,-0.4582280769405207
+causal efficacy the world,ritual observance,-1.3245114093522146,0.6647430819335526,0.6845034655552649,undecided,FALSE,FALSE,high god - monitoring,-0.04836960936382345
+sorcery,conversion non-religionists,1.3138073176265708,0.9628728798507518,3.2555736948861753,presence,FALSE,TRUE,within monitoring,0.45704414340014615
+positive emotion,lying,1.313157971765852,0.7348459795918041,1.0193500594408569,undecided,FALSE,FALSE,high god - monitoring,0.009950307778230614
+negative emotion,shirking risk,1.3077792515942692,0.9597641051646968,3.1719280269075485,presence,FALSE,TRUE,high god - monitoring,0.11799920529520996
+property crimes,shirking risk,1.2814997617181998,0.7892229672094638,1.3202480174874172,undecided,FALSE,FALSE,within monitoring,0.43119137735679036
+is chthonic,is monarch fused,1.273495790744433,0.9632966922611796,3.267494575877641,presence,FALSE,TRUE,within high god,0.12310701463767043
+murder coreligionists,property crimes,1.2632466206358626,0.7362495373644139,1.0265656677407122,undecided,FALSE,FALSE,within monitoring,0.4506042820578837
+is chthonic,permissible to worship other god?,-1.2608160445713783,0.9614358851970827,3.2161057049998867,presence,FALSE,TRUE,within high god,-0.06395964426521618
+possesses hunger,ritual observance,-1.2507254142589237,0.878026802667004,1.9738757935195181,undecided,FALSE,FALSE,high god - monitoring,-0.011361817210026494
+is anthropomorphic,murder coreligionists,1.212517809330243,0.8055218322812064,1.4211703977353238,undecided,FALSE,FALSE,high god - monitoring,0.11456100117720835
+is unquestionably good,prosocial norm adherence,1.2072338112408953,0.7606879712352087,1.156454989005665,undecided,FALSE,FALSE,high god - monitoring,0.24257106791611266
+indirect causal efficacy the world,performance of rituals,-1.1981104595477752,0.8042108912763719,1.4128234333131555,undecided,FALSE,FALSE,high god - monitoring,-0.04795718633120841
+is monarch manifestation,economic fairness,-1.1899317523132078,0.9163992286090059,2.3943993616033623,presence,TRUE,FALSE,high god - monitoring,-0.05307380023586795
+communicates with living,prosocial norm adherence,1.1898543337974987,0.6902863488252698,0.8014583450887525,undecided,FALSE,FALSE,high god - monitoring,0.11559192374068727
+is sky deity,non-lethal fighting,-1.1830969572872936,0.951749215038676,2.981889474225059,presence,FALSE,FALSE,high god - monitoring,-0.2279218824992216
+is sky deity,personal hygiene,1.1829432459721982,0.9928571315365847,4.934472336849479,presence,FALSE,TRUE,high god - monitoring,0.11086463294400924
+laziness,gossiping,1.182754742752808,0.8600706980468069,1.8158772838875397,undecided,FALSE,FALSE,within monitoring,0.6242157274746656
+non-lethal fighting,performance of rituals,-1.149438843556967,0.691618314957038,0.807695982561432,undecided,FALSE,FALSE,within monitoring,-0.020110810357561376
+is sky deity,laziness,-1.1463635057651533,0.9265000286209635,2.5341290597988673,presence,FALSE,FALSE,high god - monitoring,-0.18826930595339855
+other elite loyalty,shirking risk,-1.1431879884772742,0.9604782002415434,3.1905788734000398,presence,FALSE,TRUE,high god - monitoring,-0.1624810042383551
+prosocial norm adherence,sex,1.1332460312461816,0.7817585031002567,1.2759436396927821,undecided,FALSE,FALSE,within monitoring,0.34591868557385186
+other elite loyalty,is sky deity,-1.1283577865271248,0.9970266270517113,5.815080495516974,presence,FALSE,TRUE,within high god,-0.0698063007905577
+is kin to elites,sorcery,-1.1281672543155161,0.8312673748736994,1.5946361316181026,undecided,FALSE,FALSE,high god - monitoring,-0.20009259084373343
+prosocial norm adherence,taboos,1.1278739171603414,0.8031866521320793,1.4063313235875956,undecided,FALSE,FALSE,within monitoring,0.2254189099433009
+other elite loyalty,knowledge this world,-1.1253164450540414,0.6249486530280509,0.510606549350797,undecided,FALSE,FALSE,within high god,-0.11954368917459036
+is sky deity,possesses hunger,1.1227431148912537,0.9956834340637766,5.440969205801345,presence,FALSE,TRUE,within high god,0.2097246221527271
+lying,murder other polities,-1.1086374663208696,0.7034741212490833,0.8638965947543671,undecided,FALSE,FALSE,within monitoring,0.2428942038490405
+honouring oaths,taboos,1.1042433026321288,0.8089114439541643,1.442952482659118,undecided,FALSE,FALSE,within monitoring,0.2910603018914312
+ritual observance,prosocial norm adherence,-1.0694688561536043,0.6698770215525693,0.7076288986149013,undecided,FALSE,FALSE,within monitoring,-0.01490120784506658
+permissible to worship other god?,is monarch manifestation,1.0536025244876148,0.9920478865847441,4.826333647150855,presence,FALSE,TRUE,within high god,0.2541974698620114
+other elite loyalty,possesses hunger,1.0495230023816724,0.9784374940965288,3.8150009369107503,presence,FALSE,TRUE,within high god,0.23361950342564025
+permissible to worship other god?,honouring oaths,-1.0473553720790403,0.8044244988763983,1.4141806136446995,undecided,FALSE,FALSE,high god - monitoring,-0.12125544243712026
+non-lethal fighting,personal hygiene,1.0416217593849086,0.8684815618232471,1.8875992994851494,undecided,FALSE,FALSE,within monitoring,0.33953291520910867
+is anthropomorphic,sex,1.0356894552370075,0.9060219204150304,2.266001941297647,undecided,TRUE,FALSE,high god - monitoring,0.06155520289774701
+shirking risk,personal hygiene,1.0320810215919625,0.9396265058091232,2.744932291336074,presence,FALSE,TRUE,within monitoring,0.4318609651297708
+is anthropomorphic,ritual observance,1.0313698936845923,0.8858620367782367,2.0491533033949505,undecided,FALSE,FALSE,high god - monitoring,0.14629194436392715
+is kin to elites,is sky deity,-1.0279525255146504,0.9003373117796959,2.200978117570214,undecided,FALSE,FALSE,within high god,0.07219131690258793
+positive emotion,disrespecting elders,-1.0272448862834813,0.6077321782106686,0.4377894632020425,undecided,FALSE,FALSE,high god - monitoring,-0.05290528462484094
+murder other religions,personal hygiene,-1.0195481198953094,0.7520192460283158,1.1094107785443796,undecided,FALSE,FALSE,within monitoring,0.09112106642158069
+causal efficacy the world,non-lethal fighting,-1.0127921761027483,0.603121183064394,0.4184871563990562,undecided,FALSE,FALSE,high god - monitoring,0.02053972295478465
+murder other religions,sex,1.0101200585214412,0.7863622652668744,1.303135831315716,undecided,FALSE,FALSE,within monitoring,0.3784484730589181
+laziness,economic fairness,0.9946426783603419,0.8247079063485189,1.5485755816391116,undecided,FALSE,FALSE,within monitoring,0.5062820492089837
+possesses hunger,murder coreligionists,-0.9928995095236008,0.8000369285128169,1.3865251803081051,undecided,FALSE,FALSE,high god - monitoring,-0.268067587427013
+is anthropomorphic,property crimes,0.9905780963326619,0.7248233826250192,0.9685148784890512,undecided,FALSE,FALSE,high god - monitoring,-0.030145544714311866
+performance of rituals,conversion non-religionists,0.9884321544729024,0.757707119750921,1.1401496820644255,undecided,FALSE,FALSE,within monitoring,0.08524469150894559
+is unquestionably good,communicates with living,0.988424207708049,0.6439988862126161,0.5927631371559343,undecided,FALSE,FALSE,within high god,0.041182109985434714
+other elite loyalty,is unquestionably good,0.9879874340464508,0.7853926204628274,1.2973735291924555,undecided,FALSE,FALSE,within high god,-0.04593401222635007
+sorcery,murder other polities,-0.9870540700454414,0.7284409951483191,0.9867271824976882,undecided,FALSE,FALSE,within monitoring,0.21271018276566417
+honouring oaths,property crimes,0.9846052296162808,0.628267767037188,0.5247926649996888,undecided,FALSE,FALSE,within monitoring,0.4065677538216369
+permissible to worship other god?,sorcery,-0.9787327958075711,0.8864134137314593,2.054618028004917,undecided,FALSE,FALSE,high god - monitoring,-0.3441207276038797
+ritual observance,taboos,0.9786849703749407,0.7916048749477322,1.334626454714698,undecided,FALSE,FALSE,within monitoring,0.25065229778511444
+is sky deity,indirect causal efficacy the world,0.9715854645727366,0.9903283413885103,4.6288367299971,presence,FALSE,TRUE,within high god,0.19820232022468898
+is monarch fused,lying,0.9677580903260691,0.6698320729488292,0.7074256486981589,undecided,FALSE,FALSE,high god - monitoring,0.0724512358958191
+is anthropomorphic,is sky deity,0.9673720371206981,0.9978623462126307,6.145906470586716,presence,FALSE,TRUE,within high god,0.15636779416750024
+is chthonic,performance of rituals,0.9662182890215305,0.5907264229279452,0.36696917983447364,undecided,FALSE,FALSE,high god - monitoring,0.09921782621964853
+positive emotion,permissible to worship other god?,0.9618088225905275,0.8255684104976925,1.5545395039768763,undecided,FALSE,FALSE,within high god,0.09548602548041533
+possesses hunger,indirect causal efficacy the world,-0.960229781137132,0.9619517579227266,3.2301094188122823,presence,FALSE,TRUE,within high god,-0.059983147598613576
+positive emotion,knowledge this world,0.9499952029931564,0.5702479519882127,0.28286285988967563,undecided,FALSE,FALSE,within high god,0.15929827321607753
+property crimes,taboos,0.9400453553768217,0.6992704900850859,0.8438264120237609,undecided,FALSE,FALSE,within monitoring,0.308905880932517
+is monarch fused,sex,0.9329739433399438,0.7307940156005993,0.9986548078036392,undecided,FALSE,FALSE,high god - monitoring,0.07674153412446114
+indirect causal efficacy the world,property crimes,-0.9187316986585904,0.6017257964293203,0.4126611321238922,undecided,FALSE,FALSE,high god - monitoring,-0.09764999850532513
+indirect causal efficacy the world,disrespecting elders,-0.917018677111919,0.6260432880410842,0.5152794716443196,undecided,FALSE,FALSE,high god - monitoring,-0.09811338356378792
+prosocial norm adherence,personal hygiene,-0.9129036992536851,0.6709241178702505,0.712367673512647,undecided,FALSE,FALSE,within monitoring,0.09123238328329783
+positive emotion,ritual observance,-0.9107814704672906,0.6128597585297421,0.45934912240912773,undecided,FALSE,FALSE,high god - monitoring,-0.07226708802467038
+possesses hunger,personal hygiene,0.9097385911870477,0.8447106578690468,1.693704051814258,undecided,FALSE,FALSE,high god - monitoring,0.08010537511300633
+knowledge this world,economic fairness,-0.897048315274419,0.5741018105903649,0.2986064252477192,undecided,FALSE,FALSE,high god - monitoring,-0.026346825484404354
+permissible to worship other god?,murder coreligionists,0.8885066259874688,0.7008176506782473,0.8511944743234547,undecided,FALSE,FALSE,high god - monitoring,-0.09952711002660736
+is kin to elites,laziness,-0.873943240474293,0.704652670816925,0.8695529650802811,undecided,FALSE,FALSE,high god - monitoring,-0.2142107273397782
+is anthropomorphic,murder other polities,0.8692696340546008,0.7141318192448783,0.9155367679711599,undecided,FALSE,FALSE,high god - monitoring,0.03332074547472354
+permissible to worship other god?,gossiping,-0.8661202443958825,0.7747977923563774,1.235603382967902,undecided,FALSE,FALSE,high god - monitoring,-0.40417923647712867
+indirect causal efficacy the world,murder other polities,-0.8572029033983408,0.6911962295154148,0.8057177342968718,undecided,FALSE,FALSE,high god - monitoring,-0.1541734016257977
+disrespecting elders,sex,0.856829349811818,0.6643133996810253,0.6825760380494721,undecided,FALSE,FALSE,within monitoring,0.3868497135189371
+is monarch manifestation,laziness,0.8218093720200219,0.687345827322669,0.787739853140069,undecided,FALSE,FALSE,high god - monitoring,0.09910573020678146
+is kin to elites,communicates with living,0.8197545383904619,0.5459917240226048,0.1844883912619526,undecided,FALSE,FALSE,within high god,0.0719903685830567
+murder other religions,property crimes,0.8165456792565741,0.6075108312008469,0.4368610627674254,undecided,FALSE,FALSE,within monitoring,0.42498219764563877
+honouring oaths,sex,0.8130082406021015,0.6157385986901103,0.47149946712238844,undecided,FALSE,FALSE,within monitoring,0.33124204214856245
+indirect causal efficacy the world,ritual observance,0.7922202274727781,0.7120760247184017,0.9054882114298266,undecided,FALSE,FALSE,high god - monitoring,0.12212320687215665
+positive emotion,gossiping,-0.7907776305940377,0.5538226658839797,0.21612805470301488,undecided,FALSE,FALSE,high god - monitoring,-0.09967283761140919
+taboos,sex,0.7796564496098547,0.7590025830691296,1.1472189653388973,undecided,FALSE,FALSE,within monitoring,0.25082356447452075
+communicates with living,honouring oaths,0.773945468299415,0.5535305816596097,0.2149460960278624,undecided,FALSE,FALSE,high god - monitoring,0.10140849540810522
+is anthropomorphic,permissible to worship other god?,0.7664510087658797,0.9350115584568921,2.6663494595285275,presence,FALSE,FALSE,within high god,0.2381911095300561
+knowledge this world,property crimes,0.7614176136761609,0.5423159080949386,0.16966949745113524,undecided,FALSE,FALSE,high god - monitoring,0.200775920724181
+causal efficacy the world,laziness,-0.7510187724644678,0.5338065266366088,0.13543273678677714,undecided,FALSE,FALSE,high god - monitoring,0.05086502788155852
+is monarch fused,causal efficacy the world,-0.7450111577113454,0.60517968438986,0.42709464871236236,undecided,FALSE,FALSE,within high god,-0.06194927186973352
+murder other religions,prosocial norm adherence,0.744722345835738,0.5585226042582572,0.23516827088700154,undecided,FALSE,FALSE,within monitoring,0.21120324447669322
+is unquestionably good,lying,0.7341617103659583,0.5886185950604915,0.35825765058521064,undecided,FALSE,FALSE,high god - monitoring,0.5169703334084339
+murder other religions,economic fairness,0.7294230717069463,0.6727682888669747,0.7207324577744565,undecided,FALSE,FALSE,within monitoring,0.34786233592589955
+communicates with living,property crimes,-0.726606410566695,0.5309319924384143,0.12388617513995293,undecided,FALSE,FALSE,high god - monitoring,0.07181515511790143
+ritual observance,shirking risk,0.7227021225619966,0.6591330193267771,0.6594330492238232,undecided,FALSE,FALSE,within monitoring,0.14006708318968258
+prosocial norm adherence,disrespecting elders,0.7211409329553585,0.5820559546303798,0.33121902427442507,undecided,FALSE,FALSE,within monitoring,0.3611896373647238
+is anthropomorphic,shirking risk,-0.6946100303985245,0.7906394185609492,1.3287839732252458,undecided,FALSE,FALSE,high god - monitoring,-0.12624529531228215
+possesses hunger,conversion non-religionists,-0.6877338097494736,0.7842560633157027,1.2906433522610996,undecided,FALSE,FALSE,high god - monitoring,-0.2846799150422045
+honouring oaths,personal hygiene,0.6749192913526866,0.560702706278134,0.24401443919430044,undecided,FALSE,FALSE,within monitoring,0.24294646957479418
+communicates with living,murder other religions,-0.6653375282701149,0.5107962772351363,0.04319182233748009,undecided,FALSE,FALSE,high god - monitoring,0.005671631517317821
+is chthonic,murder coreligionists,0.6578975807645118,0.5747829711261794,0.3013928332710343,undecided,FALSE,FALSE,high god - monitoring,-0.013879736134717656
+is anthropomorphic,lying,0.6574374400278779,0.5872671695897397,0.3526793764885028,undecided,FALSE,FALSE,high god - monitoring,-0.03918470767513234
+negative emotion,gossiping,-0.6556574358780597,0.612134399745806,0.4562929773113211,undecided,FALSE,FALSE,high god - monitoring,-0.07089717985434761
+possesses hunger,shirking risk,0.6507129859497316,0.6651893659956322,0.6865066606447421,undecided,FALSE,FALSE,high god - monitoring,0.0058028105597711516
+performance of rituals,personal hygiene,0.6436002301755469,0.6228410275964349,0.5016245377979551,undecided,FALSE,FALSE,within monitoring,0.1529378435437426
+is monarch fused,murder other religions,-0.6406225156938689,0.6076761275494412,0.43755435118573693,undecided,FALSE,FALSE,high god - monitoring,-0.09187341627603206
+performance of rituals,sorcery,0.6381595091451459,0.5667305039388166,0.2685239618934343,undecided,FALSE,FALSE,within monitoring,0.09744697169876651
+communicates with living,murder other polities,-0.6284313083138965,0.5053399460722336,0.021360596444166546,undecided,FALSE,FALSE,high god - monitoring,-0.0038228969994969202
+other elite loyalty,permissible to worship other god?,0.6077696993739292,0.7893363501593441,1.320929744321285,undecided,FALSE,FALSE,within high god,0.1837636759413433
+ritual observance,lying,-0.6030654089586106,0.5048225312524391,0.019290723212112226,undecided,FALSE,FALSE,within monitoring,0.038043118721500936
+is unquestionably good,knowledge this world,0.5979317837834514,0.5136597467005755,0.05465258624805713,undecided,FALSE,FALSE,within high god,-0.018337689930445288
+taboos,disrespecting elders,0.5955534419109982,0.5730537301263287,0.2943213085389882,undecided,FALSE,FALSE,within monitoring,0.2987584518524162
+is chthonic,knowledge this world,-0.5827117292152059,0.5255067399252787,0.10211560229179817,undecided,FALSE,FALSE,within high god,NA
+is monarch fused,indirect causal efficacy the world,0.5819235952850732,0.6358581030405297,0.5574318115351193,undecided,FALSE,FALSE,within high god,0.12188785193072235
+causal efficacy the world,indirect causal efficacy the world,0.5791683631066223,0.5319463046151187,0.12795953000854254,undecided,FALSE,FALSE,within high god,0.01933290812054817
+knowledge this world,sorcery,0.5748089157622335,0.505426252517431,0.02170586224595894,undecided,FALSE,FALSE,high god - monitoring,0.1452386484263197
+positive emotion,is monarch manifestation,0.5712028103638018,0.5688087331572447,0.276992465781019,undecided,FALSE,FALSE,within high god,0.12331910024394424
+is chthonic,taboos,0.5650102109780009,0.5918669540675728,0.37168865565647025,undecided,FALSE,FALSE,high god - monitoring,0.0969349992264559
+permissible to worship other god?,shirking risk,0.5617811905608439,0.6213362501140762,0.4952237931387078,undecided,FALSE,FALSE,high god - monitoring,-0.16437500430100146
+indirect causal efficacy the world,non-lethal fighting,0.5583699924934382,0.6421516943062224,0.5847153902547149,undecided,FALSE,FALSE,high god - monitoring,-0.04432951449307839
+is sky deity,disrespecting elders,0.5522776864334548,0.5664576759447161,0.26741294139343097,undecided,FALSE,FALSE,high god - monitoring,-0.02029029753211227
+performance of rituals,taboos,0.5413140808449223,0.5546463660483251,0.21946208276042434,undecided,FALSE,FALSE,within monitoring,0.2381011043339406
+causal efficacy the world,sorcery,-0.5408513595497447,0.475183037796992,-0.09934948583882708,undecided,FALSE,FALSE,high god - monitoring,0.058063948797893734
+is monarch manifestation,murder other polities,-0.5335152581853858,0.5590210496193627,0.23718998555025195,undecided,FALSE,FALSE,high god - monitoring,-0.11549317262204875
+property crimes,conversion non-religionists,-0.5320173829666315,0.5030517212343296,0.012207036517681402,undecided,FALSE,FALSE,within monitoring,0.344093234175028
+positive emotion,honouring oaths,-0.5315167239743674,0.4727722291539081,-0.10901893052997913,undecided,FALSE,FALSE,high god - monitoring,-0.03857583749052296
+positive emotion,murder coreligionists,-0.5264892750541994,0.4838456586739161,-0.0646398630298517,undecided,FALSE,FALSE,high god - monitoring,-0.08094910125528927
+murder other religions,ritual observance,-0.5150577146965641,0.4702123329639602,-0.11929193308987784,undecided,FALSE,FALSE,within monitoring,-0.040430145879296595
+other elite loyalty,is kin to elites,0.5138315001511599,0.6145803798753862,0.46660706262679064,undecided,FALSE,FALSE,within high god,0.18014904304256454
+is kin to elites,taboos,-0.5127304984014913,0.581995030853637,0.3309685892787595,undecided,FALSE,FALSE,high god - monitoring,-0.024379775771799908
+is sky deity,prosocial norm adherence,0.5079443557411385,0.5377032136715427,0.15109968101273452,undecided,FALSE,FALSE,high god - monitoring,0.03175860024952128
+permissible to worship other god?,prosocial norm adherence,0.5078962751156568,0.5081560080269448,0.03262692612425688,undecided,FALSE,FALSE,high god - monitoring,-0.09004613638944936
+causal efficacy the world,is monarch manifestation,-0.5028691940244625,0.486436001447503,-0.05426930959585263,undecided,FALSE,FALSE,within high god,-0.06270798321382014
+is kin to elites,positive emotion,-0.5027495615756955,0.49545319281371286,-0.018187730093858434,undecided,FALSE,FALSE,within high god,0.02175128225116607
+is monarch manifestation,lying,-0.502707855956692,0.5073208072049066,0.029285321637816608,undecided,FALSE,FALSE,high god - monitoring,0.011134150828208131
+is chthonic,property crimes,0.4987778259744119,0.4604187472548029,-0.15865698534388883,undecided,FALSE,FALSE,high god - monitoring,0.0628080722905425
+communicates with living,personal hygiene,-0.4980790627442084,0.4760698589731065,-0.09579375077098184,undecided,FALSE,FALSE,high god - monitoring,0.02273314464901545
+knowledge this world,lying,-0.49696450829775796,0.49335453716469735,-0.02658341672367115,undecided,FALSE,FALSE,high god - monitoring,-0.016591179542480287
+possesses hunger,prosocial norm adherence,0.4922171625874284,0.4849628441344312,-0.06016676740235383,undecided,FALSE,FALSE,high god - monitoring,-0.04666006655182181
+is unquestionably good,murder other polities,0.4912542722887095,0.48212792730590665,-0.07151875966372856,undecided,FALSE,FALSE,high god - monitoring,0.3114477334798915
+laziness,disrespecting elders,0.4844129716425991,0.48947431496168564,-0.042108961226857033,undecided,FALSE,FALSE,within monitoring,0.4456649858486347
+is sky deity,lying,0.4838152813247946,0.49962342611078603,-0.0015062958416915961,undecided,FALSE,FALSE,high god - monitoring,-0.06223343994741732
+ritual observance,property crimes,-0.48292968558651617,0.4553238688682849,-0.17918239776746958,undecided,FALSE,FALSE,within monitoring,0.04132365996753542
+other elite loyalty,honouring oaths,0.47215645345309887,0.4877604515502867,-0.0489679763268267,undecided,FALSE,FALSE,high god - monitoring,0.007266726113735383
+negative emotion,murder coreligionists,-0.46951272202704714,0.4422714398801401,-0.23194858166667665,undecided,FALSE,FALSE,high god - monitoring,-0.11204750781211892
+laziness,sex,0.46833204587418287,0.5186566117205295,0.07466110939559911,undecided,FALSE,FALSE,within monitoring,0.3893375576576001
+negative emotion,ritual observance,0.4468728529593038,0.4952168717468842,-0.019133096670760352,undecided,FALSE,FALSE,high god - monitoring,0.0860257069554507
+knowledge this world,personal hygiene,0.4425616173015241,0.48031396990098374,-0.07878484692123422,undecided,FALSE,FALSE,high god - monitoring,0.1045703864874342
+knowledge this world,sex,0.44154611958212636,0.4728386253347312,-0.10875255782814186,undecided,FALSE,FALSE,high god - monitoring,0.16205093088804137
+causal efficacy the world,lying,0.4407362175267817,0.4613566243130032,-0.1548823788105782,undecided,FALSE,FALSE,high god - monitoring,0.10053368891581962
+is unquestionably good,causal efficacy the world,-0.440049659710906,0.4415896978460854,-0.23471283515614694,undecided,FALSE,FALSE,within high god,0.014855102118251319
+is anthropomorphic,murder other religions,-0.4396157709064187,0.471397668553347,-0.11453436806992379,undecided,FALSE,FALSE,high god - monitoring,-0.003711961693228137
+possesses hunger,economic fairness,0.43875614174168387,0.5404815411946934,0.1622813726536929,undecided,FALSE,FALSE,high god - monitoring,-0.15567724253426884
+is monarch manifestation,sex,-0.43797098564257575,0.5518241283333568,0.2080436613552532,undecided,FALSE,FALSE,high god - monitoring,-0.028625566796773888
+is anthropomorphic,personal hygiene,-0.43688923943682273,0.6285940923554021,0.5261901710083272,undecided,FALSE,FALSE,high god - monitoring,-0.13389418397453146
+is monarch fused,disrespecting elders,0.43584033765568375,0.4410184765532078,-0.23702964822561867,undecided,FALSE,FALSE,high god - monitoring,0.07351962787123192
+positive emotion,personal hygiene,0.4352141355256018,0.4796687400181909,-0.08136990648522513,undecided,FALSE,FALSE,high god - monitoring,-0.051525956605581964
+negative emotion,lying,0.43242562237926124,0.45238266163251645,-0.1910483371774312,undecided,FALSE,FALSE,high god - monitoring,-0.009166022203386444
+is sky deity,communicates with living,-0.42803657239682935,0.4809438162290854,-0.07626167409388884,undecided,FALSE,FALSE,within high god,-0.0390463798262527
+causal efficacy the world,disrespecting elders,-0.42222925183924354,0.4589760329775376,-0.1644655862385953,undecided,FALSE,FALSE,high god - monitoring,0.038023464938779845
+knowledge this world,performance of rituals,0.4211028366042084,0.4850230289858624,-0.059925810931225953,undecided,FALSE,FALSE,high god - monitoring,-0.014939523961147332
+is unquestionably good,positive emotion,0.4151705048646649,0.4408634801141918,-0.23765840633982904,undecided,FALSE,FALSE,within high god,-0.05024307349230484
+laziness,property crimes,0.408570943913189,0.4435430697113457,-0.22679486355919387,undecided,FALSE,FALSE,within monitoring,0.5141902767686423
+is unquestionably good,economic fairness,0.4071550089617002,0.46188731936856436,-0.15274701792113277,undecided,FALSE,FALSE,high god - monitoring,0.48279826698195016
+negative emotion,performance of rituals,0.40414336256412675,0.46440407174143594,-0.14262499405058016,undecided,FALSE,FALSE,high god - monitoring,0.11295806561254565
+causal efficacy the world,economic fairness,-0.4040726699332775,0.4374677167212206,-0.25144561220376893,undecided,FALSE,FALSE,high god - monitoring,0.06073634967210243
+is monarch manifestation,ritual observance,-0.4032347030914548,0.4759726685230022,-0.09618340875448261,undecided,FALSE,FALSE,high god - monitoring,0.015510752550335263
+causal efficacy the world,performance of rituals,-0.40184303599223015,0.44774198494294876,-0.20979821561369327,undecided,FALSE,FALSE,high god - monitoring,-0.03936853717822066
+communicates with living,ritual observance,-0.40177341449770193,0.42426163479808376,-0.30530300229373886,undecided,FALSE,FALSE,high god - monitoring,-0.00493618050970723
+permissible to worship other god?,economic fairness,-0.4000569551549793,0.5204731211419654,0.0819382974992795,undecided,FALSE,FALSE,high god - monitoring,-0.3521014198154625
+possesses hunger,performance of rituals,0.39834316301774036,0.4414179730761825,-0.23540926644080784,undecided,FALSE,FALSE,high god - monitoring,0.08160857600311665
+lying,shirking risk,0.3913730273958407,0.43307432273161983,-0.26931885517606347,undecided,FALSE,FALSE,within monitoring,0.37717740808914413
+indirect causal efficacy the world,murder coreligionists,-0.3912769980028632,0.4357942071949803,-0.2582489357304709,undecided,FALSE,FALSE,high god - monitoring,-0.0890501798317674
+is chthonic,laziness,0.38959100703566685,0.4508100274341565,-0.1973983899102052,undecided,FALSE,FALSE,high god - monitoring,0.0043985921742446905
+other elite loyalty,lying,-0.38819871593383415,0.45733894278402415,-0.17106013591013536,undecided,FALSE,FALSE,high god - monitoring,-0.11058396678676068
+is kin to elites,knowledge this world,-0.38765294876867357,0.49565026054313893,-0.017399396770519715,undecided,FALSE,FALSE,within high god,0.01877063633729565
+knowledge this world,indirect causal efficacy the world,0.38763796650373444,0.48086677036843467,-0.07657030765794381,undecided,FALSE,FALSE,within high god,-0.029469178464537022
+personal hygiene,sex,-0.38549543817172977,0.4717655938696728,-0.11305789712362113,undecided,FALSE,FALSE,within monitoring,0.14828837359189143
+honouring oaths,shirking risk,0.3830090558466678,0.43397142375278563,-0.26566587695298516,undecided,FALSE,FALSE,within monitoring,0.20742247737638783
+is sky deity,murder other religions,0.3779829947429251,0.4619762111462984,-0.15238937765373528,undecided,FALSE,FALSE,high god - monitoring,-0.19471654648519224
+knowledge this world,honouring oaths,-0.3708416237607457,0.4804268211168071,-0.07833274523825295,undecided,FALSE,FALSE,high god - monitoring,-0.013183597679018949
+shirking risk,economic fairness,0.3675599572735108,0.47772285872370496,-0.08916759809749308,undecided,FALSE,FALSE,within monitoring,0.41397037970242867
+positive emotion,possesses hunger,0.3638699230458045,0.4091288636323874,-0.367567773835475,undecided,FALSE,FALSE,within high god,0.20929928622240246
+ritual observance,economic fairness,-0.36372911927362467,0.4156429600211283,-0.3406855432872593,undecided,FALSE,FALSE,within monitoring,-0.007500907982766675
+non-lethal fighting,property crimes,0.36207360652422726,0.4203384762733016,-0.3213840708034734,undecided,FALSE,FALSE,within monitoring,0.5186267313175185
+causal efficacy the world,personal hygiene,0.35912569460020954,0.4285844271697927,-0.287628995043022,undecided,FALSE,FALSE,high god - monitoring,0.04853041047558623
+indirect causal efficacy the world,honouring oaths,0.35868425742557714,0.42309337049392937,-0.3100875440840358,undecided,FALSE,FALSE,high god - monitoring,0.07834986900617
+non-lethal fighting,shirking risk,0.35763420883893715,0.464384871123242,-0.14270218797490486,undecided,FALSE,FALSE,within monitoring,0.4730705893034656
+gossiping,murder other polities,0.35748019573448736,0.4244371914370048,-0.3045843237073207,undecided,FALSE,FALSE,within monitoring,0.3807976693580956
+communicates with living,murder coreligionists,-0.3572905970009398,0.4549236254676524,-0.18079637285512362,undecided,FALSE,FALSE,high god - monitoring,-0.007909768730792086
+causal efficacy the world,taboos,0.35619863145847597,0.44043582412879323,-0.2393934772916726,undecided,FALSE,FALSE,high god - monitoring,0.05848481326844966
+causal efficacy the world,murder coreligionists,0.3548734305318813,0.4398858049085604,-0.24162552381780955,undecided,FALSE,FALSE,high god - monitoring,0.0933639613167339
+murder other religions,performance of rituals,-0.35021863387827357,0.41545491843510834,-0.34145979750919153,undecided,FALSE,FALSE,within monitoring,-0.04288469079771997
+indirect causal efficacy the world,communicates with living,0.35009482493807925,0.4309191216685362,-0.27810214545177203,undecided,FALSE,FALSE,within high god,0.020667280660281284
+is monarch fused,conversion non-religionists,-0.3484303601862065,0.5006886334804945,0.002754535663639146,undecided,FALSE,FALSE,high god - monitoring,-0.11542632975987664
+lying,conversion non-religionists,-0.3476645564121382,0.4151898232327062,-0.3425514893842383,undecided,FALSE,FALSE,within monitoring,0.3659689725520407
+knowledge this world,murder other polities,0.34703936845908895,0.4688070608859456,-0.12493400597726279,undecided,FALSE,FALSE,high god - monitoring,0.12484609064550924
+negative emotion,taboos,0.3467641854273779,0.48627947686576106,-0.05489587437104859,undecided,FALSE,FALSE,high god - monitoring,0.036526669583772375
+non-lethal fighting,prosocial norm adherence,0.34618332379704464,0.41545741286048504,-0.3414495261427497,undecided,FALSE,FALSE,within monitoring,0.2223611085305774
+communicates with living,laziness,0.3451851684452804,0.41183702155060803,-0.3563763913996727,undecided,FALSE,FALSE,high god - monitoring,0.15866042748851064
+ritual observance,murder other polities,-0.3410657557833075,0.4103098309736798,-0.36268470210975323,undecided,FALSE,FALSE,within monitoring,-0.05180887328845732
+lying,performance of rituals,0.33989631977582485,0.45176600029798863,-0.19353785523773936,undecided,FALSE,FALSE,within monitoring,0.02543912228654722
+is unquestionably good,possesses hunger,-0.3384444906478943,0.41814813855968896,-0.3303801135159379,undecided,FALSE,FALSE,within high god,-0.3017165107066054
+laziness,taboos,-0.33325559727989673,0.4233336320141182,-0.30910328455058966,undecided,FALSE,FALSE,within monitoring,0.09397546567274029
+is chthonic,disrespecting elders,-0.3321940974308254,0.4099260824099087,-0.3642709564637503,undecided,FALSE,FALSE,high god - monitoring,0.02160073628012479
+is anthropomorphic,positive emotion,0.33000248353161726,0.4551838343245229,-0.17974705823931458,undecided,FALSE,FALSE,within high god,0.2733532913239389
+non-lethal fighting,gossiping,0.32949406328613134,0.4347576256931544,-0.2624659267440794,undecided,FALSE,FALSE,within monitoring,0.5614211484420869
+knowledge this world,is monarch manifestation,-0.3290938364626138,0.47982212982176886,-0.08075533876679764,undecided,FALSE,FALSE,within high god,0.029847933308807452
+is unquestionably good,personal hygiene,-0.32257573408290235,0.40702963189657665,-0.3762584398426636,undecided,FALSE,FALSE,high god - monitoring,0.18045512701517757
+knowledge this world,laziness,0.321128094261546,0.466800693395859,-0.1329929020262206,undecided,FALSE,FALSE,high god - monitoring,0.13054450694575043
+personal hygiene,gossiping,0.3182314830552311,0.42752720468280603,-0.2919472921657196,undecided,FALSE,FALSE,within monitoring,0.3500739654357206
+possesses hunger,sex,0.31709338778423213,0.4342371456449808,-0.2645842017608846,undecided,FALSE,FALSE,high god - monitoring,-0.09989057831054501
+positive emotion,performance of rituals,-0.31242042843769113,0.41350608445591786,-0.34949006498075796,undecided,FALSE,FALSE,high god - monitoring,-0.05272849701867143
+murder other religions,laziness,-0.3117125204283139,0.39356866337351964,-0.43233596289202936,undecided,FALSE,FALSE,within monitoring,0.3174791882607043
+ritual observance,gossiping,0.3114908160714422,0.40018088198661766,-0.4047114899265747,undecided,FALSE,FALSE,within monitoring,0.04355826814320815
+permissible to worship other god?,performance of rituals,0.31144918334982596,0.4087420236290244,-0.3691682224423918,undecided,FALSE,FALSE,high god - monitoring,0.025138414816313195
+personal hygiene,taboos,0.3093958727141496,0.4760730067850216,-0.09578113061929372,undecided,FALSE,FALSE,within monitoring,0.19966146381415464
+prosocial norm adherence,murder other polities,-0.304696199173946,0.4029787520775503,-0.3930688677357619,undecided,FALSE,FALSE,within monitoring,0.13871695028878298
+honouring oaths,disrespecting elders,0.30422897964360684,0.3985332477749441,-0.4115803320572109,undecided,FALSE,FALSE,within monitoring,0.37779954463373316
+murder other polities,conversion non-religionists,0.30393697690241217,0.410789514593024,-0.3607025270676001,undecided,FALSE,FALSE,within monitoring,0.4299583881833187
+is sky deity,economic fairness,-0.298062677959228,0.4532563655398733,-0.18752212323355089,undecided,FALSE,FALSE,high god - monitoring,-0.1692441155061777
+communicates with living,gossiping,0.2963817453148439,0.3975706373781102,-0.4155977956272565,undecided,FALSE,FALSE,high god - monitoring,0.06184001844974652
+is monarch fused,gossiping,-0.2944432933203582,0.4102535694977362,-0.36291723498962725,undecided,FALSE,FALSE,high god - monitoring,-0.080099570514269
+other elite loyalty,is chthonic,-0.2914377469195359,0.42147210334838653,-0.31673317683453917,undecided,FALSE,FALSE,within high god,-0.05320363660124271
+is unquestionably good,taboos,-0.29092151703087155,0.38832957995732176,-0.4543391961722758,undecided,FALSE,FALSE,high god - monitoring,0.04369825394115469
+positive emotion,laziness,-0.28886769255261485,0.3784967839743912,-0.49593350947996484,undecided,FALSE,FALSE,high god - monitoring,-0.03913885511459869
+gossiping,economic fairness,0.2815814839218037,0.39971331881332695,-0.40665975589597103,undecided,FALSE,FALSE,within monitoring,0.5557011835194771
+permissible to worship other god?,communicates with living,0.2811071990362573,0.3801635843978523,-0.48885395207698856,undecided,FALSE,FALSE,within high god,-0.016468246895724566
+is anthropomorphic,prosocial norm adherence,-0.2796496844711317,0.3791453878368676,-0.4931771950318904,undecided,FALSE,FALSE,high god - monitoring,-0.06265004331182523
+is unquestionably good,ritual observance,0.2764860478580447,0.398202094251846,-0.41296203329737224,undecided,FALSE,FALSE,high god - monitoring,-0.017123085603316872
+is kin to elites,non-lethal fighting,0.27523142970613423,0.3797190900821559,-0.49074071321739154,undecided,FALSE,FALSE,high god - monitoring,-0.14886691198892882
+is monarch fused,murder coreligionists,0.2741857812579621,0.3717763796092567,-0.5246036430709182,undecided,FALSE,FALSE,high god - monitoring,0.024968475007701336
+is kin to elites,personal hygiene,0.27404554496790523,0.38540517465708957,-0.46666804750017477,undecided,FALSE,FALSE,high god - monitoring,-0.003591364674026404
+is kin to elites,prosocial norm adherence,-0.273220683882794,0.3831636522881011,-0.4761415615193645,undecided,FALSE,FALSE,high god - monitoring,-0.07806984911084994
+positive emotion,property crimes,-0.2703544486901043,0.42293483105843843,-0.3107371010841966,undecided,FALSE,FALSE,high god - monitoring,-0.021288637765983068
+permissible to worship other god?,property crimes,0.26645519581401084,0.3720116306825523,-0.5235965270414802,undecided,FALSE,FALSE,high god - monitoring,-0.19629249405895377
+is kin to elites,permissible to worship other god?,0.26552644579939194,0.4028093211638469,-0.39377315593247,undecided,FALSE,FALSE,within high god,0.2649537218313352
+is monarch fused,knowledge this world,-0.265065105894326,0.46592163264826525,-0.1365251338322686,undecided,FALSE,FALSE,within high god,0.021884002370946672
+prosocial norm adherence,gossiping,-0.25958244188319696,0.3695622624909058,-0.534095168647486,undecided,FALSE,FALSE,within monitoring,0.22066546687734095
+communicates with living,shirking risk,-0.25942924597383277,0.37465845527471114,-0.5122831470168894,undecided,FALSE,FALSE,high god - monitoring,0.11080604769188518
+property crimes,performance of rituals,-0.25878392902247677,0.39992410937686146,-0.4057813290398027,undecided,FALSE,FALSE,within monitoring,0.02733960469472954
+murder other religions,sorcery,0.2585886504168332,0.3734466541924088,-0.5174587520677871,undecided,FALSE,FALSE,within monitoring,0.2638502494387958
+positive emotion,sorcery,-0.25763623676359465,0.36758717099127897,-0.542581900852916,undecided,FALSE,FALSE,high god - monitoring,-0.04886399626392395
+is sky deity,murder coreligionists,-0.25586751545371855,0.3617245813235847,-0.5678867837300299,undecided,FALSE,FALSE,high god - monitoring,-0.16335805697399527
+murder other religions,non-lethal fighting,0.25571506619111795,0.36313007473933123,-0.5618043330635896,undecided,FALSE,FALSE,within monitoring,0.405463280861785
+is sky deity,knowledge this world,-0.2550725063466606,0.48531188883072646,-0.0587693538174463,undecided,FALSE,FALSE,within high god,NA
+negative emotion,is monarch manifestation,0.25021780055935794,0.40039196505745517,-0.40383218669260046,undecided,FALSE,FALSE,within high god,0.1417675381959491
+knowledge this world,murder other religions,0.24694257611056045,0.47247725181721417,-0.11020238746489674,undecided,FALSE,FALSE,high god - monitoring,0.1324671247890895
+murder other polities,economic fairness,0.24544383670234515,0.38200351739021116,-0.4810529494796185,undecided,FALSE,FALSE,within monitoring,0.3617969252609385
+is chthonic,sorcery,0.2426692460035179,0.3559531108036364,-0.592972521813401,undecided,FALSE,FALSE,high god - monitoring,0.023216385140683245
+is chthonic,communicates with living,0.24111630974865725,0.348092130392458,-0.6274360604159206,undecided,FALSE,FALSE,within high god,0.027133447347672212
+is kin to elites,negative emotion,-0.240896298139632,0.36933463752190476,-0.5350722831599075,undecided,FALSE,FALSE,within high god,0.0534794357755937
+positive emotion,shirking risk,-0.23976107737322086,0.36489190012751466,-0.5541940747407867,undecided,FALSE,FALSE,high god - monitoring,0.009104463009115434
+performance of rituals,murder other polities,-0.23832714000622968,0.38066137840115466,-0.48674195997576497,undecided,FALSE,FALSE,within monitoring,-0.05221015967643627
+shirking risk,prosocial norm adherence,0.2364677545049486,0.36083256108586376,-0.5717524217539278,undecided,FALSE,FALSE,within monitoring,0.21277940593927733
+is unquestionably good,shirking risk,0.23531755622272335,0.3679648446361703,-0.5409576154499103,undecided,FALSE,FALSE,high god - monitoring,0.3789155790828405
+sex,economic fairness,-0.23418721261808406,0.3631324449845044,-0.561794084105852,undecided,FALSE,FALSE,within monitoring,0.2804915467446939
+non-lethal fighting,sex,0.22715877395876313,0.3627955374761192,-0.5632511634103956,undecided,FALSE,FALSE,within monitoring,0.38393421754967644
+permissible to worship other god?,indirect causal efficacy the world,0.22611728605340872,0.40479205743877344,-0.3855373309576464,undecided,FALSE,FALSE,within high god,0.08665715656239606
+property crimes,sorcery,0.22604086867840747,0.35438603397360446,-0.599814938921746,undecided,FALSE,FALSE,within monitoring,0.39390348202379816
+is kin to elites,is monarch fused,0.22532958739313494,0.3690748086804042,-0.5361879427154275,undecided,FALSE,FALSE,within high god,0.18492500199442913
+other elite loyalty,sorcery,0.21911789584036823,0.3552585890039435,-0.5960033791882431,undecided,FALSE,FALSE,high god - monitoring,-0.04702361432931719
+is unquestionably good,property crimes,0.21757776836717363,0.35394514140375155,-0.6017424872656747,undecided,FALSE,FALSE,high god - monitoring,0.38129472796191205
+other elite loyalty,sex,0.21692063072558584,0.34704377486223237,-0.632059166155873,undecided,FALSE,FALSE,high god - monitoring,-0.016725482830894804
+indirect causal efficacy the world,conversion non-religionists,-0.2167669102909458,0.3677110925802135,-0.5420488663609291,undecided,FALSE,FALSE,high god - monitoring,-0.12245209605612321
+non-lethal fighting,disrespecting elders,0.21571838867287094,0.35065322109242725,-0.6161691410543852,undecided,FALSE,FALSE,within monitoring,0.39627986579747904
+knowledge this world,taboos,-0.21342900155767588,0.48013806609586573,-0.07948956435633114,undecided,FALSE,FALSE,high god - monitoring,NA
+ritual observance,laziness,-0.21289046155306304,0.3465717779124905,-0.6341427424597832,undecided,FALSE,FALSE,within monitoring,0.01749040255432285
+is anthropomorphic,knowledge this world,0.20925110491418508,0.44452197691641643,-0.2228295502778348,undecided,FALSE,FALSE,within high god,0.07029074588968912
+knowledge this world,non-lethal fighting,0.2056552911924713,0.4562572436137476,-0.17541947954131132,undecided,FALSE,FALSE,high god - monitoring,0.12108986992412044
+indirect causal efficacy the world,personal hygiene,-0.20473965958379106,0.37164724295977064,-0.5251565910319211,undecided,FALSE,FALSE,high god - monitoring,-0.07906198388336413
+gossiping,sorcery,0.2045206275477087,0.34050589534862585,-0.6610405937600845,undecided,FALSE,FALSE,within monitoring,0.4702777849752055
+is monarch manifestation,murder other religions,0.20449361197262939,0.32391609063758076,-0.7358326918779987,undecided,FALSE,FALSE,high god - monitoring,-0.06955121451237804
+permissible to worship other god?,causal efficacy the world,-0.2044795364079001,0.3447762240682901,-0.6420812392389479,undecided,FALSE,FALSE,within high god,-0.09757394913906989
+lying,taboos,0.20421615664607395,0.3425851040415331,-0.6517952140798933,undecided,FALSE,FALSE,within monitoring,0.20034584077084
+causal efficacy the world,communicates with living,0.20284194857755544,0.37531868697263393,-0.5094661235426727,undecided,FALSE,FALSE,within high god,0.1937274231955847
+is unquestionably good,laziness,0.2025328579675267,0.34047136809088596,-0.6611943515701171,undecided,FALSE,FALSE,high god - monitoring,0.4991555525408111
+permissible to worship other god?,murder other polities,0.2011968020395023,0.335086182520437,-0.6852696744881364,undecided,FALSE,FALSE,high god - monitoring,-0.1823487089949162
+shirking risk,murder other polities,-0.20026787598409837,0.3341368606272508,-0.6895334815817193,undecided,FALSE,FALSE,within monitoring,0.15524824165347414
+possesses hunger,is monarch manifestation,0.19893273227543393,0.3878650049677759,-0.45629548456369307,undecided,FALSE,FALSE,within high god,0.22397740543030287
+is monarch fused,murder other polities,0.1981933266882178,0.32213078741546186,-0.7439967323631826,undecided,FALSE,FALSE,high god - monitoring,-0.05035797466984449
+property crimes,murder other polities,0.1979054581690659,0.3520408116007642,-0.6100806025785648,undecided,FALSE,FALSE,within monitoring,0.3955782611476563
+permissible to worship other god?,sex,-0.19436458196687845,0.3431440476602223,-0.6493144207915869,undecided,FALSE,FALSE,high god - monitoring,-0.20737836118880515
+negative emotion,conversion non-religionists,0.1942874135889607,0.3490407398481014,-0.6232584113597355,undecided,FALSE,FALSE,high god - monitoring,0.04702851940598355
+is monarch fused,prosocial norm adherence,-0.19231757662681442,0.3425612018371224,-0.6519013438433436,undecided,FALSE,FALSE,high god - monitoring,-0.004887104883870433
+is kin to elites,lying,0.1903269801347972,0.3371678047911615,-0.6759411154297172,undecided,FALSE,FALSE,high god - monitoring,-0.14321126140956159
+is sky deity,taboos,0.1894965239685385,0.38030261667444637,-0.4882639720094488,undecided,FALSE,FALSE,high god - monitoring,0.12267413270681242
+prosocial norm adherence,conversion non-religionists,0.18900632783489563,0.33908931276852383,-0.6673551808943863,undecided,FALSE,FALSE,within monitoring,0.21490343635547787
+lying,sex,0.18866818671001642,0.3306974920083527,-0.7050321012143357,undecided,FALSE,FALSE,within monitoring,0.4093110699884679
+communicates with living,performance of rituals,-0.18862941702827438,0.3640803183470706,-0.557697770560365,undecided,FALSE,FALSE,high god - monitoring,0.016234422313254625
+personal hygiene,disrespecting elders,0.18822947405899151,0.33251808086214024,-0.6968180653234128,undecided,FALSE,FALSE,within monitoring,0.29662373964087646
+non-lethal fighting,lying,-0.1867487240221268,0.33851289750562036,-0.6699282924386338,undecided,FALSE,FALSE,within monitoring,0.43518227315342883
+permissible to worship other god?,non-lethal fighting,-0.1860445696470732,0.3403018450209226,-0.6619493862270289,undecided,FALSE,FALSE,high god - monitoring,-0.33469987238445337
+negative emotion,murder other religions,-0.18209754829160502,0.3164573990495766,-0.7701003495086169,undecided,FALSE,FALSE,high god - monitoring,-0.10300910409937639
+is sky deity,honouring oaths,0.18106895576136672,0.32089982177947857,-0.7496396618175272,undecided,FALSE,FALSE,high god - monitoring,0.0313424213784956
+lying,property crimes,-0.17971948445074934,0.3529547456738524,-0.6060763874266755,undecided,FALSE,FALSE,within monitoring,0.5152350645260544
+is unquestionably good,negative emotion,-0.17875886382218686,0.32761347504059657,-0.7189988773830631,undecided,FALSE,FALSE,within high god,-0.07028948461887824
+honouring oaths,murder other polities,0.17745978763205505,0.3754392724451326,-0.5089518331075045,undecided,FALSE,FALSE,within monitoring,0.22668723929813803
+is monarch fused,personal hygiene,0.17595169301384453,0.31566472444136295,-0.7737673147482056,undecided,FALSE,FALSE,high god - monitoring,0.11595964887546355
+is sky deity,property crimes,-0.17380240212246215,0.3249318168463094,-0.7311983318499209,undecided,FALSE,FALSE,high god - monitoring,-0.0935417365186352
+is chthonic,murder other religions,-0.17362789708332652,0.31282953116119305,-0.7869239832804702,undecided,FALSE,FALSE,high god - monitoring,-0.06560220072800148
+ritual observance,non-lethal fighting,0.17014596338998803,0.3391384983161078,-0.6671357158795956,undecided,FALSE,FALSE,within monitoring,-0.0022124760168898204
+is chthonic,personal hygiene,0.16696765534568248,0.3070963892717813,-0.813729229779975,undecided,FALSE,FALSE,high god - monitoring,0.1235641088172333
+property crimes,economic fairness,0.16654777106491653,0.31407323974251006,-0.7811446522553318,undecided,FALSE,FALSE,within monitoring,0.45275437370725785
+prosocial norm adherence,economic fairness,-0.16653162892761747,0.31904569436279523,-0.7581608699376119,undecided,FALSE,FALSE,within monitoring,0.19531808566892006
+ritual observance,sorcery,-0.1658667653766038,0.31597927830306666,-0.7723115755957455,undecided,FALSE,FALSE,within monitoring,0.05136374967904876
+communicates with living,sex,-0.1657866645802229,0.3233472267542281,-0.7384314997587023,undecided,FALSE,FALSE,high god - monitoring,0.08734071541814621
+permissible to worship other god?,lying,0.16475242522877329,0.3203331455301119,-0.7522412241953251,undecided,FALSE,FALSE,high god - monitoring,-0.2623429917159286
+is monarch fused,possesses hunger,-0.1640133466140157,0.3222612447867445,-0.7433993610758254,undecided,FALSE,FALSE,within high god,0.06419847530729929
+is unquestionably good,honouring oaths,-0.1637457007811809,0.347015806659381,-0.6321825915250461,undecided,FALSE,FALSE,high god - monitoring,0.12068832642288588
+murder other religions,gossiping,0.16304356717287402,0.33107176801506716,-0.703341604146642,undecided,FALSE,FALSE,within monitoring,0.38711654540672874
+is unquestionably good,murder other religions,-0.16303091242507145,0.32549196766460575,-0.7286457997237292,undecided,FALSE,FALSE,high god - monitoring,0.3062918942868966
+performance of rituals,disrespecting elders,-0.16183938110554388,0.360339110618442,-0.573892613575568,undecided,FALSE,FALSE,within monitoring,0.027094975493410396
+murder other religions,honouring oaths,-0.16148873026411403,0.37057964862059367,-0.5297309210131154,undecided,FALSE,FALSE,within monitoring,0.21616595421560064
+is monarch fused,property crimes,0.1568658661186715,0.34216672199834886,-0.6536534128221749,undecided,FALSE,FALSE,high god - monitoring,0.06219808207315442
+other elite loyalty,is monarch manifestation,0.15573502549811213,0.3257517867631367,-0.7274626109506066,undecided,FALSE,FALSE,within high god,0.06636737425269397
+is chthonic,non-lethal fighting,0.155407063445446,0.297358284695471,-0.8599093533057136,undecided,FALSE,FALSE,high god - monitoring,0.02354632393593361
+negative emotion,non-lethal fighting,0.15491979921035426,0.30301549280143425,-0.8329792471177786,undecided,FALSE,FALSE,high god - monitoring,0.002536270418924666
+is anthropomorphic,economic fairness,-0.14960672370454187,0.3041691857587517,-0.8275224690974312,undecided,FALSE,FALSE,high god - monitoring,-0.1625449710828297
+is kin to elites,property crimes,0.1493498351373194,0.32991114944433775,-0.7085869422626008,undecided,FALSE,FALSE,high god - monitoring,-0.06258859343307747
+murder other religions,shirking risk,0.14788737591454054,0.30741130758905927,-0.8122496905063912,undecided,FALSE,FALSE,within monitoring,0.18178074214721063
+murder coreligionists,disrespecting elders,0.1474615555392571,0.3551156437497007,-0.5966275146162108,undecided,FALSE,FALSE,within monitoring,0.2893924825682625
+is chthonic,shirking risk,0.14561905709426423,0.2910477558825651,-0.8903008043195086,undecided,FALSE,FALSE,high god - monitoring,0.10089330176402929
+laziness,prosocial norm adherence,-0.14418995897138676,0.31550188861514,-0.7745212175431337,undecided,FALSE,FALSE,within monitoring,0.20575739735142015
+is anthropomorphic,laziness,0.14350628452297312,0.2934697938425548,-0.8785912389460186,undecided,FALSE,FALSE,high god - monitoring,-0.10535442235345811
+prosocial norm adherence,sorcery,0.14256717911218705,0.30902112652065894,-0.804699604286709,undecided,FALSE,FALSE,within monitoring,0.2629633717624032
+is anthropomorphic,non-lethal fighting,-0.1424882866611673,0.292085131828444,-0.8852785366341429,undecided,FALSE,FALSE,high god - monitoring,-0.14175165615550317
+is sky deity,causal efficacy the world,0.1418898278471887,0.3035545258001512,-0.8304282536921708,undecided,FALSE,FALSE,within high god,0.032346423407646284
+permissible to worship other god?,murder other religions,-0.13886922432436707,0.2982063581237125,-0.8558536795915668,undecided,FALSE,FALSE,high god - monitoring,-0.1710708063393738
+laziness,performance of rituals,0.1379644189769475,0.346365592766565,-0.6350533410924015,undecided,FALSE,FALSE,within monitoring,0.032457534904355725
+laziness,personal hygiene,0.1368800276434094,0.2896641563167458,-0.8970157072498228,undecided,FALSE,FALSE,within monitoring,0.3415399708815328
+positive emotion,murder other polities,-0.1365305248454584,0.3251873767833831,-0.7300334969602069,undecided,FALSE,FALSE,high god - monitoring,-0.05612885971531651
+is kin to elites,ritual observance,0.13600386220498817,0.3330876942194798,-0.6942527603651207,undecided,FALSE,FALSE,high god - monitoring,0.06103991158035524
+positive emotion,sex,0.13522033923257623,0.3029522412202492,-0.8332787555496157,undecided,FALSE,FALSE,high god - monitoring,0.03897674701693114
+is kin to elites,is unquestionably good,0.1328333948532658,0.29404237420896295,-0.8758313286505288,undecided,FALSE,FALSE,within high god,-0.21821789023599245
+is chthonic,indirect causal efficacy the world,0.13182968853989238,0.2750037468037599,-0.9693817645214331,undecided,FALSE,FALSE,within high god,0.09035444468122883
+is anthropomorphic,communicates with living,0.1318135531192335,0.28326220540487784,-0.9283370862480727,undecided,FALSE,FALSE,within high god,0.09403683892481318
+causal efficacy the world,sex,0.1313493512188013,0.3300399427647841,-0.7080044087239639,undecided,FALSE,FALSE,high god - monitoring,0.13103497390235297
+negative emotion,laziness,0.13110185703473384,0.2832466589560581,-0.9284136616828444,undecided,FALSE,FALSE,high god - monitoring,0.007962637928818267
+honouring oaths,economic fairness,0.13088600852913337,0.3126798386393901,-0.7876204245510419,undecided,FALSE,FALSE,within monitoring,0.24699879222648846
+is unquestionably good,disrespecting elders,-0.12862583432533115,0.3157829362375918,-0.7732201450460892,undecided,FALSE,FALSE,high god - monitoring,0.3130495168499706
+is kin to elites,conversion non-religionists,0.12797317677590725,0.2754780456223674,-0.967004127893679,undecided,FALSE,FALSE,high god - monitoring,-0.17034683608120949
+property crimes,sex,0.12768312308972013,0.3190274559543563,-0.7582448203196108,undecided,FALSE,FALSE,within monitoring,0.4416507954069532
+murder other religions,lying,-0.12702401190235835,0.35263656386485803,-0.6074698994395025,undecided,FALSE,FALSE,within monitoring,0.3055352418896448
+negative emotion,causal efficacy the world,-0.12222025751319791,0.3767895774653891,-0.5031973369726614,undecided,FALSE,FALSE,within high god,0.16182661475371465
+causal efficacy the world,murder other religions,-0.12183871612309496,0.3754901696954287,-0.5087347789002834,undecided,FALSE,FALSE,high god - monitoring,0.09392775072499544
+murder coreligionists,performance of rituals,0.12177187761208717,0.3761223990005584,-0.5060395772110216,undecided,FALSE,FALSE,within monitoring,0.004441506345369506
+honouring oaths,non-lethal fighting,0.12172714986795524,0.3127238088320969,-0.7874158353228875,undecided,FALSE,FALSE,within monitoring,0.24707796344091157
+is kin to elites,is monarch manifestation,0.12125748771607994,0.27103915523979755,-0.9893567249522661,undecided,FALSE,FALSE,within high god,0.15584841816836806
+is sky deity,performance of rituals,0.11840723718520246,0.27477359108188887,-0.9705364408578134,undecided,FALSE,FALSE,high god - monitoring,0.17506233190716727
+taboos,murder other polities,-0.11816110313011584,0.28054003540087347,-0.9417844379347766,undecided,FALSE,FALSE,within monitoring,0.04868957954618508
+is kin to elites,honouring oaths,0.11677013781341952,0.324335026919289,-0.7339203359908719,undecided,FALSE,FALSE,high god - monitoring,0.03013991788907535
+other elite loyalty,is anthropomorphic,-0.11675753702431878,0.28357347109068665,-0.9268044534838822,undecided,FALSE,FALSE,within high god,-0.027907535479010027
+permissible to worship other god?,taboos,0.11167970434447391,0.26784986548416906,-1.0055589746073874,undecided,FALSE,FALSE,high god - monitoring,-0.005104699098597664
+positive emotion,prosocial norm adherence,-0.10943652127287412,0.3824304882571684,-0.4792447250855947,undecided,FALSE,FALSE,high god - monitoring,-0.033353259971746665
+communicates with living,non-lethal fighting,0.10932946088552489,0.30705034599567815,-0.8139456195933974,undecided,FALSE,FALSE,high god - monitoring,0.11965474733550271
+is kin to elites,economic fairness,-0.10886263464306707,0.26986821286461093,-0.9952913088341493,undecided,FALSE,FALSE,high god - monitoring,-0.19796631698137215
+indirect causal efficacy the world,lying,0.10761771323373162,0.28931781182725835,-0.8986995583525967,undecided,FALSE,FALSE,high god - monitoring,-0.014888375708288888
+is kin to elites,disrespecting elders,-0.10749889345512381,0.30581384247125465,-0.8197636041608103,undecided,FALSE,FALSE,high god - monitoring,-0.07981922769082248
+is anthropomorphic,indirect causal efficacy the world,0.10716721578341523,0.28367872114244397,-0.9262864455904278,undecided,FALSE,FALSE,within high god,0.11667424682201431
+causal efficacy the world,murder other polities,-0.10651273605525607,0.3640475544681826,-0.5578392861213413,undecided,FALSE,FALSE,high god - monitoring,0.08333333333333388
+is chthonic,sex,-0.10325533986559053,0.2617176020478837,-1.0370603367803017,undecided,FALSE,FALSE,high god - monitoring,-0.025366658399242417
+is sky deity,is monarch manifestation,0.10300910335861445,0.26981087823192274,-0.9955823089294427,undecided,FALSE,FALSE,within high god,0.14655275905470544
+knowledge this world,conversion non-religionists,-0.10285613592198933,0.4582636801829739,-0.16733464888613447,undecided,FALSE,FALSE,high god - monitoring,0.09350939057032565
+other elite loyalty,ritual observance,0.1025876554135941,0.2563296890635172,-1.0651333423409426,undecided,FALSE,FALSE,high god - monitoring,0.029259581733169213
+communicates with living,is monarch manifestation,-0.10257373876730833,0.29338166517451614,-0.8790163096722523,undecided,FALSE,FALSE,within high god,0.03526346389996948
+is unquestionably good,performance of rituals,0.10249131724578012,0.3880681040712999,-0.45544014498051943,undecided,FALSE,FALSE,high god - monitoring,-0.031169603674362605
+is unquestionably good,non-lethal fighting,0.10064796144172701,0.27899365553916533,-0.9494588952159919,undecided,FALSE,FALSE,high god - monitoring,0.47158615093941153
+positive emotion,indirect causal efficacy the world,-0.09870822279823555,0.2512824147582805,-1.0917843916467778,undecided,FALSE,FALSE,within high god,-0.032045847698680206
+is kin to elites,sex,0.09832072137718052,0.2607472831064304,-1.0420881596362008,undecided,FALSE,FALSE,high god - monitoring,-0.05163351405515684
+other elite loyalty,laziness,-0.09714179432580866,0.25122408544000885,-1.0920944477350414,undecided,FALSE,FALSE,high god - monitoring,-0.14243386388103269
+property crimes,prosocial norm adherence,-0.09662527651145045,0.35217871176642107,-0.6094761179103276,undecided,FALSE,FALSE,within monitoring,0.292334799984621
+is monarch fused,performance of rituals,-0.09651332961993787,0.30254130408514973,-0.8352254840356448,undecided,FALSE,FALSE,high god - monitoring,0.018111879955836272
+other elite loyalty,positive emotion,-0.09584961048245463,0.2543494985639725,-1.075547693864534,undecided,FALSE,FALSE,within high god,-0.012748489517555509
+knowledge this world,prosocial norm adherence,0.09548372761749302,0.4476854785796919,-0.21002674007690203,undecided,FALSE,FALSE,high god - monitoring,-0.012537838530408636
+negative emotion,disrespecting elders,-0.09537134030889492,0.2966656647549834,-0.8632265654979925,undecided,FALSE,FALSE,high god - monitoring,-0.01357813616483925
+other elite loyalty,non-lethal fighting,0.0934986431802337,0.24566663888486096,-1.1218589033612272,undecided,FALSE,FALSE,high god - monitoring,-0.09650349650349647
+other elite loyalty,causal efficacy the world,-0.09282298978075325,0.3327616432242608,-0.6957208909944406,undecided,FALSE,FALSE,within high god,-0.036157402182957495
+is unquestionably good,sex,-0.09159718565198856,0.26890607502637087,-1.000179784672536,undecided,FALSE,FALSE,high god - monitoring,0.27768368121955067
+is monarch fused,honouring oaths,-0.09146480869550498,0.31023405752119876,-0.7990252893927465,undecided,FALSE,FALSE,high god - monitoring,0.045748851468246816
+communicates with living,economic fairness,-0.09141035173102188,0.29130176595131413,-0.8890700877368278,undecided,FALSE,FALSE,high god - monitoring,0.03214173614761188
+other elite loyalty,disrespecting elders,0.09106390979277611,0.2786278586431623,-0.9512780987770242,undecided,FALSE,FALSE,high god - monitoring,-0.033893562764440444
+taboos,conversion non-religionists,0.09052189114725129,0.23946588363036503,-1.1556100127429545,undecided,FALSE,FALSE,within monitoring,0.1260212669514163
+honouring oaths,sorcery,0.09024319000966718,0.3030778442946712,-0.8326840353622185,undecided,FALSE,FALSE,within monitoring,0.24579587319557303
+disrespecting elders,conversion non-religionists,-0.08922821040922245,0.2851355460713667,-0.9191282823403046,undecided,FALSE,FALSE,within monitoring,0.2782186844992203
+murder coreligionists,prosocial norm adherence,-0.08894993578865226,0.35694283141757716,-0.5886579965625707,undecided,FALSE,FALSE,within monitoring,0.1788439313599739
+murder coreligionists,taboos,-0.08892812644878723,0.2873966933013922,-0.9080614254737807,undecided,FALSE,FALSE,within monitoring,0.11465939843759257
+is monarch manifestation,property crimes,-0.08681594414113533,0.3010132777259094,-0.8424773709151907,undecided,FALSE,FALSE,high god - monitoring,0.048726595228458444
+murder other religions,disrespecting elders,-0.08660333526986064,0.3049213045480811,-0.8239713445807961,undecided,FALSE,FALSE,within monitoring,0.27842259359871613
+negative emotion,indirect causal efficacy the world,-0.08578339749638886,0.23329248841889672,-1.189812406386368,undecided,FALSE,FALSE,within high god,-0.03493685628889451
+murder other polities,sex,0.08541760021450107,0.2894710971162382,-0.8979541715697525,undecided,FALSE,FALSE,within monitoring,0.3299373760485253
+possesses hunger,honouring oaths,0.08397165438499898,0.2848747833155025,-0.920407928655445,undecided,FALSE,FALSE,high god - monitoring,-0.08932019059095796
+positive emotion,non-lethal fighting,-0.08352901972638722,0.3079593885452869,-0.8096767220614911,undecided,FALSE,FALSE,high god - monitoring,-0.05619109898842584
+ritual observance,disrespecting elders,-0.08224373387029464,0.3300188511015814,-0.7080997986374467,undecided,FALSE,FALSE,within monitoring,0.04482715584758621
+indirect causal efficacy the world,sex,0.07867006082238902,0.23786837047429654,-1.1644018274877155,undecided,FALSE,FALSE,high god - monitoring,-0.003999053397351708
+causal efficacy the world,prosocial norm adherence,0.07598747622638607,0.38299785890309,-0.47684309523897817,undecided,FALSE,FALSE,high god - monitoring,0.06618025577788518
+indirect causal efficacy the world,taboos,-0.07591065210629927,0.2214900691782827,-1.2570039934763138,undecided,FALSE,FALSE,high god - monitoring,-0.030656584291350722
+negative emotion,property crimes,-0.07585920049046453,0.31677516960310553,-0.7686317079812568,undecided,FALSE,FALSE,high god - monitoring,-0.01636366189961849
+gossiping,taboos,-0.07440142108770585,0.23816339931525932,-1.1627751080478745,undecided,FALSE,FALSE,within monitoring,0.12255893832489378
+personal hygiene,murder other polities,-0.07437355510840109,0.29309703995899206,-0.8803896519391916,undecided,FALSE,FALSE,within monitoring,0.12390217888296295
+indirect causal efficacy the world,is monarch manifestation,0.07356688731670365,0.21755893493730827,-1.279948824310786,undecided,FALSE,FALSE,within high god,0.058709859483180124
+is monarch fused,sorcery,-0.07355602801008838,0.2422507221435767,-1.1403793311758506,undecided,FALSE,FALSE,high god - monitoring,-0.013920380812718533
+communicates with living,taboos,0.07291304563642545,0.2854469434050587,-0.9176010772030789,undecided,FALSE,FALSE,high god - monitoring,0.05081460182461639
+possesses hunger,taboos,0.07232510363206462,0.21545869060329415,-1.292330027528779,undecided,FALSE,FALSE,high god - monitoring,0.04194196677337871
+laziness,murder other polities,0.07210281984750967,0.2885574641594223,-0.9024004008200528,undecided,FALSE,FALSE,within monitoring,0.3406427089652659
+other elite loyalty,murder other religions,0.07080018533252318,0.23604305649042745,-1.174497199774562,undecided,FALSE,FALSE,high god - monitoring,-0.19603002268215872
+other elite loyalty,economic fairness,0.06907848903016305,0.22120074866704859,-1.258682657975898,undecided,FALSE,FALSE,high god - monitoring,-0.08897023797245551
+is unquestionably good,indirect causal efficacy the world,-0.06891383351374232,0.2695886858657712,-0.9967104077026683,undecided,FALSE,FALSE,within high god,-0.0904651128261382
+possesses hunger,gossiping,0.06862854031146678,0.2555672177753313,-1.0691371039389423,undecided,FALSE,FALSE,high god - monitoring,-0.21952905185300173
+murder coreligionists,non-lethal fighting,-0.06788127400909809,0.2844780625322371,-0.9223561171152319,undecided,FALSE,FALSE,within monitoring,0.312898746245419
+is monarch manifestation,murder coreligionists,0.06783258015638788,0.2487344894591573,-1.1053731117852994,undecided,FALSE,FALSE,high god - monitoring,-0.01245750359003497
+honouring oaths,performance of rituals,-0.0677646098293679,0.3071052215863488,-0.8136877225724515,undecided,FALSE,FALSE,within monitoring,0.11660870447566545
+permissible to worship other god?,disrespecting elders,0.06733862468459269,0.2638696710458997,-1.0259518694654801,undecided,FALSE,FALSE,high god - monitoring,-0.16238368276292256
+is monarch manifestation,non-lethal fighting,-0.06686830667496184,0.22598637634947732,-1.2311147592347016,undecided,FALSE,FALSE,high god - monitoring,0.027572206522917364
+causal efficacy the world,property crimes,0.06614974740584882,0.41217348005854976,-0.35498754142581745,undecided,FALSE,FALSE,high god - monitoring,0.11733336849672153
+is monarch fused,ritual observance,-0.06570856589035638,0.2776071162777268,-0.9563622878611717,undecided,FALSE,FALSE,high god - monitoring,0.03996081533078762
+is chthonic,honouring oaths,-0.0649632972794074,0.31134927569659454,-0.7938188561517343,undecided,FALSE,FALSE,high god - monitoring,0.042737228734054646
+murder coreligionists,gossiping,0.06451642833497212,0.32338954502476647,-0.7382380901408165,undecided,FALSE,FALSE,within monitoring,0.26222870112370733
+is kin to elites,performance of rituals,-0.06419436600104715,0.31515439599861883,-0.7761307524677292,undecided,FALSE,FALSE,high god - monitoring,0.04154744849194041
+indirect causal efficacy the world,economic fairness,0.06417790122975991,0.22491780205752224,-1.2372340743219539,undecided,FALSE,FALSE,high god - monitoring,-0.07633315681265582
+is chthonic,causal efficacy the world,-0.0639747981518739,0.3241819690448975,-0.7346188638382909,undecided,FALSE,FALSE,within high god,-0.008849246057664932
+is anthropomorphic,possesses hunger,-0.06371947881977874,0.20726433310514136,-1.3414948828683837,undecided,FALSE,FALSE,within high god,0.09542718807909494
+knowledge this world,gossiping,-0.06260562741549883,0.4752488108981781,-0.09908574542307136,undecided,FALSE,FALSE,high god - monitoring,NA
+ritual observance,personal hygiene,0.0622062257313194,0.2450112458413295,-1.1253987430995274,undecided,FALSE,FALSE,within monitoring,0.11423344449830586
+non-lethal fighting,taboos,-0.06209399748876183,0.2347078300142026,-1.1819162183637317,undecided,FALSE,FALSE,within monitoring,0.09860929737629451
+permissible to worship other god?,personal hygiene,0.0612849907316393,0.2077593546843883,-1.3384847294714746,undecided,FALSE,FALSE,high god - monitoring,-0.06264560650277382
+knowledge this world,murder coreligionists,0.061213337317809,0.47778724168606457,-0.08890955549076018,undecided,FALSE,FALSE,high god - monitoring,NA
+is monarch fused,laziness,-0.060906737815228436,0.24591756773519874,-1.1205052993737041,undecided,FALSE,FALSE,high god - monitoring,-0.002386943326116132
+performance of rituals,economic fairness,0.060227612906869024,0.2926818266292511,-0.8823944946762428,undecided,FALSE,FALSE,within monitoring,0.03210959777639135
+is monarch fused,taboos,-0.05992912844580818,0.20914706371129846,-1.3300743705915608,undecided,FALSE,FALSE,high god - monitoring,-4.400784147786559e-4
+murder coreligionists,economic fairness,0.05920052941503429,0.286086650488468,-0.914466857078926,undecided,FALSE,FALSE,within monitoring,0.3252589236294406
+other elite loyalty,prosocial norm adherence,-0.05773495379494056,0.2601753064112509,-1.045057598341753,undecided,FALSE,FALSE,high god - monitoring,-0.04413113574507655
+indirect causal efficacy the world,sorcery,0.056110233097679305,0.22133523030382804,-1.257902187677761,undecided,FALSE,FALSE,high god - monitoring,-0.04162824649559491
+is monarch manifestation,performance of rituals,0.05474192228923871,0.2938947146197047,-0.8765427661461249,undecided,FALSE,FALSE,high god - monitoring,0.07102567489701156
+knowledge this world,shirking risk,0.053205998072704846,0.45264384421316006,-0.18999409762659702,undecided,FALSE,FALSE,high god - monitoring,0.09381590510480042
+laziness,sorcery,-0.05274421282354156,0.23746863854992462,-1.1666080708616295,undecided,FALSE,FALSE,within monitoring,0.4665893010818352
+prosocial norm adherence,performance of rituals,-0.052043811451553026,0.3609801279809812,-0.5711126428416655,undecided,FALSE,FALSE,within monitoring,0.007918680386664673
+other elite loyalty,gossiping,0.051615549642812474,0.2350006516939745,-1.1802866946324713,undecided,FALSE,FALSE,high god - monitoring,-0.15273366659839555
+negative emotion,sex,-0.05148827194073051,0.22754082566601413,-1.2222494828486123,undecided,FALSE,FALSE,high god - monitoring,0.044748450939263655
+indirect causal efficacy the world,shirking risk,-0.05027968186472206,0.19342425636313626,-1.427911813776685,undecided,FALSE,FALSE,high god - monitoring,-0.09199734267289375
+is unquestionably good,sorcery,0.050093889882600634,0.2510057569051189,-1.0932554226203024,undecided,FALSE,FALSE,high god - monitoring,0.4499575351816041
+is monarch manifestation,gossiping,-0.050076949132579415,0.25407575239411373,-1.0769915899569291,undecided,FALSE,FALSE,high god - monitoring,0.016054677176568773
+is sky deity,is unquestionably good,0.04814729617039505,0.2302590897042663,-1.2068488261910186,undecided,FALSE,FALSE,within high god,-0.15128698820887948
+possesses hunger,murder other polities,0.04498717751395646,0.2309672346548839,-1.2028577171884134,undecided,FALSE,FALSE,high god - monitoring,-0.2872212409046696
+positive emotion,communicates with living,-0.04384598757219571,0.24196918585446048,-1.1419136498536862,undecided,FALSE,FALSE,within high god,0.17701974495480752
+is anthropomorphic,is monarch manifestation,0.04333017748590404,0.17396681937563527,-1.5577703551747941,undecided,FALSE,FALSE,within high god,0.12362037077622834
+other elite loyalty,murder coreligionists,-0.04310892627246327,0.23605522393445452,-1.1744297265430923,undecided,FALSE,FALSE,high god - monitoring,-0.170555179737778
+is sky deity,sorcery,-0.04245734136319878,0.1908919321181553,-1.4442250226987454,undecided,FALSE,FALSE,high god - monitoring,-0.09904062100424182
+communicates with living,conversion non-religionists,0.04211699155626287,0.2881646269913877,-0.9043147286720306,undecided,FALSE,FALSE,high god - monitoring,0.10584463399093978
+is sky deity,gossiping,-0.041762451536998396,0.20599186643945508,-1.3492570202672152,undecided,FALSE,FALSE,high god - monitoring,-0.13979191312712316
+ritual observance,conversion non-religionists,-0.0407724222574392,0.26228594456116255,-1.034120990682725,undecided,FALSE,FALSE,within monitoring,0.04538592881428227
+is monarch fused,permissible to worship other god?,0.04053061145118672,0.17955689752242393,-1.5193524276444332,undecided,FALSE,FALSE,within high god,0.15878009886183536
+honouring oaths,prosocial norm adherence,0.04038266504242015,0.31442418263692984,-0.7795161200560283,undecided,FALSE,FALSE,within monitoring,0.2296072336543582
+laziness,conversion non-religionists,0.04005759189070843,0.2187626087825736,-1.2728918979531656,undecided,FALSE,FALSE,within monitoring,0.4410571581771884
+is anthropomorphic,performance of rituals,-0.039573653602379896,0.22585436325684932,-1.2318696358737355,undecided,FALSE,FALSE,high god - monitoring,0.06885584023996648
+sorcery,taboos,0.039021179979353615,0.20572970275670277,-1.350860643392675,undecided,FALSE,FALSE,within monitoring,0.16801487306218482
+is monarch manifestation,conversion non-religionists,-0.038849621084740577,0.1840194102152118,-1.4893493253074066,undecided,FALSE,FALSE,high god - monitoring,-0.09326447194388406
+murder coreligionists,personal hygiene,0.038724667559005624,0.3075323077785458,-0.8116814354673068,undecided,FALSE,FALSE,within monitoring,0.13849067253027272
+is anthropomorphic,gossiping,-0.03783160099161539,0.22270997902588843,-1.2499431555553997,undecided,FALSE,FALSE,high god - monitoring,-0.18941131000525654
+indirect causal efficacy the world,murder other religions,-0.03718526772099823,0.2671074865785327,-1.009347903027491,undecided,FALSE,FALSE,high god - monitoring,-0.11484576464117648
+shirking risk,sex,0.03632640311278842,0.213741675465437,-1.3025172337343793,undecided,FALSE,FALSE,within monitoring,0.2618400983524774
+sorcery,economic fairness,-0.03591126838448293,0.218989078837233,-1.2715672730551066,undecided,FALSE,FALSE,within monitoring,0.3992860157224464
+is chthonic,possesses hunger,0.035842730911697394,0.17883964296400637,-1.5242288545821765,undecided,FALSE,FALSE,within high god,0.038733044880814756
+murder other religions,conversion non-religionists,-0.035532584741386236,0.23934718234311067,-1.1562618915280574,undecided,FALSE,FALSE,within monitoring,0.4015393444115424
+is chthonic,ritual observance,-0.03509044783901425,0.2909189811210525,-0.8909249790320626,undecided,FALSE,FALSE,high god - monitoring,0.0776081979907566
+is sky deity,positive emotion,-0.03497347984884633,0.18270936778155392,-1.4980980264037118,undecided,FALSE,FALSE,within high god,0.029433642278355855
+possesses hunger,laziness,-0.03450721453339183,0.2258182713490177,-1.232076070841222,undecided,FALSE,FALSE,high god - monitoring,-0.1734041704282858
+is anthropomorphic,causal efficacy the world,0.03273788127629326,0.2557485980476118,-1.0681839605188195,undecided,FALSE,FALSE,within high god,0.07558325521199255
+is sky deity,shirking risk,-0.03248790082268726,0.17818617422196156,-1.5286849537910534,undecided,FALSE,FALSE,high god - monitoring,0.005314264535356927
+performance of rituals,gossiping,-0.032411563184562356,0.3112743208384318,-0.7941684643153692,undecided,FALSE,FALSE,within monitoring,0.028901233194191262
+possesses hunger,sorcery,0.03227204566870746,0.21409020794340614,-1.3004445588191498,undecided,FALSE,FALSE,high god - monitoring,-0.16959366700113726
+negative emotion,sorcery,-0.031132721267340752,0.21618152576305869,-1.2880590037787822,undecided,FALSE,FALSE,high god - monitoring,0.012994005819146908
+is sky deity,sex,-0.03084672518705313,0.1835166826092307,-1.4927009035831933,undecided,FALSE,FALSE,high god - monitoring,-0.07017492638971932
+knowledge this world,possesses hunger,-0.030733601293767975,0.4332295977230623,-0.26868645121056467,undecided,FALSE,FALSE,within high god,0.03710936849144818
+non-lethal fighting,conversion non-religionists,-0.029883452336386163,0.1958060033600332,-1.4127161391258554,undecided,FALSE,FALSE,within monitoring,0.4300490118985326
+murder coreligionists,lying,-0.029857906740256634,0.3431630229633616,-0.6492302354693926,undecided,FALSE,FALSE,within monitoring,0.2712501471626608
+permissible to worship other god?,ritual observance,0.02845467402366604,0.21028643257877724,-1.3231997408076115,undecided,FALSE,FALSE,high god - monitoring,0.001418205282289284
+knowledge this world,ritual observance,0.0282135980177607,0.44372310720536823,-0.22606544343658186,undecided,FALSE,FALSE,high god - monitoring,-0.017097139802268062
+is monarch manifestation,prosocial norm adherence,0.027495346665630048,0.2524966397651731,-1.0853408597860081,undecided,FALSE,FALSE,high god - monitoring,0.007466846138618756
+possesses hunger,non-lethal fighting,-0.027079820223698852,0.19159689539003444,-1.4396671641555425,undecided,FALSE,FALSE,high god - monitoring,-0.20959994629865353
+permissible to worship other god?,laziness,-0.025843586342515226,0.20044732219563963,-1.3835009385040369,undecided,FALSE,FALSE,high god - monitoring,-0.2929998933671267
+is monarch fused,is unquestionably good,0.025632123658434192,0.2417019493426749,-1.1433711622187843,undecided,FALSE,FALSE,within high god,-0.05274378415902623
+murder other religions,taboos,-0.025262506457077255,0.252086538557731,-1.087514842486632,undecided,FALSE,FALSE,within monitoring,0.08173887646733262
+negative emotion,economic fairness,0.025103887916216674,0.1971358232166889,-1.4042926057882728,undecided,FALSE,FALSE,high god - monitoring,-0.008733077448415498
+indirect causal efficacy the world,gossiping,0.024269793903621023,0.22570069475398824,-1.2327487360874887,undecided,FALSE,FALSE,high god - monitoring,-0.0952195575108058
+other elite loyalty,performance of rituals,-0.024264732003898417,0.23314111482282174,-1.190658888366107,undecided,FALSE,FALSE,high god - monitoring,0.026806977339197083
+is monarch fused,communicates with living,0.02422912847380789,0.2903640467466579,-0.893616627324322,undecided,FALSE,FALSE,within high god,0.03144169850232383
+is kin to elites,causal efficacy the world,-0.02415999544192211,0.3390589338030677,-0.6674907390267979,undecided,FALSE,FALSE,within high god,-0.013563140979519125
+causal efficacy the world,possesses hunger,-0.02314751755194248,0.30905428903579757,-0.8045443006447268,undecided,FALSE,FALSE,within high god,0.014512541860890823
+is anthropomorphic,honouring oaths,-0.022524881046839963,0.21231042313616436,-1.31105461048905,undecided,FALSE,FALSE,high god - monitoring,0.020585643454884943
+ritual observance,sex,0.022212975938354942,0.2874665136953271,-0.9077205300102129,undecided,FALSE,FALSE,within monitoring,0.03527839260385584
+disrespecting elders,economic fairness,-0.0221238590552487,0.2744831228681456,-0.9719945589296799,undecided,FALSE,FALSE,within monitoring,0.37710832376053316
+is monarch manifestation,honouring oaths,-0.021728930721200117,0.25664974047994776,-1.0634550683585324,undecided,FALSE,FALSE,high god - monitoring,0.014717661195320735
+is chthonic,murder other polities,0.02157914328446513,0.228189146057304,-1.2185646391520386,undecided,FALSE,FALSE,high god - monitoring,-0.07813148191737831
+positive emotion,economic fairness,0.02154071597726754,0.250481565187946,-1.0960455876342046,undecided,FALSE,FALSE,high god - monitoring,-0.028171808490950734
+murder coreligionists,laziness,0.02151274363084085,0.2876532394612258,-0.9068090910218967,undecided,FALSE,FALSE,within monitoring,0.2532306863920304
+shirking risk,disrespecting elders,-0.02138976637243949,0.2782509557744961,-0.953154069197705,undecided,FALSE,FALSE,within monitoring,0.359012285786277
+is sky deity,is monarch fused,0.021271274203981484,0.15826966431591177,-1.6711593821531139,undecided,FALSE,FALSE,within high god,0.11814533560197964
+is anthropomorphic,sorcery,-0.02087360762936201,0.1882065476542779,-1.4617059212892851,undecided,FALSE,FALSE,high god - monitoring,-0.11070919333244905
+gossiping,sex,0.020679698001453622,0.244658313119558,-1.1273076154763295,undecided,FALSE,FALSE,within monitoring,0.3306296196539173
+gossiping,conversion non-religionists,0.02050716618493879,0.21559272827477285,-1.291537254096653,undecided,FALSE,FALSE,within monitoring,0.4950382238648465
+negative emotion,knowledge this world,0.020363935027218942,0.45350088796322996,-0.1865354552211027,undecided,FALSE,FALSE,within high god,0.10794767230178104
+is unquestionably good,murder coreligionists,-0.019892883884724818,0.29899180284561194,-0.8521034226989421,undecided,FALSE,FALSE,high god - monitoring,0.2000203155950067
+is anthropomorphic,conversion non-religionists,-0.019531065256738422,0.15238820944005946,-1.7159914624403783,undecided,FALSE,FALSE,high god - monitoring,-0.10699185015371056
+is monarch fused,negative emotion,-0.019172798792784537,0.19800943651863884,-1.3987821528206634,undecided,FALSE,FALSE,within high god,0.0695032157121523
+indirect causal efficacy the world,laziness,-0.01896339614491217,0.2176496249199909,-1.2794161454957926,undecided,FALSE,FALSE,high god - monitoring,-0.0908257762630443
+is chthonic,negative emotion,-0.018460445505185472,0.17753980746695883,-1.533105232141386,undecided,FALSE,FALSE,within high god,-0.05777398461516009
+murder coreligionists,ritual observance,0.017930353673198177,0.36620170951710673,-0.5485464495127754,undecided,FALSE,FALSE,within monitoring,0.01487133810978771
+murder coreligionists,sex,-0.016774120195467132,0.27822724016265565,-0.9532721618358124,undecided,FALSE,FALSE,within monitoring,0.3377802251864367
+is monarch manifestation,taboos,0.016517315526985012,0.15705847089440056,-1.6802794330108153,undecided,FALSE,FALSE,high god - monitoring,0.03574694933767362
+is chthonic,gossiping,0.015645553585486107,0.2537429533088292,-1.0787483477055826,undecided,FALSE,FALSE,high god - monitoring,-0.019000487947790086
+positive emotion,conversion non-religionists,-0.014322520136137927,0.23480366919179604,-1.1813827277656515,undecided,FALSE,FALSE,high god - monitoring,-0.03858245537033084
+is kin to elites,murder other religions,0.013789931410865285,0.24173484520970628,-1.1431916883962732,undecided,FALSE,FALSE,high god - monitoring,-0.15329006932375336
+murder other polities,disrespecting elders,0.013745220656320651,0.287824452995013,-0.905973679724374,undecided,FALSE,FALSE,within monitoring,0.2707690163669385
+negative emotion,murder other polities,-0.013555995717198331,0.2364210908701692,-1.1724019727269983,undecided,FALSE,FALSE,high god - monitoring,-0.07699161290114827
+other elite loyalty,negative emotion,-0.013089526119142289,0.16643023833488907,-1.6111411633066712,undecided,FALSE,FALSE,within high god,0.020301637000853343
+personal hygiene,conversion non-religionists,-0.011790073249713259,0.19743083726196523,-1.4024297034564661,undecided,FALSE,FALSE,within monitoring,0.20877180051174976
+non-lethal fighting,economic fairness,-0.011771070633394453,0.21670480633665515,-1.284973540368009,undecided,FALSE,FALSE,within monitoring,0.48806936277119156
+possesses hunger,murder other religions,-0.010798419220791515,0.22355839689951848,-1.2450487708894666,undecided,FALSE,FALSE,high god - monitoring,-0.2766489663144451
+shirking risk,taboos,0.010414248834749354,0.17339088669136496,-1.5617834206708778,undecided,FALSE,FALSE,within monitoring,0.17998292440435013
+other elite loyalty,property crimes,0.010408260990503546,0.24123729523144347,-1.1459080099949848,undecided,FALSE,FALSE,high god - monitoring,-0.08271399016552376
+shirking risk,performance of rituals,0.009652094048248851,0.26069785118303473,-1.0423446206988132,undecided,FALSE,FALSE,within monitoring,0.13926212476455826
+other elite loyalty,indirect causal efficacy the world,-0.009141543589482624,0.14713798713607304,-1.7572269330535715,undecided,FALSE,FALSE,within high god,-0.005317565784562348
+is monarch fused,positive emotion,-0.009083796445059467,0.24302691932965098,-1.136155475924637,undecided,FALSE,FALSE,within high god,0.05174398319816204
+shirking risk,sorcery,0.008430144595801081,0.22402032061148985,-1.2423895687292532,undecided,FALSE,FALSE,within monitoring,0.3565124585134806
+is sky deity,conversion non-religionists,0.008412022682188224,0.1360507209196823,-1.8484862981656214,undecided,FALSE,FALSE,high god - monitoring,-0.13502106456012503
+is anthropomorphic,taboos,-0.008302597510287961,0.13942871648546518,-1.8200429741412911,undecided,FALSE,FALSE,high god - monitoring,0.013587588911685529
+is chthonic,positive emotion,0.007494419486841346,0.19050131788115704,-1.4467560325434814,undecided,FALSE,FALSE,within high god,-0.08138799112054555
+is chthonic,conversion non-religionists,-0.006994116858177837,0.1974008969716252,-1.4026186693315328,undecided,FALSE,FALSE,high god - monitoring,-0.0281147546653265
+is monarch fused,non-lethal fighting,-0.006471816765769745,0.20739747276584375,-1.340684758880883,undecided,FALSE,FALSE,high god - monitoring,-0.023309675662105418
+is sky deity,permissible to worship other god?,0.005643312331634117,0.11792204415795282,-2.012256673993596,undecided,FALSE,FALSE,within high god,0.1444106944531383
+knowledge this world,disrespecting elders,-0.005177108265053329,0.49600275193456667,-0.015989332904128517,undecided,FALSE,FALSE,high god - monitoring,NA
+is chthonic,is monarch manifestation,0.004325340310561626,0.15872223332569835,-1.66776617257214,undecided,FALSE,FALSE,within high god,0.072408507954669
+is sky deity,negative emotion,-0.0042551974098060065,0.14163985045705615,-1.8017361946804993,undecided,FALSE,FALSE,within high god,0.05621146730688112
+taboos,economic fairness,-0.0037262940165930557,0.18776421731621154,-1.4646036582775146,undecided,FALSE,FALSE,within monitoring,0.12313888398945609
+is monarch fused,economic fairness,0.0035679970741520515,0.18566594712146234,-1.4784215904057891,undecided,FALSE,FALSE,high god - monitoring,-0.05161007822096025
+is chthonic,economic fairness,0.003437110754631102,0.2065569175909401,-1.345805803198056,undecided,FALSE,FALSE,high god - monitoring,-0.01755929044442075
+other elite loyalty,conversion non-religionists,-0.003436539392808895,0.1566469314934224,-1.6833912652605587,undecided,FALSE,FALSE,high god - monitoring,-0.13983523858830368
+indirect causal efficacy the world,prosocial norm adherence,0.0023343916363182866,0.2525300575616908,-1.0851638121924836,undecided,FALSE,FALSE,high god - monitoring,-0.02499652850098973
+murder coreligionists,sorcery,-0.0020220112421233246,0.3085519586965838,-0.8068977563532265,undecided,FALSE,FALSE,within monitoring,0.22939001320039756
+other elite loyalty,personal hygiene,-0.0018659333621926521,0.1600830702102073,-1.6576101245239911,undecided,FALSE,FALSE,high god - monitoring,-0.04307957589737625
+is unquestionably good,is monarch manifestation,0.0017173574512963881,0.23324102595964874,-1.1901001418500279,undecided,FALSE,FALSE,within high god,-0.059463773312222884
+other elite loyalty,is monarch fused,-0.0013438773443778418,0.17721641430000437,-1.5353215428895801,undecided,FALSE,FALSE,within high god,0.00885267789745614
+is monarch manifestation,disrespecting elders,-0.0012923517030901126,0.2699577178177735,-0.9948371072023772,undecided,FALSE,FALSE,high god - monitoring,0.056591598073801284
+is monarch manifestation,sorcery,-9.200313041698603e-4,0.20519626601825694,-1.3541282923419704,undecided,FALSE,FALSE,high god - monitoring,0.006103571337365999
+positive emotion,murder other religions,-5.872496044188967e-4,0.32832488596653286,-0.7157711382060494,undecided,FALSE,FALSE,high god - monitoring,-0.07067885156580411
+is monarch fused,shirking risk,5.354699673553176e-4,0.2192028526719116,-1.2703178125643504,undecided,FALSE,FALSE,high god - monitoring,0.049105821668377805
+other elite loyalty,communicates with living,1.5462788402402391e-4,0.27704678280940337,-0.95915813061597,undecided,FALSE,FALSE,within high god,0.014905927423499906

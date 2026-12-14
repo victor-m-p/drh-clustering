@@ -1,0 +1,124 @@
+---
+title: "Latent class analysis (poLCA)"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+Latent class analysis ("packages") with poLCA (Linzer & Lewis 2011) on the relations sample (316 groups on SCCSR.v3, 36
+child questions; `common.R`, from `preprocessing/5_relations_sample.py`). It replaces our earlier EM implementation
+(`clustering/`, in the git history): with 2 and 3 packages, poLCA gives exactly the same solution (all groups in the
+same package, P(Yes) within .00001); with 4 and 5 a slightly better optimum.
+
+**Model.** Each group belongs to one of c classes ("packages"), each with its own P(Yes) for every question. Within a
+package the questions are independent. Missing answers are left out of the likelihood (`na.rm = FALSE`; assumes missing
+at random).
+
+**Fitting.** Maximum likelihood, from many random starts for each c because a single start can end in a local maximum.
+The starts are run one at a time: poLCA sometimes stops with a numerical error, and those starts are skipped and counted.
+
+**Number of packages.** BIC = log(n) k - 2 logL, with k = 36 c + (c - 1).
+
+Packages are labelled S{c}A, S{c}B, ... by the median start year of their groups (A = earliest).
+
+Writes to `data/lca/`: `selection.csv`, `theta_c{2-5}.csv` (first row = package shares) and `q_c{2-5}.csv` (P(package)
+per group). The figures are drawn by `2_lca_profiles.py` and `3_lca_time.py`. Run from inside `relations/`. The starts are
+saved in `fits/lca/` and rerun when the input changes (`fits_dir()` in `common.R`).
+
+```{r setup, message = FALSE}
+source("common.R")  # input, question order, fit cache (loads tidyverse)
+library(parallel)
+library(poLCA)
+select <- dplyr::select  # poLCA loads MASS, which masks it
+
+fit_dir <- fits_dir("lca", inputs = "groups")
+out_dir <- "data/lca"
+dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+
+c_grid <- 1:8
+n_starts <- 2000
+save_c <- 2:5
+cores <- 8
+logl_tol <- 0.01  # a start "reached the best" if within this of the best logL
+near <- 5         # "near-best": within this of the best logL
+```
+
+# Data
+
+```{r data}
+shared <- read_csv(input_files[["groups"]], show_col_types = FALSE)        # one row per group: entry_id + 36 answers
+questions <- read_csv(input_files[["questions"]], show_col_types = FALSE)  # one row per question (column of shared)
+entries <- read_csv(input_files[["entries"]], show_col_types = FALSE)      # one row per group, same order as shared
+stopifnot(identical(names(shared)[-1], questions$column), identical(shared$entry_id, entries$entry_id))
+
+x <- as.data.frame(shared[-1] + 1)  # poLCA codes answers from 1: 1 = No, 2 = Yes
+n <- nrow(x)
+dim(x)
+```
+
+# Fits
+
+```{r fit}
+answers_formula <- as.formula(paste0("cbind(", paste(questions$column, collapse = ", "), ") ~ 1"))
+
+# one random start; NULL if poLCA stops with an error
+fit_lca <- function(c, seed) {
+  set.seed(seed)
+  tryCatch(
+    poLCA(answers_formula, x, nclass = c, na.rm = FALSE, nrep = 1, maxiter = 5000, tol = 1e-8, calc.se = FALSE, verbose = FALSE),
+    error = \(e) NULL)
+}
+
+run_starts <- function(c) {
+  seeds <- if (c == 1) 1 else c * 10000 + seq_len(n_starts)
+  logL <- mclapply(seeds, \(s) { m <- fit_lca(c, s); if (is.null(m)) NA_real_ else m$llik }, mc.cores = cores)
+  tibble(c = c, seed = seeds, logL = unlist(logL))
+}
+
+starts <- cached(fit_dir, "starts", map(c_grid, run_starts) |> list_rbind())
+```
+
+# Number of packages
+
+`reached_best` = share of the starts that end in the best solution, `near_best` = within 5 of its log-likelihood, `failed` =
+starts that stopped with an error.
+
+```{r selection}
+selection <- starts |>
+  summarise(k = nrow(questions) * first(c) + first(c) - 1, best_seed = seed[which.max(logL)], starts = n(),
+            failed = sum(is.na(logL)), reached_best = mean(logL > max(logL, na.rm = TRUE) - logl_tol, na.rm = TRUE),
+            near_best = mean(logL > max(logL, na.rm = TRUE) - near, na.rm = TRUE), logL = max(logL, na.rm = TRUE), .by = c) |>
+  mutate(AIC = 2 * k - 2 * logL, BIC = log(n) * k - 2 * logL) |>
+  relocate(c, k, logL, AIC, BIC)
+write_csv(selection, file.path(out_dir, "selection.csv"))
+knitr::kable(selection, digits = c(0, 0, 2, 1, 1, 0, 0, 0, 3, 3))
+```
+
+# Packages
+
+```{r packages}
+save_solution <- function(c) {
+  m <- fit_lca(c, selection$best_seed[selection$c == c])
+  years <- map_dbl(1:c, \(r) median(entries$year_from[m$predclass == r]))
+  order <- order(years)
+  names <- paste0("S", c, LETTERS[1:c])
+
+  theta <- map(m$probs, \(p) p[order, 2]) |> do.call(what = rbind)
+  dimnames(theta) <- list(NULL, names)
+  bind_rows(as_tibble_row(set_names(m$P[order], names)) |> mutate(question = "pi (class share)", .before = 1),
+            bind_cols(question = questions$question_short, family = questions$family, as_tibble(theta),
+                      overall = questions$share_yes)) |>
+    relocate(question, family) |>
+    write_csv(file.path(out_dir, paste0("theta_c", c, ".csv")), na = "")
+
+  q <- m$posterior[, order]
+  colnames(q) <- names
+  bind_cols(entry_id = shared$entry_id, as_tibble(q), package = names[apply(q, 1, which.max)]) |>
+    left_join(entries, by = "entry_id") |>
+    write_csv(file.path(out_dir, paste0("q_c", c, ".csv")), na = "")
+}
+walk(save_c, save_solution)
+
+read_csv(file.path(out_dir, "theta_c3.csv"), show_col_types = FALSE) |> knitr::kable(digits = 2)
+```

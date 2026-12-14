@@ -1,0 +1,1212 @@
+question,region,year,share,n
+causal efficacy the world,Southwest Asia,-2750,1,1
+causal efficacy the world,Southwest Asia,-2250,1,1
+causal efficacy the world,Southwest Asia,-1750,1,5
+causal efficacy the world,Southwest Asia,-1250,1,4
+causal efficacy the world,Southwest Asia,-750,1,7
+causal efficacy the world,Southwest Asia,-250,0.8571428571428571,7
+causal efficacy the world,Southwest Asia,250,0.9333333333333333,15
+causal efficacy the world,Southwest Asia,750,1,8
+causal efficacy the world,Southwest Asia,1250,1,4
+causal efficacy the world,Europe,-750,1,10
+causal efficacy the world,Europe,-250,1,7
+causal efficacy the world,Europe,250,0.8333333333333334,18
+causal efficacy the world,Europe,750,1,9
+causal efficacy the world,Europe,1250,0.9375,16
+causal efficacy the world,Africa,-2750,1,1
+causal efficacy the world,Africa,-1750,1,4
+causal efficacy the world,Africa,-1250,1,3
+causal efficacy the world,Africa,-750,1,1
+causal efficacy the world,Africa,-250,1,3
+causal efficacy the world,Africa,250,1,7
+causal efficacy the world,Africa,750,1,8
+causal efficacy the world,Africa,1250,1,8
+causal efficacy the world,East Asia,-1250,1,1
+causal efficacy the world,East Asia,-250,0.75,4
+causal efficacy the world,East Asia,250,1,3
+causal efficacy the world,East Asia,750,0.8,10
+causal efficacy the world,East Asia,1250,0.6666666666666666,3
+communicates with living,Southwest Asia,-2750,0,1
+communicates with living,Southwest Asia,-2250,1,1
+communicates with living,Southwest Asia,-1750,1,5
+communicates with living,Southwest Asia,-1250,1,1
+communicates with living,Southwest Asia,-750,0.8333333333333334,6
+communicates with living,Southwest Asia,-250,0.8571428571428571,7
+communicates with living,Southwest Asia,250,1,11
+communicates with living,Southwest Asia,750,1,8
+communicates with living,Southwest Asia,1250,1,4
+communicates with living,Europe,-750,1,9
+communicates with living,Europe,-250,1,7
+communicates with living,Europe,250,0.8,15
+communicates with living,Europe,750,0.8888888888888888,9
+communicates with living,Europe,1250,0.8571428571428571,14
+communicates with living,Africa,-2750,1,1
+communicates with living,Africa,-1750,1,4
+communicates with living,Africa,-1250,1,3
+communicates with living,Africa,-750,1,1
+communicates with living,Africa,-250,1,3
+communicates with living,Africa,250,1,6
+communicates with living,Africa,750,0.875,8
+communicates with living,Africa,1250,0.875,8
+communicates with living,East Asia,-1250,1,1
+communicates with living,East Asia,-250,0,3
+communicates with living,East Asia,250,0.6666666666666666,3
+communicates with living,East Asia,750,0.75,8
+communicates with living,East Asia,1250,0.6666666666666666,3
+conversion non-religionists,Southwest Asia,-2250,0,2
+conversion non-religionists,Southwest Asia,-1750,0,3
+conversion non-religionists,Southwest Asia,-1250,0,5
+conversion non-religionists,Southwest Asia,-750,0,5
+conversion non-religionists,Southwest Asia,-250,0,2
+conversion non-religionists,Southwest Asia,250,0.7272727272727273,11
+conversion non-religionists,Southwest Asia,750,0.8333333333333334,6
+conversion non-religionists,Southwest Asia,1250,0.75,4
+conversion non-religionists,Europe,-1250,0,2
+conversion non-religionists,Europe,-750,0.07692307692307693,13
+conversion non-religionists,Europe,-250,0.375,8
+conversion non-religionists,Europe,250,0.6363636363636364,11
+conversion non-religionists,Europe,750,0.7777777777777778,9
+conversion non-religionists,Europe,1250,1,8
+conversion non-religionists,Africa,-2750,0,3
+conversion non-religionists,Africa,-2250,0,1
+conversion non-religionists,Africa,-1750,0.33333333333333337,3
+conversion non-religionists,Africa,-750,0,1
+conversion non-religionists,Africa,-250,0.5,2
+conversion non-religionists,Africa,250,1,6
+conversion non-religionists,Africa,750,1,7
+conversion non-religionists,Africa,1250,0.6666666666666666,6
+conversion non-religionists,East Asia,-1250,0,1
+conversion non-religionists,East Asia,-250,0,3
+conversion non-religionists,East Asia,250,0.6666666666666666,3
+conversion non-religionists,East Asia,750,0.8,5
+conversion non-religionists,East Asia,1250,0.5,4
+disrespecting elders,Southwest Asia,-2750,1,1
+disrespecting elders,Southwest Asia,-1750,0.5,2
+disrespecting elders,Southwest Asia,-1250,0.75,4
+disrespecting elders,Southwest Asia,-750,0.6666666666666666,3
+disrespecting elders,Southwest Asia,-250,1,4
+disrespecting elders,Southwest Asia,250,0.9,10
+disrespecting elders,Southwest Asia,750,1,7
+disrespecting elders,Southwest Asia,1250,1,5
+disrespecting elders,Europe,-1250,1,1
+disrespecting elders,Europe,-750,0.7,10
+disrespecting elders,Europe,-250,0.75,8
+disrespecting elders,Europe,250,0.7272727272727273,11
+disrespecting elders,Europe,750,0.8333333333333334,6
+disrespecting elders,Europe,1250,1,8
+disrespecting elders,Africa,-2750,1,2
+disrespecting elders,Africa,-2250,1,1
+disrespecting elders,Africa,-1750,1,4
+disrespecting elders,Africa,-1250,1,2
+disrespecting elders,Africa,-250,0.5,2
+disrespecting elders,Africa,250,1,6
+disrespecting elders,Africa,750,1,7
+disrespecting elders,Africa,1250,0.8333333333333334,6
+disrespecting elders,East Asia,-1750,1,1
+disrespecting elders,East Asia,-1250,1,1
+disrespecting elders,East Asia,-250,0.6666666666666666,6
+disrespecting elders,East Asia,250,1,3
+disrespecting elders,East Asia,750,0.8333333333333334,6
+disrespecting elders,East Asia,1250,1,4
+economic fairness,Southwest Asia,-2250,1,2
+economic fairness,Southwest Asia,-1750,0.6666666666666666,3
+economic fairness,Southwest Asia,-1250,0.6,5
+economic fairness,Southwest Asia,-750,0.5,4
+economic fairness,Southwest Asia,-250,0.75,4
+economic fairness,Southwest Asia,250,0.7777777777777778,9
+economic fairness,Southwest Asia,750,0.8571428571428571,7
+economic fairness,Southwest Asia,1250,1,4
+economic fairness,Europe,-750,0.1818181818181818,11
+economic fairness,Europe,-250,0.2857142857142857,7
+economic fairness,Europe,250,0.7,10
+economic fairness,Europe,750,0.75,8
+economic fairness,Europe,1250,1,7
+economic fairness,Africa,-2750,0.5,2
+economic fairness,Africa,-2250,1,1
+economic fairness,Africa,-1750,0.75,4
+economic fairness,Africa,-1250,0.5,2
+economic fairness,Africa,-250,1,1
+economic fairness,Africa,250,1,5
+economic fairness,Africa,750,0.8571428571428571,7
+economic fairness,Africa,1250,1,6
+economic fairness,East Asia,-250,0.25,4
+economic fairness,East Asia,250,0.5,2
+economic fairness,East Asia,750,1,6
+economic fairness,East Asia,1250,0.33333333333333337,3
+elite ties,Southwest Asia,-2750,0,1
+elite ties,Southwest Asia,-2250,0,1
+elite ties,Southwest Asia,-1750,0.4,5
+elite ties,Southwest Asia,-1250,0.25,4
+elite ties,Southwest Asia,-750,0.33333333333333337,9
+elite ties,Southwest Asia,-250,0.42857142857142855,7
+elite ties,Southwest Asia,250,0.3125,16
+elite ties,Southwest Asia,750,0.625,8
+elite ties,Southwest Asia,1250,0.25,4
+elite ties,Europe,-750,0.8,10
+elite ties,Europe,-250,0.7142857142857143,7
+elite ties,Europe,250,0.3888888888888889,18
+elite ties,Europe,750,0.5,10
+elite ties,Europe,1250,0.16666666666666669,18
+elite ties,Africa,-2750,1,1
+elite ties,Africa,-1750,1,4
+elite ties,Africa,-1250,1,3
+elite ties,Africa,-750,0,1
+elite ties,Africa,-250,0.75,4
+elite ties,Africa,250,0.14285714285714288,7
+elite ties,Africa,750,0.375,8
+elite ties,Africa,1250,0.5,8
+elite ties,East Asia,-1750,1,1
+elite ties,East Asia,-1250,0,1
+elite ties,East Asia,-250,0.75,4
+elite ties,East Asia,250,0.33333333333333337,3
+elite ties,East Asia,750,0.5555555555555556,9
+elite ties,East Asia,1250,0.75,4
+gossiping,Southwest Asia,-1750,0.5,2
+gossiping,Southwest Asia,-1250,0.5,4
+gossiping,Southwest Asia,-750,0.75,4
+gossiping,Southwest Asia,-250,1,1
+gossiping,Southwest Asia,250,0.8,10
+gossiping,Southwest Asia,750,1,7
+gossiping,Southwest Asia,1250,1,4
+gossiping,Europe,-1250,0,1
+gossiping,Europe,-750,0.1,10
+gossiping,Europe,-250,0,5
+gossiping,Europe,250,0.6666666666666666,9
+gossiping,Europe,750,0.7142857142857143,7
+gossiping,Europe,1250,1,8
+gossiping,Africa,-2750,0.5,2
+gossiping,Africa,-2250,1,1
+gossiping,Africa,-1750,0.6666666666666666,3
+gossiping,Africa,-1250,1,1
+gossiping,Africa,250,1,5
+gossiping,Africa,750,0.8333333333333334,6
+gossiping,Africa,1250,0.8333333333333334,6
+gossiping,East Asia,-250,0,3
+gossiping,East Asia,250,0.6666666666666666,3
+gossiping,East Asia,750,0.6,5
+gossiping,East Asia,1250,0.75,4
+honouring oaths,Southwest Asia,-2750,1,1
+honouring oaths,Southwest Asia,-2250,1,2
+honouring oaths,Southwest Asia,-1750,0.75,4
+honouring oaths,Southwest Asia,-1250,1,5
+honouring oaths,Southwest Asia,-750,1,5
+honouring oaths,Southwest Asia,-250,1,6
+honouring oaths,Southwest Asia,250,0.9166666666666666,12
+honouring oaths,Southwest Asia,750,1,7
+honouring oaths,Southwest Asia,1250,1,4
+honouring oaths,Europe,-1250,1,2
+honouring oaths,Europe,-750,0.9230769230769231,13
+honouring oaths,Europe,-250,0.9,10
+honouring oaths,Europe,250,0.9166666666666666,12
+honouring oaths,Europe,750,0.75,8
+honouring oaths,Europe,1250,0.75,8
+honouring oaths,Africa,-2750,1,2
+honouring oaths,Africa,-2250,1,1
+honouring oaths,Africa,-1750,1,4
+honouring oaths,Africa,-1250,1,3
+honouring oaths,Africa,-750,1,1
+honouring oaths,Africa,-250,1,3
+honouring oaths,Africa,250,1,6
+honouring oaths,Africa,750,0.8571428571428571,7
+honouring oaths,Africa,1250,1,6
+honouring oaths,East Asia,-1250,1,1
+honouring oaths,East Asia,-250,0.75,4
+honouring oaths,East Asia,250,0.5,2
+honouring oaths,East Asia,750,1,6
+honouring oaths,East Asia,1250,0.8,5
+indirect causal efficacy the world,Southwest Asia,-2750,1,1
+indirect causal efficacy the world,Southwest Asia,-1750,0.75,4
+indirect causal efficacy the world,Southwest Asia,-1250,1,3
+indirect causal efficacy the world,Southwest Asia,-750,1,4
+indirect causal efficacy the world,Southwest Asia,-250,0.8571428571428571,7
+indirect causal efficacy the world,Southwest Asia,250,0.7857142857142857,14
+indirect causal efficacy the world,Southwest Asia,750,0.7142857142857143,7
+indirect causal efficacy the world,Southwest Asia,1250,1,4
+indirect causal efficacy the world,Europe,-750,1,10
+indirect causal efficacy the world,Europe,-250,1,5
+indirect causal efficacy the world,Europe,250,0.9375,16
+indirect causal efficacy the world,Europe,750,0.375,8
+indirect causal efficacy the world,Europe,1250,0.75,16
+indirect causal efficacy the world,Africa,-2750,1,1
+indirect causal efficacy the world,Africa,-1750,1,3
+indirect causal efficacy the world,Africa,-1250,1,2
+indirect causal efficacy the world,Africa,-250,1,3
+indirect causal efficacy the world,Africa,250,0.8571428571428571,7
+indirect causal efficacy the world,Africa,750,0.25,8
+indirect causal efficacy the world,Africa,1250,0.5,8
+indirect causal efficacy the world,East Asia,-250,1,2
+indirect causal efficacy the world,East Asia,250,1,3
+indirect causal efficacy the world,East Asia,750,0.8888888888888888,9
+indirect causal efficacy the world,East Asia,1250,0.33333333333333337,3
+is anthropomorphic,Southwest Asia,-2750,1,1
+is anthropomorphic,Southwest Asia,-2250,1,1
+is anthropomorphic,Southwest Asia,-1750,1,5
+is anthropomorphic,Southwest Asia,-1250,1,2
+is anthropomorphic,Southwest Asia,-750,0.875,8
+is anthropomorphic,Southwest Asia,-250,0.375,8
+is anthropomorphic,Southwest Asia,250,0.6923076923076923,13
+is anthropomorphic,Southwest Asia,750,0.14285714285714288,7
+is anthropomorphic,Southwest Asia,1250,0.25,4
+is anthropomorphic,Europe,-750,1,10
+is anthropomorphic,Europe,-250,1,7
+is anthropomorphic,Europe,250,0.7619047619047619,21
+is anthropomorphic,Europe,750,0.6,10
+is anthropomorphic,Europe,1250,0.8125,16
+is anthropomorphic,Africa,-2750,1,1
+is anthropomorphic,Africa,-1750,0.75,4
+is anthropomorphic,Africa,-1250,1,3
+is anthropomorphic,Africa,-750,1,1
+is anthropomorphic,Africa,-250,1,3
+is anthropomorphic,Africa,250,0.5714285714285714,7
+is anthropomorphic,Africa,750,0.125,8
+is anthropomorphic,Africa,1250,0.25,8
+is anthropomorphic,East Asia,-1750,1,1
+is anthropomorphic,East Asia,-250,0.75,8
+is anthropomorphic,East Asia,250,0.75,4
+is anthropomorphic,East Asia,750,1,8
+is anthropomorphic,East Asia,1250,1,4
+is chthonic,Southwest Asia,-2750,0,1
+is chthonic,Southwest Asia,-2250,0,1
+is chthonic,Southwest Asia,-1750,0,5
+is chthonic,Southwest Asia,-1250,0,3
+is chthonic,Southwest Asia,-750,0,9
+is chthonic,Southwest Asia,-250,0.14285714285714288,7
+is chthonic,Southwest Asia,250,0.0625,16
+is chthonic,Southwest Asia,750,0.25,8
+is chthonic,Southwest Asia,1250,0.25,4
+is chthonic,Europe,-750,0.5555555555555556,9
+is chthonic,Europe,-250,0,6
+is chthonic,Europe,250,0.05555555555555554,18
+is chthonic,Europe,750,0,10
+is chthonic,Europe,1250,0,18
+is chthonic,Africa,-2750,1,1
+is chthonic,Africa,-1750,0.5,4
+is chthonic,Africa,-1250,0.33333333333333337,3
+is chthonic,Africa,-250,0.75,4
+is chthonic,Africa,250,0,7
+is chthonic,Africa,750,0.125,8
+is chthonic,Africa,1250,0.25,8
+is chthonic,East Asia,-1750,1,1
+is chthonic,East Asia,-250,0,4
+is chthonic,East Asia,250,0,3
+is chthonic,East Asia,750,0.11111111111111108,9
+is chthonic,East Asia,1250,0,4
+is sky deity,Southwest Asia,-2750,1,1
+is sky deity,Southwest Asia,-2250,1,1
+is sky deity,Southwest Asia,-1750,0.8,5
+is sky deity,Southwest Asia,-1250,1,2
+is sky deity,Southwest Asia,-750,0.375,8
+is sky deity,Southwest Asia,-250,0.375,8
+is sky deity,Southwest Asia,250,0.8125,16
+is sky deity,Southwest Asia,750,0.25,8
+is sky deity,Southwest Asia,1250,0.75,4
+is sky deity,Europe,-750,0.9,10
+is sky deity,Europe,-250,0.8571428571428571,7
+is sky deity,Europe,250,0.45,20
+is sky deity,Europe,750,0.5,10
+is sky deity,Europe,1250,0.2352941176470588,17
+is sky deity,Africa,-2750,1,1
+is sky deity,Africa,-1750,1,4
+is sky deity,Africa,-1250,1,3
+is sky deity,Africa,-750,0,1
+is sky deity,Africa,-250,1,4
+is sky deity,Africa,250,0.14285714285714288,7
+is sky deity,Africa,750,0.25,8
+is sky deity,Africa,1250,0.625,8
+is sky deity,East Asia,-1750,1,1
+is sky deity,East Asia,-250,1,7
+is sky deity,East Asia,250,0.33333333333333337,3
+is sky deity,East Asia,750,0.5,10
+is sky deity,East Asia,1250,0.5,4
+is unquestionably good,Southwest Asia,-2750,0,1
+is unquestionably good,Southwest Asia,-2250,0,1
+is unquestionably good,Southwest Asia,-1750,0.4,5
+is unquestionably good,Southwest Asia,-1250,0.5,2
+is unquestionably good,Southwest Asia,-750,0.42857142857142855,7
+is unquestionably good,Southwest Asia,-250,0.6666666666666666,6
+is unquestionably good,Southwest Asia,250,1,13
+is unquestionably good,Southwest Asia,750,1,8
+is unquestionably good,Southwest Asia,1250,1,4
+is unquestionably good,Europe,-750,0.4,10
+is unquestionably good,Europe,-250,0.6666666666666666,6
+is unquestionably good,Europe,250,0.8888888888888888,18
+is unquestionably good,Europe,750,0.8888888888888888,9
+is unquestionably good,Europe,1250,1,17
+is unquestionably good,Africa,-2750,0,1
+is unquestionably good,Africa,-1750,0.75,4
+is unquestionably good,Africa,-1250,0.6666666666666666,3
+is unquestionably good,Africa,-250,1,2
+is unquestionably good,Africa,250,1,7
+is unquestionably good,Africa,750,1,8
+is unquestionably good,Africa,1250,1,8
+is unquestionably good,East Asia,-250,0.4,5
+is unquestionably good,East Asia,250,0.5,4
+is unquestionably good,East Asia,750,0.8888888888888888,9
+is unquestionably good,East Asia,1250,1,3
+knowledge this world,Southwest Asia,-2750,1,1
+knowledge this world,Southwest Asia,-2250,1,1
+knowledge this world,Southwest Asia,-1750,1,5
+knowledge this world,Southwest Asia,-1250,1,5
+knowledge this world,Southwest Asia,-750,1,7
+knowledge this world,Southwest Asia,-250,0.8571428571428571,7
+knowledge this world,Southwest Asia,250,1,15
+knowledge this world,Southwest Asia,750,1,8
+knowledge this world,Southwest Asia,1250,1,5
+knowledge this world,Europe,-750,1,10
+knowledge this world,Europe,-250,1,7
+knowledge this world,Europe,250,0.8888888888888888,18
+knowledge this world,Europe,750,1,10
+knowledge this world,Europe,1250,1,18
+knowledge this world,Africa,-2750,1,1
+knowledge this world,Africa,-1750,1,4
+knowledge this world,Africa,-1250,1,3
+knowledge this world,Africa,-750,1,1
+knowledge this world,Africa,-250,1,3
+knowledge this world,Africa,250,1,7
+knowledge this world,Africa,750,1,8
+knowledge this world,Africa,1250,1,8
+knowledge this world,East Asia,-1750,1,1
+knowledge this world,East Asia,-1250,1,1
+knowledge this world,East Asia,-250,0.8571428571428571,7
+knowledge this world,East Asia,250,1,5
+knowledge this world,East Asia,750,1,9
+knowledge this world,East Asia,1250,1,4
+laziness,Southwest Asia,-1750,0.5,2
+laziness,Southwest Asia,-1250,0.5,4
+laziness,Southwest Asia,-750,1,2
+laziness,Southwest Asia,-250,0.6666666666666666,3
+laziness,Southwest Asia,250,0.7,10
+laziness,Southwest Asia,750,1,7
+laziness,Southwest Asia,1250,1,4
+laziness,Europe,-750,0.36363636363636365,11
+laziness,Europe,-250,0.39999999999999997,5
+laziness,Europe,250,0.75,12
+laziness,Europe,750,0.8571428571428571,7
+laziness,Europe,1250,1,8
+laziness,Africa,-2750,1,2
+laziness,Africa,-2250,1,1
+laziness,Africa,-1750,0.75,4
+laziness,Africa,-250,1,2
+laziness,Africa,250,1,5
+laziness,Africa,750,1,7
+laziness,Africa,1250,0.8333333333333334,6
+laziness,East Asia,-250,0.4,5
+laziness,East Asia,250,0.5,2
+laziness,East Asia,750,0.8333333333333334,6
+laziness,East Asia,1250,0.6666666666666666,3
+lying,Southwest Asia,-2250,1,1
+lying,Southwest Asia,-1750,0.6666666666666666,3
+lying,Southwest Asia,-1250,0.8,5
+lying,Southwest Asia,-750,1,5
+lying,Southwest Asia,-250,1,5
+lying,Southwest Asia,250,0.9,10
+lying,Southwest Asia,750,1,7
+lying,Southwest Asia,1250,1,4
+lying,Europe,-750,0.4,10
+lying,Europe,-250,0.875,8
+lying,Europe,250,0.9230769230769231,13
+lying,Europe,750,0.8571428571428571,7
+lying,Europe,1250,1,9
+lying,Africa,-2750,1,2
+lying,Africa,-2250,1,1
+lying,Africa,-1750,1,4
+lying,Africa,-1250,1,3
+lying,Africa,-250,1,1
+lying,Africa,250,1,6
+lying,Africa,750,1,7
+lying,Africa,1250,1,6
+lying,East Asia,-250,0.5,4
+lying,East Asia,250,0.6666666666666666,3
+lying,East Asia,750,0.8333333333333334,6
+lying,East Asia,1250,0.75,4
+murder coreligionists,Southwest Asia,-2250,1,1
+murder coreligionists,Southwest Asia,-1750,0.6666666666666666,3
+murder coreligionists,Southwest Asia,-1250,0.6666666666666666,3
+murder coreligionists,Southwest Asia,-750,1,5
+murder coreligionists,Southwest Asia,-250,1,4
+murder coreligionists,Southwest Asia,250,0.8181818181818182,11
+murder coreligionists,Southwest Asia,750,0.7142857142857143,7
+murder coreligionists,Southwest Asia,1250,0.4,5
+murder coreligionists,Europe,-1250,1,1
+murder coreligionists,Europe,-750,0.8333333333333334,12
+murder coreligionists,Europe,-250,0.5555555555555556,9
+murder coreligionists,Europe,250,0.9090909090909091,11
+murder coreligionists,Europe,750,0.8571428571428571,7
+murder coreligionists,Europe,1250,1,9
+murder coreligionists,Africa,-2750,1,2
+murder coreligionists,Africa,-2250,1,1
+murder coreligionists,Africa,-1750,0.75,4
+murder coreligionists,Africa,-1250,1,2
+murder coreligionists,Africa,-750,1,1
+murder coreligionists,Africa,-250,1,1
+murder coreligionists,Africa,250,1,6
+murder coreligionists,Africa,750,1,7
+murder coreligionists,Africa,1250,0.6666666666666666,6
+murder coreligionists,East Asia,-1750,1,1
+murder coreligionists,East Asia,-1250,1,1
+murder coreligionists,East Asia,-250,0.4,5
+murder coreligionists,East Asia,250,0.6666666666666666,3
+murder coreligionists,East Asia,750,1,5
+murder coreligionists,East Asia,1250,0.75,4
+murder out-group,Southwest Asia,-2750,0,1
+murder out-group,Southwest Asia,-2250,1,1
+murder out-group,Southwest Asia,-1750,0.6666666666666666,3
+murder out-group,Southwest Asia,-1250,0,2
+murder out-group,Southwest Asia,-750,1,3
+murder out-group,Southwest Asia,-250,0.75,4
+murder out-group,Southwest Asia,250,0.7,10
+murder out-group,Southwest Asia,750,0.6666666666666666,6
+murder out-group,Southwest Asia,1250,0.2,5
+murder out-group,Europe,-1250,1,1
+murder out-group,Europe,-750,0.7272727272727273,11
+murder out-group,Europe,-250,0.5555555555555556,9
+murder out-group,Europe,250,0.9090909090909091,11
+murder out-group,Europe,750,0.8571428571428571,7
+murder out-group,Europe,1250,1,9
+murder out-group,Africa,-2750,1,2
+murder out-group,Africa,-1750,0.33333333333333337,3
+murder out-group,Africa,-1250,0,1
+murder out-group,Africa,250,1,6
+murder out-group,Africa,750,0.8571428571428571,7
+murder out-group,Africa,1250,0.6666666666666666,6
+murder out-group,East Asia,-1750,1,1
+murder out-group,East Asia,-250,0.4,5
+murder out-group,East Asia,250,0.6666666666666666,3
+murder out-group,East Asia,750,1,6
+murder out-group,East Asia,1250,0.75,4
+negative emotion,Southwest Asia,-2750,1,1
+negative emotion,Southwest Asia,-2250,1,1
+negative emotion,Southwest Asia,-1750,1,4
+negative emotion,Southwest Asia,-1250,1,2
+negative emotion,Southwest Asia,-750,0.6666666666666666,6
+negative emotion,Southwest Asia,-250,1,7
+negative emotion,Southwest Asia,250,0.8461538461538461,13
+negative emotion,Southwest Asia,750,0.875,8
+negative emotion,Southwest Asia,1250,0.75,4
+negative emotion,Europe,-750,1,10
+negative emotion,Europe,-250,1,7
+negative emotion,Europe,250,0.625,16
+negative emotion,Europe,750,0.875,8
+negative emotion,Europe,1250,0.6,15
+negative emotion,Africa,-2750,1,1
+negative emotion,Africa,-1750,1,4
+negative emotion,Africa,-1250,0.6666666666666666,3
+negative emotion,Africa,-250,1,2
+negative emotion,Africa,250,0.8571428571428571,7
+negative emotion,Africa,750,0.75,8
+negative emotion,Africa,1250,0.75,8
+negative emotion,East Asia,-250,0,1
+negative emotion,East Asia,250,0.5,2
+negative emotion,East Asia,750,0.33333333333333337,9
+negative emotion,East Asia,1250,0,3
+non-lethal fighting,Southwest Asia,-1750,0.6666666666666666,3
+non-lethal fighting,Southwest Asia,-1250,0.33333333333333337,3
+non-lethal fighting,Southwest Asia,-750,0.33333333333333337,3
+non-lethal fighting,Southwest Asia,-250,0.5,2
+non-lethal fighting,Southwest Asia,250,0.7777777777777778,9
+non-lethal fighting,Southwest Asia,750,1,7
+non-lethal fighting,Southwest Asia,1250,1,4
+non-lethal fighting,Europe,-1250,0,1
+non-lethal fighting,Europe,-750,0.33333333333333337,12
+non-lethal fighting,Europe,-250,0.2857142857142857,7
+non-lethal fighting,Europe,250,0.625,8
+non-lethal fighting,Europe,750,0.8333333333333334,6
+non-lethal fighting,Europe,1250,0.75,8
+non-lethal fighting,Africa,-2750,1,2
+non-lethal fighting,Africa,-2250,1,1
+non-lethal fighting,Africa,-1750,0.6666666666666666,3
+non-lethal fighting,Africa,250,1,4
+non-lethal fighting,Africa,750,1,6
+non-lethal fighting,Africa,1250,0.8333333333333334,6
+non-lethal fighting,East Asia,-250,0.25,4
+non-lethal fighting,East Asia,250,0.5,2
+non-lethal fighting,East Asia,750,1,5
+non-lethal fighting,East Asia,1250,0.75,4
+performance of rituals,Southwest Asia,-2750,1,1
+performance of rituals,Southwest Asia,-2250,1,2
+performance of rituals,Southwest Asia,-1750,1,3
+performance of rituals,Southwest Asia,-1250,1,6
+performance of rituals,Southwest Asia,-750,1,6
+performance of rituals,Southwest Asia,-250,1,6
+performance of rituals,Southwest Asia,250,0.9090909090909091,11
+performance of rituals,Southwest Asia,750,1,7
+performance of rituals,Southwest Asia,1250,1,4
+performance of rituals,Europe,-1250,1,2
+performance of rituals,Europe,-750,1,13
+performance of rituals,Europe,-250,0.8888888888888888,9
+performance of rituals,Europe,250,1,13
+performance of rituals,Europe,750,0.8888888888888888,9
+performance of rituals,Europe,1250,1,9
+performance of rituals,Africa,-2750,1,3
+performance of rituals,Africa,-2250,1,1
+performance of rituals,Africa,-1750,1,4
+performance of rituals,Africa,-1250,1,2
+performance of rituals,Africa,-750,1,1
+performance of rituals,Africa,-250,1,2
+performance of rituals,Africa,250,1,6
+performance of rituals,Africa,750,1,7
+performance of rituals,Africa,1250,1,6
+performance of rituals,East Asia,-1250,1,2
+performance of rituals,East Asia,-750,1,1
+performance of rituals,East Asia,-250,1,7
+performance of rituals,East Asia,250,1,4
+performance of rituals,East Asia,750,1,7
+performance of rituals,East Asia,1250,1,5
+permissible to worship other god?,Southwest Asia,-2750,1,1
+permissible to worship other god?,Southwest Asia,-2250,1,1
+permissible to worship other god?,Southwest Asia,-1750,1,5
+permissible to worship other god?,Southwest Asia,-1250,0.75,4
+permissible to worship other god?,Southwest Asia,-750,0.8888888888888888,9
+permissible to worship other god?,Southwest Asia,-250,0.375,8
+permissible to worship other god?,Southwest Asia,250,0.14285714285714288,14
+permissible to worship other god?,Southwest Asia,750,0.125,8
+permissible to worship other god?,Southwest Asia,1250,0,4
+permissible to worship other god?,Europe,-750,1,10
+permissible to worship other god?,Europe,-250,1,7
+permissible to worship other god?,Europe,250,0.3157894736842105,19
+permissible to worship other god?,Europe,750,0.4444444444444444,9
+permissible to worship other god?,Europe,1250,0.16666666666666666,18
+permissible to worship other god?,Africa,-2750,1,1
+permissible to worship other god?,Africa,-1750,0.75,4
+permissible to worship other god?,Africa,-1250,1,2
+permissible to worship other god?,Africa,-750,1,1
+permissible to worship other god?,Africa,-250,1,3
+permissible to worship other god?,Africa,250,0,7
+permissible to worship other god?,Africa,750,0.5,8
+permissible to worship other god?,Africa,1250,0.125,8
+permissible to worship other god?,East Asia,-1250,1,1
+permissible to worship other god?,East Asia,-250,1,3
+permissible to worship other god?,East Asia,250,1,2
+permissible to worship other god?,East Asia,750,0.8888888888888888,9
+permissible to worship other god?,East Asia,1250,0.33333333333333337,3
+personal hygiene,Southwest Asia,-2750,1,1
+personal hygiene,Southwest Asia,-1750,0.5,2
+personal hygiene,Southwest Asia,-1250,0.5,4
+personal hygiene,Southwest Asia,-750,0.6666666666666666,3
+personal hygiene,Southwest Asia,-250,0.6666666666666666,3
+personal hygiene,Southwest Asia,250,0.5714285714285714,7
+personal hygiene,Southwest Asia,750,1,7
+personal hygiene,Southwest Asia,1250,0.8,5
+personal hygiene,Europe,-750,0.5,10
+personal hygiene,Europe,-250,0.5,8
+personal hygiene,Europe,250,0.375,8
+personal hygiene,Europe,750,0.8333333333333334,6
+personal hygiene,Europe,1250,0.5,4
+personal hygiene,Africa,-2750,1,2
+personal hygiene,Africa,-2250,1,1
+personal hygiene,Africa,-1750,1,3
+personal hygiene,Africa,-1250,0.5,2
+personal hygiene,Africa,-750,1,1
+personal hygiene,Africa,-250,1,2
+personal hygiene,Africa,250,0.6,5
+personal hygiene,Africa,750,0.7142857142857143,7
+personal hygiene,Africa,1250,1,6
+personal hygiene,East Asia,-1750,1,1
+personal hygiene,East Asia,-250,0.6,5
+personal hygiene,East Asia,250,0.33333333333333337,3
+personal hygiene,East Asia,750,1,6
+personal hygiene,East Asia,1250,0.75,4
+positive emotion,Southwest Asia,-2750,1,1
+positive emotion,Southwest Asia,-2250,1,1
+positive emotion,Southwest Asia,-1750,1,4
+positive emotion,Southwest Asia,-1250,1,2
+positive emotion,Southwest Asia,-750,0.8333333333333334,6
+positive emotion,Southwest Asia,-250,1,7
+positive emotion,Southwest Asia,250,1,13
+positive emotion,Southwest Asia,750,1,7
+positive emotion,Southwest Asia,1250,0.75,4
+positive emotion,Europe,-750,1,10
+positive emotion,Europe,-250,1,7
+positive emotion,Europe,250,0.8235294117647058,17
+positive emotion,Europe,750,1,9
+positive emotion,Europe,1250,0.9411764705882353,17
+positive emotion,Africa,-2750,1,1
+positive emotion,Africa,-1750,1,4
+positive emotion,Africa,-1250,0.6666666666666666,3
+positive emotion,Africa,-250,1,2
+positive emotion,Africa,250,1,7
+positive emotion,Africa,750,1,8
+positive emotion,Africa,1250,0.875,8
+positive emotion,East Asia,-250,0,1
+positive emotion,East Asia,250,0.5,2
+positive emotion,East Asia,750,0.7,10
+positive emotion,East Asia,1250,0.6666666666666666,3
+possesses hunger,Southwest Asia,-2250,1,1
+possesses hunger,Southwest Asia,-1750,1,4
+possesses hunger,Southwest Asia,-1250,1,1
+possesses hunger,Southwest Asia,-750,0.4,5
+possesses hunger,Southwest Asia,-250,0.16666666666666669,6
+possesses hunger,Southwest Asia,250,0.06666666666666667,15
+possesses hunger,Southwest Asia,750,0.2857142857142857,7
+possesses hunger,Southwest Asia,1250,0.5,4
+possesses hunger,Europe,-750,0.8333333333333334,6
+possesses hunger,Europe,-250,0.7142857142857143,7
+possesses hunger,Europe,250,0.1176470588235294,17
+possesses hunger,Europe,750,0.4444444444444444,9
+possesses hunger,Europe,1250,0,18
+possesses hunger,Africa,-2750,0,1
+possesses hunger,Africa,-1750,0.5,4
+possesses hunger,Africa,-1250,0.6666666666666666,3
+possesses hunger,Africa,-250,1,2
+possesses hunger,Africa,250,0,7
+possesses hunger,Africa,750,0.5,8
+possesses hunger,Africa,1250,0.5,8
+possesses hunger,East Asia,-250,0,2
+possesses hunger,East Asia,250,0.5,2
+possesses hunger,East Asia,750,0,9
+possesses hunger,East Asia,1250,0,3
+property crimes,Southwest Asia,-2750,1,1
+property crimes,Southwest Asia,-2250,1,1
+property crimes,Southwest Asia,-1750,0.75,4
+property crimes,Southwest Asia,-1250,0.75,4
+property crimes,Southwest Asia,-750,1,5
+property crimes,Southwest Asia,-250,1,4
+property crimes,Southwest Asia,250,0.8888888888888888,9
+property crimes,Southwest Asia,750,1,7
+property crimes,Southwest Asia,1250,0.8,5
+property crimes,Europe,-750,1,10
+property crimes,Europe,-250,0.7,10
+property crimes,Europe,250,0.75,12
+property crimes,Europe,750,0.8571428571428571,7
+property crimes,Europe,1250,1,8
+property crimes,Africa,-2750,1,2
+property crimes,Africa,-2250,1,1
+property crimes,Africa,-1750,1,4
+property crimes,Africa,-1250,1,2
+property crimes,Africa,-750,1,1
+property crimes,Africa,-250,0.5,2
+property crimes,Africa,250,1,5
+property crimes,Africa,750,1,7
+property crimes,Africa,1250,1,6
+property crimes,East Asia,-250,0.6666666666666666,6
+property crimes,East Asia,250,0.6666666666666666,3
+property crimes,East Asia,750,1,6
+property crimes,East Asia,1250,1,4
+prosocial norm adherence,Southwest Asia,-2750,1,1
+prosocial norm adherence,Southwest Asia,-2250,1,1
+prosocial norm adherence,Southwest Asia,-1750,1,4
+prosocial norm adherence,Southwest Asia,-1250,0.6666666666666666,6
+prosocial norm adherence,Southwest Asia,-750,1,6
+prosocial norm adherence,Southwest Asia,-250,1,6
+prosocial norm adherence,Southwest Asia,250,0.9090909090909091,11
+prosocial norm adherence,Southwest Asia,750,1,7
+prosocial norm adherence,Southwest Asia,1250,0.8,5
+prosocial norm adherence,Europe,-1250,0,2
+prosocial norm adherence,Europe,-750,0.9230769230769231,13
+prosocial norm adherence,Europe,-250,0.9166666666666666,12
+prosocial norm adherence,Europe,250,1,17
+prosocial norm adherence,Europe,750,0.9,10
+prosocial norm adherence,Europe,1250,1,9
+prosocial norm adherence,Africa,-2750,1,4
+prosocial norm adherence,Africa,-2250,1,3
+prosocial norm adherence,Africa,-1750,1,5
+prosocial norm adherence,Africa,-1250,1,3
+prosocial norm adherence,Africa,-750,1,1
+prosocial norm adherence,Africa,-250,1,3
+prosocial norm adherence,Africa,250,1,6
+prosocial norm adherence,Africa,750,1,6
+prosocial norm adherence,Africa,1250,1,6
+prosocial norm adherence,East Asia,-1750,1,1
+prosocial norm adherence,East Asia,-250,0.7,10
+prosocial norm adherence,East Asia,250,1,4
+prosocial norm adherence,East Asia,750,0.8571428571428571,7
+prosocial norm adherence,East Asia,1250,0.8,5
+ritual observance,Southwest Asia,-2250,1,2
+ritual observance,Southwest Asia,-1750,0.75,4
+ritual observance,Southwest Asia,-1250,1,6
+ritual observance,Southwest Asia,-750,1,6
+ritual observance,Southwest Asia,-250,1,6
+ritual observance,Southwest Asia,250,0.9090909090909091,11
+ritual observance,Southwest Asia,750,1,7
+ritual observance,Southwest Asia,1250,1,5
+ritual observance,Europe,-1250,1,2
+ritual observance,Europe,-750,1,13
+ritual observance,Europe,-250,1,10
+ritual observance,Europe,250,1,12
+ritual observance,Europe,750,0.6666666666666666,9
+ritual observance,Europe,1250,1,9
+ritual observance,Africa,-2750,1,3
+ritual observance,Africa,-2250,1,1
+ritual observance,Africa,-1750,1,4
+ritual observance,Africa,-1250,1,2
+ritual observance,Africa,-750,1,1
+ritual observance,Africa,-250,1,2
+ritual observance,Africa,250,1,6
+ritual observance,Africa,750,0.7142857142857143,7
+ritual observance,Africa,1250,0.8333333333333334,6
+ritual observance,East Asia,-1750,1,1
+ritual observance,East Asia,-1250,1,3
+ritual observance,East Asia,-750,1,1
+ritual observance,East Asia,-250,1,8
+ritual observance,East Asia,250,1,3
+ritual observance,East Asia,750,1,7
+ritual observance,East Asia,1250,1,5
+sex,Southwest Asia,-2250,1,1
+sex,Southwest Asia,-1750,0.6666666666666666,3
+sex,Southwest Asia,-1250,0.6666666666666666,6
+sex,Southwest Asia,-750,0.75,4
+sex,Southwest Asia,-250,1,4
+sex,Southwest Asia,250,0.9090909090909091,11
+sex,Southwest Asia,750,1,7
+sex,Southwest Asia,1250,1,4
+sex,Europe,-1250,1,1
+sex,Europe,-750,0.8333333333333333,12
+sex,Europe,-250,0.5555555555555556,9
+sex,Europe,250,1,10
+sex,Europe,750,0.8571428571428571,7
+sex,Europe,1250,1,9
+sex,Africa,-2750,1,2
+sex,Africa,-2250,1,1
+sex,Africa,-1750,0.5,4
+sex,Africa,-1250,1,1
+sex,Africa,-750,1,1
+sex,Africa,-250,1,1
+sex,Africa,250,1,6
+sex,Africa,750,0.8571428571428571,7
+sex,Africa,1250,1,6
+sex,East Asia,-250,0.25,4
+sex,East Asia,250,0.5,2
+sex,East Asia,750,0.8571428571428571,7
+sex,East Asia,1250,0.75,4
+shirking risk,Southwest Asia,-1750,0,1
+shirking risk,Southwest Asia,-1250,0.33333333333333337,3
+shirking risk,Southwest Asia,-750,0,1
+shirking risk,Southwest Asia,-250,1,2
+shirking risk,Southwest Asia,250,0.5555555555555556,9
+shirking risk,Southwest Asia,750,1,6
+shirking risk,Southwest Asia,1250,0.75,4
+shirking risk,Europe,-750,0.33333333333333337,9
+shirking risk,Europe,-250,0.5,6
+shirking risk,Europe,250,0.25,8
+shirking risk,Europe,750,0.6,5
+shirking risk,Europe,1250,0.8333333333333334,6
+shirking risk,Africa,-2750,0,2
+shirking risk,Africa,-2250,0,1
+shirking risk,Africa,-1750,0.6666666666666666,3
+shirking risk,Africa,250,1,5
+shirking risk,Africa,750,1,7
+shirking risk,Africa,1250,1,6
+shirking risk,East Asia,-1750,1,1
+shirking risk,East Asia,-250,0.33333333333333337,6
+shirking risk,East Asia,250,0.5,2
+shirking risk,East Asia,750,0.6,5
+shirking risk,East Asia,1250,0.33333333333333337,3
+sorcery,Southwest Asia,-2750,0,1
+sorcery,Southwest Asia,-2250,1,2
+sorcery,Southwest Asia,-1750,0.6666666666666666,3
+sorcery,Southwest Asia,-1250,0.6,5
+sorcery,Southwest Asia,-750,1,4
+sorcery,Southwest Asia,-250,0.75,4
+sorcery,Southwest Asia,250,0.9,10
+sorcery,Southwest Asia,750,1,7
+sorcery,Southwest Asia,1250,1,4
+sorcery,Europe,-750,0.36363636363636365,11
+sorcery,Europe,-250,0.4,10
+sorcery,Europe,250,1,9
+sorcery,Europe,750,0.7777777777777778,9
+sorcery,Europe,1250,1,9
+sorcery,Africa,-2750,0.5,2
+sorcery,Africa,-2250,0,1
+sorcery,Africa,-1750,0.6666666666666666,3
+sorcery,Africa,-250,0,1
+sorcery,Africa,250,1,5
+sorcery,Africa,750,1,7
+sorcery,Africa,1250,0.8333333333333334,6
+sorcery,East Asia,-250,0.25,4
+sorcery,East Asia,250,0.6666666666666666,3
+sorcery,East Asia,750,0.8,5
+sorcery,East Asia,1250,0.5,4
+supernatural monitoring present,Southwest Asia,-2750,1,1
+supernatural monitoring present,Southwest Asia,-2250,1,2
+supernatural monitoring present,Southwest Asia,-1750,0.6666666666666666,6
+supernatural monitoring present,Southwest Asia,-1250,0.8571428571428571,7
+supernatural monitoring present,Southwest Asia,-750,0.75,8
+supernatural monitoring present,Southwest Asia,-250,0.8571428571428571,7
+supernatural monitoring present,Southwest Asia,250,0.7777777777777779,18
+supernatural monitoring present,Southwest Asia,750,1,7
+supernatural monitoring present,Southwest Asia,1250,1,5
+supernatural monitoring present,Europe,-1250,1,2
+supernatural monitoring present,Europe,-750,0.9333333333333333,15
+supernatural monitoring present,Europe,-250,0.9565217391304348,23
+supernatural monitoring present,Europe,250,0.7777777777777778,27
+supernatural monitoring present,Europe,750,0.7692307692307693,13
+supernatural monitoring present,Europe,1250,0.5,22
+supernatural monitoring present,Africa,-2750,0.8,5
+supernatural monitoring present,Africa,-2250,1,3
+supernatural monitoring present,Africa,-1750,1,6
+supernatural monitoring present,Africa,-1250,1,3
+supernatural monitoring present,Africa,-750,1,1
+supernatural monitoring present,Africa,-250,0.6,5
+supernatural monitoring present,Africa,250,0.8571428571428571,7
+supernatural monitoring present,Africa,750,1,7
+supernatural monitoring present,Africa,1250,0.75,8
+supernatural monitoring present,East Asia,-1750,1,1
+supernatural monitoring present,East Asia,-1250,1,3
+supernatural monitoring present,East Asia,-750,0.6666666666666666,3
+supernatural monitoring present,East Asia,-250,0.9166666666666666,12
+supernatural monitoring present,East Asia,250,0.5714285714285714,7
+supernatural monitoring present,East Asia,750,0.6923076923076923,13
+supernatural monitoring present,East Asia,1250,0.8333333333333334,6
+supreme high god present,Southwest Asia,-2750,1,1
+supreme high god present,Southwest Asia,-2250,0.5,2
+supreme high god present,Southwest Asia,-1750,0.8333333333333334,6
+supreme high god present,Southwest Asia,-1250,0.8571428571428571,7
+supreme high god present,Southwest Asia,-750,0.8181818181818182,11
+supreme high god present,Southwest Asia,-250,1,8
+supreme high god present,Southwest Asia,250,1,16
+supreme high god present,Southwest Asia,750,1,8
+supreme high god present,Southwest Asia,1250,1,5
+supreme high god present,Europe,-1250,0,2
+supreme high god present,Europe,-750,0.6666666666666666,15
+supreme high god present,Europe,-250,0.6363636363636364,11
+supreme high god present,Europe,250,0.9130434782608695,23
+supreme high god present,Europe,750,1,10
+supreme high god present,Europe,1250,1,19
+supreme high god present,Africa,-2750,0.25,4
+supreme high god present,Africa,-2250,0,1
+supreme high god present,Africa,-1750,1,5
+supreme high god present,Africa,-1250,1,3
+supreme high god present,Africa,-750,1,1
+supreme high god present,Africa,-250,0.8,5
+supreme high god present,Africa,250,1,7
+supreme high god present,Africa,750,1,8
+supreme high god present,Africa,1250,0.8888888888888888,9
+supreme high god present,East Asia,-1750,1,1
+supreme high god present,East Asia,-1250,0.75,4
+supreme high god present,East Asia,-750,0.5,2
+supreme high god present,East Asia,-250,0.8181818181818182,11
+supreme high god present,East Asia,250,0.8333333333333334,6
+supreme high god present,East Asia,750,0.7857142857142857,14
+supreme high god present,East Asia,1250,0.6666666666666666,6
+taboos,Southwest Asia,-2250,1,1
+taboos,Southwest Asia,-1750,1,2
+taboos,Southwest Asia,-1250,0.8,5
+taboos,Southwest Asia,-750,0.75,4
+taboos,Southwest Asia,-250,1,5
+taboos,Southwest Asia,250,0.9,10
+taboos,Southwest Asia,750,1,7
+taboos,Southwest Asia,1250,1,5
+taboos,Europe,-1250,1,2
+taboos,Europe,-750,0.7692307692307693,13
+taboos,Europe,-250,0.8888888888888888,9
+taboos,Europe,250,0.7000000000000001,10
+taboos,Europe,750,0.8888888888888888,9
+taboos,Europe,1250,0.8571428571428571,7
+taboos,Africa,-2750,1,2
+taboos,Africa,-2250,1,1
+taboos,Africa,-1750,1,3
+taboos,Africa,-1250,1,2
+taboos,Africa,-250,1,1
+taboos,Africa,250,0.6,5
+taboos,Africa,750,0.8571428571428571,7
+taboos,Africa,1250,1,6
+taboos,East Asia,-750,1,1
+taboos,East Asia,-250,0.7142857142857143,7
+taboos,East Asia,250,0.75,4
+taboos,East Asia,750,1,7
+taboos,East Asia,1250,0.75,4
+causal efficacy the world,NA,-2750,1,2
+causal efficacy the world,NA,-2250,1,1
+causal efficacy the world,NA,-1750,1,9
+causal efficacy the world,NA,-1250,1,8
+causal efficacy the world,NA,-750,1,18
+causal efficacy the world,NA,-250,0.9047619047619048,21
+causal efficacy the world,NA,250,0.9069767441860465,43
+causal efficacy the world,NA,750,0.9428571428571428,35
+causal efficacy the world,NA,1250,0.9354838709677419,31
+communicates with living,NA,-2750,0.5,2
+communicates with living,NA,-2250,1,1
+communicates with living,NA,-1750,1,9
+communicates with living,NA,-1250,1,5
+communicates with living,NA,-750,0.9375,16
+communicates with living,NA,-250,0.8,20
+communicates with living,NA,250,0.8857142857142857,35
+communicates with living,NA,750,0.8787878787878788,33
+communicates with living,NA,1250,0.8620689655172414,29
+conversion non-religionists,NA,-2750,0,3
+conversion non-religionists,NA,-2250,0,3
+conversion non-religionists,NA,-1750,0.16666666666666669,6
+conversion non-religionists,NA,-1250,0,8
+conversion non-religionists,NA,-750,0.052631578947368425,19
+conversion non-religionists,NA,-250,0.2666666666666667,15
+conversion non-religionists,NA,250,0.7419354838709677,31
+conversion non-religionists,NA,750,0.8518518518518519,27
+conversion non-religionists,NA,1250,0.7727272727272727,22
+disrespecting elders,NA,-2750,1,3
+disrespecting elders,NA,-2250,1,1
+disrespecting elders,NA,-1750,0.8571428571428571,7
+disrespecting elders,NA,-1250,0.875,8
+disrespecting elders,NA,-750,0.6923076923076923,13
+disrespecting elders,NA,-250,0.75,20
+disrespecting elders,NA,250,0.8666666666666667,30
+disrespecting elders,NA,750,0.9230769230769231,26
+disrespecting elders,NA,1250,0.9565217391304348,23
+economic fairness,NA,-2750,0.5,2
+economic fairness,NA,-2250,1,3
+economic fairness,NA,-1750,0.7142857142857143,7
+economic fairness,NA,-1250,0.5714285714285714,7
+economic fairness,NA,-750,0.26666666666666666,15
+economic fairness,NA,-250,0.4375,16
+economic fairness,NA,250,0.7692307692307693,26
+economic fairness,NA,750,0.8571428571428571,28
+economic fairness,NA,1250,0.9,20
+elite ties,NA,-2750,0.5,2
+elite ties,NA,-2250,0,1
+elite ties,NA,-1750,0.7,10
+elite ties,NA,-1250,0.5,8
+elite ties,NA,-750,0.55,20
+elite ties,NA,-250,0.6363636363636364,22
+elite ties,NA,250,0.31818181818181823,44
+elite ties,NA,750,0.5142857142857142,35
+elite ties,NA,1250,0.3235294117647059,34
+gossiping,NA,-2750,0.5,2
+gossiping,NA,-2250,1,1
+gossiping,NA,-1750,0.6,5
+gossiping,NA,-1250,0.5,6
+gossiping,NA,-750,0.2857142857142857,14
+gossiping,NA,-250,0.11111111111111109,9
+gossiping,NA,250,0.7777777777777778,27
+gossiping,NA,750,0.8,25
+gossiping,NA,1250,0.9090909090909091,22
+honouring oaths,NA,-2750,1,3
+honouring oaths,NA,-2250,1,3
+honouring oaths,NA,-1750,0.875,8
+honouring oaths,NA,-1250,1,11
+honouring oaths,NA,-750,0.9473684210526315,19
+honouring oaths,NA,-250,0.9130434782608695,23
+honouring oaths,NA,250,0.90625,32
+honouring oaths,NA,750,0.8928571428571429,28
+honouring oaths,NA,1250,0.8695652173913044,23
+indirect causal efficacy the world,NA,-2750,1,2
+indirect causal efficacy the world,NA,-1750,0.8571428571428571,7
+indirect causal efficacy the world,NA,-1250,1,5
+indirect causal efficacy the world,NA,-750,1,14
+indirect causal efficacy the world,NA,-250,0.9411764705882353,17
+indirect causal efficacy the world,NA,250,0.875,40
+indirect causal efficacy the world,NA,750,0.5625,32
+indirect causal efficacy the world,NA,1250,0.6774193548387097,31
+is anthropomorphic,NA,-2750,1,2
+is anthropomorphic,NA,-2250,1,1
+is anthropomorphic,NA,-1750,0.9,10
+is anthropomorphic,NA,-1250,1,5
+is anthropomorphic,NA,-750,0.9473684210526315,19
+is anthropomorphic,NA,-250,0.7307692307692307,26
+is anthropomorphic,NA,250,0.711111111111111,45
+is anthropomorphic,NA,750,0.4848484848484849,33
+is anthropomorphic,NA,1250,0.625,32
+is chthonic,NA,-2750,0.5,2
+is chthonic,NA,-2250,0,1
+is chthonic,NA,-1750,0.3,10
+is chthonic,NA,-1250,0.16666666666666666,6
+is chthonic,NA,-750,0.2777777777777778,18
+is chthonic,NA,-250,0.19047619047619047,21
+is chthonic,NA,250,0.04545454545454547,44
+is chthonic,NA,750,0.11428571428571427,35
+is chthonic,NA,1250,0.08823529411764706,34
+is sky deity,NA,-2750,1,2
+is sky deity,NA,-2250,1,1
+is sky deity,NA,-1750,0.9,10
+is sky deity,NA,-1250,1,5
+is sky deity,NA,-750,0.631578947368421,19
+is sky deity,NA,-250,0.7692307692307693,26
+is sky deity,NA,250,0.5217391304347826,46
+is sky deity,NA,750,0.38888888888888895,36
+is sky deity,NA,1250,0.4242424242424242,33
+is unquestionably good,NA,-2750,0,2
+is unquestionably good,NA,-2250,0,1
+is unquestionably good,NA,-1750,0.5555555555555556,9
+is unquestionably good,NA,-1250,0.6,5
+is unquestionably good,NA,-750,0.4117647058823529,17
+is unquestionably good,NA,-250,0.631578947368421,19
+is unquestionably good,NA,250,0.9047619047619048,42
+is unquestionably good,NA,750,0.9411764705882353,34
+is unquestionably good,NA,1250,1,32
+knowledge this world,NA,-2750,1,2
+knowledge this world,NA,-2250,1,1
+knowledge this world,NA,-1750,1,10
+knowledge this world,NA,-1250,1,9
+knowledge this world,NA,-750,1,18
+knowledge this world,NA,-250,0.9166666666666666,24
+knowledge this world,NA,250,0.9555555555555556,45
+knowledge this world,NA,750,1,35
+knowledge this world,NA,1250,1,35
+laziness,NA,-2750,1,2
+laziness,NA,-2250,1,1
+laziness,NA,-1750,0.6666666666666666,6
+laziness,NA,-1250,0.5,4
+laziness,NA,-750,0.46153846153846156,13
+laziness,NA,-250,0.5333333333333333,15
+laziness,NA,250,0.7586206896551724,29
+laziness,NA,750,0.9259259259259259,27
+laziness,NA,1250,0.9047619047619048,21
+lying,NA,-2750,1,2
+lying,NA,-2250,1,2
+lying,NA,-1750,0.8571428571428571,7
+lying,NA,-1250,0.875,8
+lying,NA,-750,0.6,15
+lying,NA,-250,0.8333333333333334,18
+lying,NA,250,0.90625,32
+lying,NA,750,0.9259259259259259,27
+lying,NA,1250,0.9565217391304348,23
+murder coreligionists,NA,-2750,1,2
+murder coreligionists,NA,-2250,1,2
+murder coreligionists,NA,-1750,0.75,8
+murder coreligionists,NA,-1250,0.8571428571428571,7
+murder coreligionists,NA,-750,0.8888888888888888,18
+murder coreligionists,NA,-250,0.631578947368421,19
+murder coreligionists,NA,250,0.8709677419354839,31
+murder coreligionists,NA,750,0.8846153846153846,26
+murder coreligionists,NA,1250,0.75,24
+murder out-group,NA,-2750,0.6666666666666666,3
+murder out-group,NA,-2250,1,1
+murder out-group,NA,-1750,0.5714285714285714,7
+murder out-group,NA,-1250,0.25,4
+murder out-group,NA,-750,0.7857142857142857,14
+murder out-group,NA,-250,0.5555555555555556,18
+murder out-group,NA,250,0.8333333333333333,30
+murder out-group,NA,750,0.8461538461538461,26
+murder out-group,NA,1250,0.7083333333333333,24
+negative emotion,NA,-2750,1,2
+negative emotion,NA,-2250,1,1
+negative emotion,NA,-1750,1,8
+negative emotion,NA,-1250,0.8,5
+negative emotion,NA,-750,0.875,16
+negative emotion,NA,-250,0.9411764705882353,17
+negative emotion,NA,250,0.7368421052631579,38
+negative emotion,NA,750,0.696969696969697,33
+negative emotion,NA,1250,0.6,30
+non-lethal fighting,NA,-2750,1,2
+non-lethal fighting,NA,-2250,1,1
+non-lethal fighting,NA,-1750,0.6666666666666666,6
+non-lethal fighting,NA,-1250,0.25,4
+non-lethal fighting,NA,-750,0.33333333333333337,15
+non-lethal fighting,NA,-250,0.3076923076923077,13
+non-lethal fighting,NA,250,0.7391304347826086,23
+non-lethal fighting,NA,750,0.9583333333333334,24
+non-lethal fighting,NA,1250,0.8181818181818182,22
+performance of rituals,NA,-2750,1,4
+performance of rituals,NA,-2250,1,3
+performance of rituals,NA,-1750,1,7
+performance of rituals,NA,-1250,1,12
+performance of rituals,NA,-750,1,21
+performance of rituals,NA,-250,0.9583333333333334,24
+performance of rituals,NA,250,0.9705882352941176,34
+performance of rituals,NA,750,0.9666666666666667,30
+performance of rituals,NA,1250,1,24
+permissible to worship other god?,NA,-2750,1,2
+permissible to worship other god?,NA,-2250,1,1
+permissible to worship other god?,NA,-1750,0.8888888888888888,9
+permissible to worship other god?,NA,-1250,0.8571428571428571,7
+permissible to worship other god?,NA,-750,0.95,20
+permissible to worship other god?,NA,-250,0.7619047619047619,21
+permissible to worship other god?,NA,250,0.23809523809523805,42
+permissible to worship other god?,NA,750,0.5,34
+permissible to worship other god?,NA,1250,0.15151515151515152,33
+personal hygiene,NA,-2750,1,3
+personal hygiene,NA,-2250,1,1
+personal hygiene,NA,-1750,0.8333333333333334,6
+personal hygiene,NA,-1250,0.5,6
+personal hygiene,NA,-750,0.5714285714285714,14
+personal hygiene,NA,-250,0.6111111111111112,18
+personal hygiene,NA,250,0.47826086956521746,23
+personal hygiene,NA,750,0.8846153846153846,26
+personal hygiene,NA,1250,0.7894736842105263,19
+positive emotion,NA,-2750,1,2
+positive emotion,NA,-2250,1,1
+positive emotion,NA,-1750,1,8
+positive emotion,NA,-1250,0.8,5
+positive emotion,NA,-750,0.9375,16
+positive emotion,NA,-250,0.9411764705882353,17
+positive emotion,NA,250,0.8974358974358975,39
+positive emotion,NA,750,0.911764705882353,34
+positive emotion,NA,1250,0.875,32
+possesses hunger,NA,-2750,0,1
+possesses hunger,NA,-2250,1,1
+possesses hunger,NA,-1750,0.75,8
+possesses hunger,NA,-1250,0.75,4
+possesses hunger,NA,-750,0.6363636363636364,11
+possesses hunger,NA,-250,0.47058823529411764,17
+possesses hunger,NA,250,0.09756097560975609,41
+possesses hunger,NA,750,0.30303030303030304,33
+possesses hunger,NA,1250,0.1818181818181818,33
+property crimes,NA,-2750,1,3
+property crimes,NA,-2250,1,2
+property crimes,NA,-1750,0.875,8
+property crimes,NA,-1250,0.8333333333333334,6
+property crimes,NA,-750,1,16
+property crimes,NA,-250,0.7272727272727273,22
+property crimes,NA,250,0.8275862068965517,29
+property crimes,NA,750,0.9629629629629629,27
+property crimes,NA,1250,0.9565217391304348,23
+prosocial norm adherence,NA,-2750,1,5
+prosocial norm adherence,NA,-2250,1,4
+prosocial norm adherence,NA,-1750,1,10
+prosocial norm adherence,NA,-1250,0.6363636363636364,11
+prosocial norm adherence,NA,-750,0.95,20
+prosocial norm adherence,NA,-250,0.8709677419354839,31
+prosocial norm adherence,NA,250,0.9736842105263158,38
+prosocial norm adherence,NA,750,0.9333333333333333,30
+prosocial norm adherence,NA,1250,0.92,25
+ritual observance,NA,-2750,1,3
+ritual observance,NA,-2250,1,3
+ritual observance,NA,-1750,0.8888888888888888,9
+ritual observance,NA,-1250,1,13
+ritual observance,NA,-750,1,21
+ritual observance,NA,-250,1,26
+ritual observance,NA,250,0.96875,32
+ritual observance,NA,750,0.8333333333333333,30
+ritual observance,NA,1250,0.96,25
+sex,NA,-2750,1,2
+sex,NA,-2250,1,2
+sex,NA,-1750,0.5714285714285714,7
+sex,NA,-1250,0.75,8
+sex,NA,-750,0.8235294117647058,17
+sex,NA,-250,0.6111111111111112,18
+sex,NA,250,0.9310344827586207,29
+sex,NA,750,0.8928571428571429,28
+sex,NA,1250,0.9565217391304348,23
+shirking risk,NA,-2750,0,2
+shirking risk,NA,-2250,0,1
+shirking risk,NA,-1750,0.6,5
+shirking risk,NA,-1250,0.33333333333333337,3
+shirking risk,NA,-750,0.3,10
+shirking risk,NA,-250,0.5,14
+shirking risk,NA,250,0.5416666666666667,24
+shirking risk,NA,750,0.826086956521739,23
+shirking risk,NA,1250,0.7894736842105263,19
+sorcery,NA,-2750,0.33333333333333337,3
+sorcery,NA,-2250,0.6666666666666666,3
+sorcery,NA,-1750,0.6666666666666666,6
+sorcery,NA,-1250,0.6,5
+sorcery,NA,-750,0.5333333333333333,15
+sorcery,NA,-250,0.42105263157894735,19
+sorcery,NA,250,0.9259259259259259,27
+sorcery,NA,750,0.8928571428571429,28
+sorcery,NA,1250,0.8695652173913043,23
+supernatural monitoring present,NA,-2750,0.8333333333333334,6
+supernatural monitoring present,NA,-2250,1,5
+supernatural monitoring present,NA,-1750,0.8461538461538461,13
+supernatural monitoring present,NA,-1250,0.9333333333333333,15
+supernatural monitoring present,NA,-750,0.8518518518518519,27
+supernatural monitoring present,NA,-250,0.8936170212765958,47
+supernatural monitoring present,NA,250,0.7627118644067798,59
+supernatural monitoring present,NA,750,0.825,40
+supernatural monitoring present,NA,1250,0.6585365853658536,41
+supreme high god present,NA,-2750,0.4,5
+supreme high god present,NA,-2250,0.33333333333333337,3
+supreme high god present,NA,-1750,0.9166666666666666,12
+supreme high god present,NA,-1250,0.75,16
+supreme high god present,NA,-750,0.7241379310344828,29
+supreme high god present,NA,-250,0.8,35
+supreme high god present,NA,250,0.9423076923076923,52
+supreme high god present,NA,750,0.925,40
+supreme high god present,NA,1250,0.9230769230769231,39
+taboos,NA,-2750,1,2
+taboos,NA,-2250,1,2
+taboos,NA,-1750,1,5
+taboos,NA,-1250,0.8888888888888888,9
+taboos,NA,-750,0.7777777777777778,18
+taboos,NA,-250,0.8636363636363636,22
+taboos,NA,250,0.7586206896551724,29
+taboos,NA,750,0.9333333333333333,30
+taboos,NA,1250,0.9090909090909091,22

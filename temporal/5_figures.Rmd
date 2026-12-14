@@ -1,0 +1,286 @@
+---
+title: "Figures for the paper"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+Paper figures from the results of the three models (`results/*.csv`, written by `2_main.Rmd`, `3_abrahamic.Rmd` and
+`4_texts.Rmd`). Nothing is fitted here. Figures are saved in `fig/paper/` (Figure 1 is drawn by `1_sample.py`).
+
+```{r setup, message = FALSE}
+source("common.R")
+dir.create("fig/paper", recursive = TRUE, showWarnings = FALSE)
+
+models <- c(main = "main model", texts = "+ texts", abrahamic = "+ Abrahamic")  # result file prefix = label
+
+read_results <- function(name) {
+  map_dfr(names(models), function(m) {
+    read_csv(sprintf("results/%s_%s.csv", m, name), show_col_types = FALSE) |> mutate(model = models[[m]])
+  })
+}
+estimates <- read_results("estimates")
+```
+
+# Question labels
+
+As printed in the figures.
+
+```{r labels}
+question_labels <- c(
+  "supernatural monitoring present" = "supernatural monitoring present",
+  "supreme high god present" = "supreme high god present",
+  # monitoring
+  "murder coreligionists" = "murder of coreligionists",
+  "murder out-group" = "murder of out-group (any)",
+  "non-lethal fighting" = "non-lethal fighting",
+  "prosocial norm adherence" = "prosocial norm adherence",
+  "lying" = "lying",
+  "honouring oaths" = "honouring oaths",
+  "property crimes" = "property crimes",
+  "economic fairness" = "economic fairness",
+  "gossiping" = "gossiping",
+  "laziness" = "laziness",
+  "shirking risk" = "shirking risk",
+  "disrespecting elders" = "disrespecting elders",
+  "sex" = "sex",
+  "ritual observance" = "ritual observance",
+  "performance of rituals" = "performance of rituals",
+  "taboos" = "taboos",
+  "personal hygiene" = "personal hygiene",
+  "sorcery" = "sorcery",
+  "conversion non-religionists" = "conversion of non-religionists",
+  # supreme high god
+  "knowledge this world" = "knowledge of this world",
+  "causal efficacy the world" = "causal efficacy in the world",
+  "indirect causal efficacy the world" = "indirect causal efficacy",
+  "communicates with living" = "communicates with the living",
+  "is unquestionably good" = "unquestionably good",
+  "positive emotion" = "positive emotion",
+  "negative emotion" = "negative emotion",
+  "is anthropomorphic" = "anthropomorphic",
+  "possesses hunger" = "hunger",
+  "is sky deity" = "sky deity",
+  "is chthonic" = "chthonic",
+  "permissible to worship other god?" = "permissible to worship other gods",
+  "elite ties" = "elite ties (any)"
+)
+stopifnot(identical(names(question_labels), unname(all_questions)))
+```
+
+# Figure 2: average slopes, three models
+
+Average of the four region slopes (log-odds per 1,000 years), mean and 95% interval. Filled: the interval excludes 0.
+
+```{r fig2, fig.width = 7, fig.height = 10}
+fig2_data <- estimates |>
+  filter(parameter == "slope", region == "average") |>
+  mutate(
+    model = factor(model, levels = rev(models)),  # main model on top within each question
+    label = factor(question_labels[question], levels = rev(question_labels)),
+    panel = question_panel(question),
+    sure = upper < 0 | lower > 0
+  )
+
+dodge <- position_dodge(width = 0.72)
+fig2 <- ggplot(fig2_data, aes(mean, label, colour = model, group = model)) +
+  geom_vline(xintercept = 0, colour = "grey60", linewidth = 0.4) +
+  geom_linerange(aes(xmin = lower, xmax = upper, alpha = sure), position = dodge, linewidth = 0.55) +
+  geom_point(aes(fill = if_else(sure, model, NA), alpha = sure), shape = 21, size = 1.7, stroke = 0.7, position = dodge) +
+  facet_grid(panel ~ ., scales = "free_y", space = "free_y") +
+  scale_colour_manual(values = model_colors, breaks = models, labels = c("main model (groups)", "+ texts", "+ Abrahamic"),
+                      name = NULL) +
+  scale_fill_manual(values = model_colors, na.value = "white", guide = "none") +
+  scale_alpha_manual(values = c(`TRUE` = 1, `FALSE` = 0.4), guide = "none") +
+  scale_x_continuous(breaks = seq(-2, 2, 1)) +
+  guides(colour = guide_legend(override.aes = list(fill = unname(model_colors), size = 2.6, linewidth = 1, alpha = 1))) +
+  labs(x = "Average time slope (log-odds per 1,000 years)", y = NULL) +
+  theme_bw(base_size = 10) +
+  theme(legend.position = "top", legend.text = element_text(size = 11), legend.key.width = unit(26, "pt"),
+        legend.spacing.x = unit(6, "pt"), panel.grid.minor = element_blank(), panel.grid.major.y = element_blank(),
+        strip.text.y = element_text(angle = 0, size = 9), panel.spacing.y = unit(4, "pt"))
+ggsave("fig/paper/fig2_slopes.jpg", fig2, width = 7, height = 10, dpi = 300)
+fig2
+```
+
+# Example curves: three models side by side
+
+One row per question, one column per model: the main model (typical region), + texts (groups and texts) and
++ Abrahamic (other and Abrahamic groups), as in the curve figures of `2_main.Rmd`, `4_texts.Rmd` and `3_abrahamic.Rmd`.
+Grey is the groups baseline in every column; colour marks what a model adds. Points: observed share in 500-year bins,
+sized by the number of entries (same scale in all columns).
+
+```{r examples_setup}
+curves <- list(
+  main = read_csv("results/main_curves.csv", show_col_types = FALSE),
+  texts = read_csv("results/texts_curves.csv", show_col_types = FALSE),
+  abrahamic = read_csv("results/abrahamic_curves.csv", show_col_types = FALSE)
+)
+binned <- list(
+  main = read_csv("results/main_binned.csv", show_col_types = FALSE),
+  texts = read_csv("results/texts_binned.csv", show_col_types = FALSE),
+  abrahamic = read_csv("results/abrahamic_binned.csv", show_col_types = FALSE)
+)
+
+# text sizes as printed (7.5 in wide); legend keys in one row, so they fit above a column
+example_theme <- theme_bw(base_size = 11) +
+  theme(legend.position = "top", legend.margin = margin(0, 0, 0, 0),
+        legend.key.width = unit(11, "pt"), legend.key.height = unit(10, "pt"), legend.key.spacing.x = unit(7, "pt"),
+        legend.text = element_text(size = 10, margin = margin(0, 0, 0, 3)),
+        plot.title = element_text(size = 13, hjust = 0.5, margin = margin(0, 0, 3, 0)),
+        axis.title = element_text(size = 13), axis.text = element_text(size = 9),
+        panel.grid.minor = element_blank(), panel.spacing = unit(5, "pt"),
+        strip.text = element_text(size = 10, margin = margin(2, 2, 2, 2)))
+
+# question labels on the left of a column
+labels_left <- theme(strip.placement = "outside", strip.background.y = element_blank(),
+                     strip.text.y.left = element_text(angle = 0, size = 11, hjust = 1, margin = margin(0, 4, 0, 0)))
+
+# column 1: main model, typical region, with the observed shares of all regions pooled
+main_column <- function(keep, size_scale) {
+  line <- keep(curves$main) |> filter(line == "typical region")
+  points <- keep(binned$main) |> filter(is.na(region))
+  groups_grey <- poll_colors[["groups"]]
+  ggplot(mapping = aes(year)) +
+    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
+    geom_ribbon(data = line, aes(ymin = lower, ymax = upper), fill = groups_grey, alpha = 0.18) +
+    geom_point(data = points, aes(y = share, colour = "groups", size = n), alpha = 0.7) +
+    geom_line(data = line, aes(y = mean, colour = "groups"), linewidth = 0.7) +
+    facet_grid(question ~ ., switch = "y", labeller = label_wrap_gen(width = 14)) +
+    scale_colour_manual(values = c(groups = groups_grey)) +
+    size_scale +
+    curve_axes +
+    guides(colour = guide_legend(nrow = 1, override.aes = list(linewidth = 1, size = 0)), size = "none") +
+    labs(title = "main model", x = NULL, y = "P(yes)", colour = NULL) +
+    example_theme +
+    labels_left
+}
+
+# columns 2 and 3: two kinds of entries (groups and texts; other and Abrahamic groups)
+kind_column <- function(model, colors, keep, size_scale, x_title = NULL, legend_just = "center") {
+  lines <- keep(curves[[model]]) |> mutate(kind = factor(kind, levels = names(colors)))
+  shift <- setNames(c(-40, 40), names(colors))  # so the two kinds of points do not overlap
+  points <- keep(binned[[model]]) |> mutate(kind = factor(kind, levels = names(colors)),
+                                            year = year + shift[as.character(kind)])
+  ggplot(mapping = aes(year)) +
+    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
+    geom_ribbon(data = lines, aes(ymin = lower, ymax = upper, fill = kind), alpha = 0.18, show.legend = FALSE) +
+    geom_point(data = points, aes(y = share, colour = kind, size = n), alpha = 0.7) +
+    geom_line(data = lines, aes(y = mean, colour = kind), linewidth = 0.7) +
+    facet_grid(question ~ .) +
+    scale_colour_manual(values = colors) +
+    scale_fill_manual(values = colors) +
+    size_scale +
+    curve_axes +
+    guides(colour = guide_legend(nrow = 1, override.aes = list(linewidth = 1, size = 0)), size = "none") +
+    labs(title = models[[model]], x = x_title, y = NULL, colour = NULL) +
+    example_theme +
+    theme(strip.text.y = element_blank(), strip.background = element_blank(),
+          axis.text.y = element_blank(), axis.ticks.y = element_blank(),
+          legend.justification.top = legend_just)
+}
+
+# questions: top to bottom; relabel: labels to use in this figure instead of question_labels (optional)
+save_examples <- function(questions, file, relabel = NULL) {
+  labels <- question_labels[questions]
+  labels[names(relabel)] <- relabel
+  keep <- function(x) filter(x, question %in% questions) |> mutate(question = factor(labels[question], levels = labels))
+
+  largest_bin <- max(keep(binned$main)$n, keep(binned$texts)$n, keep(binned$abrahamic)$n)
+  size_scale <- scale_size_area(max_size = 2.8, limits = c(0, largest_bin))
+  columns <- list(
+    main_column(keep, size_scale),
+    kind_column("texts", poll_colors, keep, size_scale, x_title = "Year (start year)"),
+    kind_column("abrahamic", abrahamic_colors, keep, size_scale, legend_just = "right")  # wide legend, kept inside
+  )
+  # put the three columns side by side, with their rows aligned
+  figure <- do.call(cbind, c(lapply(columns, ggplotGrob), size = "max"))
+  height <- 1.35 * length(questions) + 1.5
+  ggsave(file, figure, width = 7.5, height = height, dpi = 300)
+  grid::grid.newpage()
+  grid::grid.draw(figure)
+}
+```
+
+## Supreme high god: unquestionably good, other gods, hunger, sky deity
+
+```{r examples_shg, fig.width = 7.5, fig.height = 6.9}
+save_examples(c("is unquestionably good", "permissible to worship other god?", "possesses hunger", "is sky deity"),
+              "fig/paper/examples_shg.jpg")
+```
+
+## Extensions: robust (conversion, unquestionably good), absorbed (other gods), credible only with texts (murder of out-group), stronger with Abrahamic (negative emotion)
+
+```{r examples_extensions, fig.width = 7.5, fig.height = 8.25}
+save_examples(c("conversion non-religionists", "is unquestionably good", "permissible to worship other god?",
+                "murder out-group", "negative emotion"),
+              "fig/paper/examples_extensions.jpg", relabel = c("murder out-group" = "murder of out-group"))
+```
+
+# Example curves: main model with regions
+
+Selected questions from the main model, drawn as in `fig/main/curves_together_*.jpg`: typical region in black with its
+95% interval; region curves dashed where fewer than 10 of the region's entries start within 250 years; coloured
+points are the observed shares per region in 500-year bins, white points pool the four regions. Left column:
+monitoring domains, right column: supreme high god features.
+
+```{r examples_main_setup}
+line_colors <- c(region_colors, "typical region" = "black")
+
+# one column of panels, question labels on the left
+region_column <- function(questions, title, size_scale, y_title = NULL) {
+  keep <- function(x) {
+    filter(x, question %in% questions) |>
+      mutate(question = factor(question_labels[question], levels = question_labels[questions]))
+  }
+  typical <- keep(curves$main) |> filter(line == "typical region")
+  lines <- keep(curves$main) |> filter(line != "typical region") |> mutate(solid = if_else(entries_nearby >= 10, mean, NA))
+  shift <- setNames(c(-75, -25, 25, 75), regions)  # so the regions' points do not overlap
+  points <- keep(binned$main) |> filter(!is.na(region)) |> mutate(year = year + shift[region])
+  pooled <- keep(binned$main) |> filter(is.na(region))
+
+  ggplot(mapping = aes(year)) +
+    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
+    geom_ribbon(data = typical, aes(ymin = lower, ymax = upper), fill = "grey60", alpha = 0.3) +
+    geom_point(data = points, aes(y = share, colour = region, size = n), alpha = 0.65) +
+    geom_line(data = lines, aes(y = mean, colour = line), linewidth = 0.35, linetype = "22") +
+    geom_line(data = lines, aes(y = solid, colour = line), linewidth = 0.6, na.rm = TRUE) +
+    geom_line(data = typical, aes(y = mean, colour = line), linewidth = 0.9) +
+    geom_point(data = pooled, aes(y = share, size = n), shape = 21, fill = "white", colour = "black", stroke = 0.5) +
+    facet_grid(question ~ ., switch = "y", labeller = label_wrap_gen(width = 14)) +
+    scale_colour_manual(values = line_colors, breaks = names(line_colors)) +
+    size_scale +
+    curve_axes +
+    guides(colour = guide_legend(nrow = 1, order = 1, override.aes = list(linewidth = 1, size = 0)),
+           size = guide_legend(nrow = 1, order = 2)) +
+    labs(title = title, x = NULL, y = y_title, colour = NULL, size = "entries") +
+    example_theme +
+    labels_left
+}
+```
+
+```{r examples_main, fig.width = 7.5, fig.height = 5.9}
+monitoring <- c("conversion non-religionists", "gossiping", "performance of rituals")
+shg <- c("is unquestionably good", "permissible to worship other god?", "is sky deity")
+
+largest_bin <- max(filter(binned$main, question %in% c(monitoring, shg))$n)
+size_scale <- scale_size_area(max_size = 2.8, limits = c(0, largest_bin), breaks = c(1, 5, 10, 20))
+columns <- list(
+  region_column(monitoring, "supernatural monitoring", size_scale, y_title = "P(yes)"),
+  region_column(shg, "supreme high god", size_scale)
+)
+
+# one legend (taken from the first column) above both columns, and one x axis title below
+first <- ggplotGrob(columns[[1]])
+legend <- first$grobs[[which(first$layout$name == "guide-box-top")]]
+body <- do.call(cbind, c(lapply(columns, function(p) ggplotGrob(p + theme(legend.position = "none"))), size = "max"))
+figure <- gridExtra::arrangeGrob(
+  legend, body,
+  heights = grid::unit.c(grid::grobHeight(legend) + unit(4, "pt"), unit(1, "null")),
+  bottom = grid::textGrob("Year (start year)", gp = grid::gpar(fontsize = 13))
+)
+ggsave("fig/paper/examples_main.jpg", figure, width = 7.5, height = 5.9, dpi = 300)
+grid::grid.newpage()
+grid::grid.draw(figure)
+```

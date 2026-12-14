@@ -1,0 +1,297 @@
+---
+title: "Numbers and tables for the paper"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+Every number quoted in the text, and the tables for the paper and the SI, from the preprocessed data and the model
+results (`results/*.csv`). Nothing is fitted here. Run after `2_main.Rmd`, `3_abrahamic.Rmd` and `4_texts.Rmd`.
+
+- `tables/numbers.csv`: one row per number in the text (key, value, description). After a rerun on new data, compare
+  it with the previous version to see which numbers in the text change.
+- `tables/*.csv`: the tables (see the section headings).
+
+```{r setup, message = FALSE}
+source("common.R")
+dir.create("tables", showWarnings = FALSE)
+
+groups <- model_answers(read_sample(polls = "group"))            # main and Abrahamic models
+groups_texts <- model_answers(read_sample(polls = c("group", "text")))  # texts model
+texts <- filter(groups_texts, poll == "text")
+
+all_entries <- read_csv("../data/preprocessed/entries.csv", show_col_types = FALSE)  # every group and text entry
+
+percent <- function(part, whole) round(100 * part / whole)
+interval <- function(mean, lower, upper) sprintf("%.2f [%.2f, %.2f]", mean, lower, upper)
+```
+
+# Sample
+
+## Table S1: from the DRH tables to the sample
+
+Groups and texts left after each step. The last step keeps the entries with at least one answer to a modelled
+question (conflicting answers left out).
+
+```{r sample_flow}
+flow_step <- function(entries, step) {
+  entries |>
+    count(poll) |>
+    pivot_wider(names_from = poll, values_from = n) |>
+    mutate(step = step, .before = 1)
+}
+in_window <- filter(all_entries, year_from >= year_min, year_from < year_max)
+in_regions <- filter(in_window, world_region %in% regions)
+in_sources <- filter(in_regions, is.na(data_source) | (data_source != "eHRAF" & !str_starts(data_source, "Pulotu")))
+
+sample_flow <- bind_rows(
+  flow_step(all_entries, "all entries in the DRH tables"),
+  flow_step(in_window, "start year from 3000 BCE to before 1500 CE"),
+  flow_step(in_regions, "in the four world regions"),
+  flow_step(in_sources, "not from eHRAF or Pulotu"),
+  flow_step(distinct(groups_texts, entry_id, poll), "answering at least one modelled question")
+)
+write_csv(sample_flow, "tables/s1_sample_flow.csv")
+sample_flow
+```
+
+## Numbers: sample, experts, Abrahamic groups
+
+```{r numbers_sample}
+all_groups <- filter(all_entries, poll == "group")
+group_entries <- groups |>
+  distinct(entry_id, expert, region, year_from, abrahamic) |>
+  left_join(distinct(read_sample("group"), entry_id, christian), by = "entry_id")
+
+entries_per_expert <- count(group_entries, expert, name = "entries")
+western <- filter(group_entries, region != "East Asia")  # Southwest Asia, Europe, Africa
+
+abrahamic_tags <- read_tsv("../preprocessing/tables/coding_traditions_tags.tsv", show_col_types = FALSE) |>
+  filter(tradition %in% c("christian", "islamic", "jewish"))
+
+numbers_sample <- tribble(
+  ~key, ~value, ~description,
+  "groups_drh", nrow(all_groups), "groups in the DRH tables",
+  "texts_drh", sum(all_entries$poll == "text"), "texts in the DRH tables",
+  "groups_from_1500", sum(all_groups$year_from >= 1500), "groups starting in 1500 CE or later",
+  "groups_from_1500_pct", percent(sum(all_groups$year_from >= 1500), nrow(all_groups)), "... percent of all groups",
+  "groups_before_3000bce", sum(all_groups$year_from < year_min), "groups starting before 3000 BCE",
+  "world_regions", n_distinct(all_groups$world_region), "world regions in the DRH tables",
+  "groups", nrow(group_entries), "groups in the sample (in at least one model)",
+  "texts", n_distinct(texts$entry_id), "texts in the sample (in at least one texts model)",
+  "experts", nrow(entries_per_expert), "experts of the groups in the sample",
+  "experts_single", sum(entries_per_expert$entries == 1), "... who coded a single group",
+  "experts_single_pct", percent(sum(entries_per_expert$entries == 1), nrow(entries_per_expert)), "... percent of experts",
+  "experts_5plus", sum(entries_per_expert$entries >= 5), "experts who coded 5 or more groups",
+  "experts_5plus_groups", sum(entries_per_expert$entries[entries_per_expert$entries >= 5]), "... groups they coded",
+  "experts_5plus_groups_pct", percent(sum(entries_per_expert$entries[entries_per_expert$entries >= 5]), nrow(group_entries)),
+    "... percent of the groups",
+  "expert_max_groups", max(entries_per_expert$entries), "most groups coded by one expert",
+  "abrahamic", sum(group_entries$abrahamic), "Abrahamic groups in the sample",
+  "abrahamic_pct", percent(sum(group_entries$abrahamic), nrow(group_entries)), "... percent of the groups",
+  "abrahamic_christian", sum(group_entries$christian), "... of them Christian",
+  "abrahamic_tags", nrow(abrahamic_tags) + 1, "DRH tags coded as Abrahamic (Christian, Islamic, Jewish, and the tag 'Abrahamic')",
+  "western_from_0ce", sum(western$year_from >= 0), "groups from 0 CE on in Southwest Asia, Europe and Africa",
+  "western_from_0ce_abrahamic", sum(western$year_from >= 0 & western$abrahamic == 1), "... of them Abrahamic",
+  "abrahamic_before_0ce", sum(group_entries$year_from < 0 & group_entries$abrahamic == 1), "Abrahamic groups before 0 CE",
+  "groups_before_800bce_europe", sum(group_entries$year_from < -800 & group_entries$region == "Europe"), "groups before 800 BCE, Europe",
+  "groups_before_800bce_africa", sum(group_entries$year_from < -800 & group_entries$region == "Africa"), "groups before 800 BCE, Africa",
+  "groups_before_800bce_east_asia", sum(group_entries$year_from < -800 & group_entries$region == "East Asia"), "groups before 800 BCE, East Asia"
+)
+numbers_sample
+```
+
+## Table 1: questions, answers and share "Yes"
+
+Answers per modelled question and share "Yes", for groups (main model) and texts.
+
+```{r table_questions}
+answers_summary <- function(answers) {
+  answers |>
+    group_by(question) |>
+    summarise(answers = n(), yes = sum(answer_value), share_yes = round(mean(answer_value), 2))
+}
+table_questions <- tibble(question = all_questions, panel = str_replace(question_panel(all_questions), "\n", " ")) |>
+  left_join(answers_summary(groups), by = "question") |>
+  left_join(answers_summary(texts), by = "question", suffix = c("_groups", "_texts"))
+write_csv(table_questions, "tables/table1_questions.csv")
+print(table_questions, n = Inf)
+```
+
+```{r numbers_answers}
+parent_answers <- function(q) {
+  row <- filter(table_questions, question == q)
+  c(row$answers_groups, row$yes_groups, row$answers_groups - row$yes_groups, percent(row$yes_groups, row$answers_groups))
+}
+monitoring <- parent_answers(parents[["monitoring"]])
+shg <- parent_answers(parents[["shg"]])
+
+children_range <- function(children) {
+  rows <- filter(table_questions, question %in% children)
+  list(min = min(rows$answers_groups), max = max(rows$answers_groups), median = median(rows$answers_groups),
+       fewest = rows$question[which.min(rows$answers_groups)], most = rows$question[which.max(rows$answers_groups)])
+}
+mon_children <- children_range(monitoring_children)
+shg_children_ <- children_range(shg_children)
+
+region_cells <- groups |>
+  filter(!question %in% parents) |>
+  count(question, region)
+
+numbers_answers <- tribble(
+  ~key, ~value, ~description,
+  "monitoring_answers", monitoring[1], "groups answering 'supernatural monitoring present'",
+  "monitoring_yes", monitoring[2], "... Yes",
+  "monitoring_no", monitoring[3], "... No",
+  "monitoring_yes_pct", monitoring[4], "... percent Yes",
+  "shg_answers", shg[1], "groups answering 'supreme high god present'",
+  "shg_yes", shg[2], "... Yes",
+  "shg_no", shg[3], "... No",
+  "shg_yes_pct", shg[4], "... percent Yes",
+  "monitoring_children_min", mon_children$min, paste("fewest answers to a monitoring child question:", mon_children$fewest),
+  "monitoring_children_max", mon_children$max, paste("most answers to a monitoring child question:", mon_children$most),
+  "monitoring_children_median", mon_children$median, "median answers, monitoring child questions",
+  "shg_children_min", shg_children_$min, paste("fewest answers to a supreme high god child question:", shg_children_$fewest),
+  "shg_children_max", shg_children_$max, paste("most answers to a supreme high god child question:", shg_children_$most),
+  "shg_children_median", shg_children_$median, "median answers, supreme high god child questions",
+  "east_asia_children_min", min(filter(region_cells, region == "East Asia")$n), "fewest answers to a child question in East Asia"
+)
+numbers_answers
+```
+
+## Table S2: answers per question and region
+
+```{r table_regions}
+table_regions <- groups_texts |>
+  count(question, poll, region) |>
+  pivot_wider(names_from = c(poll, region), values_from = n, values_fill = 0, names_sep = ": ") |>
+  arrange(match(question, all_questions))
+write_csv(table_regions, "tables/s2_answers_by_region.csv")
+print(table_regions, n = Inf, width = Inf)
+```
+
+# Model results
+
+```{r read_results}
+models <- c(main = "main model", abrahamic = "+ Abrahamic", texts = "+ texts")
+estimates <- map_dfr(names(models), function(m) {
+  read_csv(sprintf("results/%s_estimates.csv", m), show_col_types = FALSE) |> mutate(model = m)
+})
+diagnostics <- map_dfr(c(names(models), "main_ungrouped"), function(m) {
+  read_csv(sprintf("results/%s_diagnostics.csv", m), show_col_types = FALSE) |> mutate(model = m)
+})
+```
+
+## Tables S3-S5: slopes per model
+
+Per question: the average of the region slopes (mean [95% interval]) and P(> 0), each region's slope, the expert SD,
+and the Abrahamic or text coefficient. Log-odds; slopes per 1,000 years.
+
+```{r tables_slopes}
+slopes_table <- function(m) {
+  e <- filter(estimates, model == m)
+  slopes <- e |>
+    filter(parameter == "slope") |>
+    mutate(value = interval(mean, lower, upper)) |>
+    select(question, region, value) |>
+    pivot_wider(names_from = region, values_from = value)
+  p_average <- e |>
+    filter(parameter == "slope", region == "average") |>
+    transmute(question, p_positive = round(p_positive, 3))
+  other <- e |>
+    filter(parameter != "slope") |>
+    mutate(value = interval(mean, lower, upper)) |>
+    select(question, parameter, value) |>
+    pivot_wider(names_from = parameter, values_from = value)
+  slopes |>
+    left_join(p_average, by = "question") |>
+    left_join(other, by = "question") |>
+    relocate(p_positive, .after = average) |>
+    arrange(match(question, all_questions))
+}
+write_csv(slopes_table("main"), "tables/s3_slopes_main.csv")
+write_csv(slopes_table("texts"), "tables/s4_slopes_texts.csv")
+write_csv(slopes_table("abrahamic"), "tables/s5_slopes_abrahamic.csv")
+print(slopes_table("main"), n = Inf, width = Inf)
+```
+
+## Table S6: grouped questions, one by one
+
+Main model, each question of the two grouped sets on its own, next to the set.
+
+```{r table_ungrouped}
+ungrouped <- read_csv("results/main_ungrouped_estimates.csv", show_col_types = FALSE)
+table_ungrouped <- bind_rows(
+  filter(estimates, model == "main", question %in% grouped_questions) |> mutate(set = question),
+  mutate(ungrouped, set = grouped_questions[question])
+) |>
+  filter(parameter == "slope") |>
+  mutate(value = interval(mean, lower, upper)) |>
+  select(set, question, region, value) |>
+  pivot_wider(names_from = region, values_from = value) |>
+  arrange(set, question != set)
+write_csv(table_ungrouped, "tables/s6_grouped_questions.csv")
+print(table_ungrouped, width = Inf)
+```
+
+## Table S7: convergence
+
+Per model: number of fits, largest R-hat, smallest bulk and tail ESS, and divergent transitions over all its fits.
+
+```{r table_diagnostics}
+table_diagnostics <- diagnostics |>
+  group_by(model) |>
+  summarise(fits = n(), max_rhat = round(max(max_rhat), 3), min_ess_bulk = round(min(min_ess_bulk)),
+            min_ess_tail = round(min(min_ess_tail)), divergences = sum(divergences))
+write_csv(table_diagnostics, "tables/s7_convergence.csv")
+table_diagnostics
+```
+
+## Curves: typical region at selected years
+
+Main model, typical region (posterior mean, averaged over experts): P(yes) at 3000 BCE, 1000 BCE, 0, 1000 CE and
+1500 CE, and the year the curve crosses 50% (empty if it does not).
+
+```{r table_curves}
+# year at which p crosses 0.5, interpolated between the years of the curve (rounded to 10 years)
+year_at_half <- function(year, p) {
+  i <- which(diff(sign(p - 0.5)) != 0)[1]
+  if (is.na(i)) return(NA_real_)
+  round(year[i] + (0.5 - p[i]) / (p[i + 1] - p[i]) * (year[i + 1] - year[i]), -1)
+}
+
+typical <- read_csv("results/main_curves.csv", show_col_types = FALSE) |>
+  filter(line == "typical region")
+table_curves <- typical |>
+  filter(year %in% c(-3000, -1000, 0, 1000, 1500)) |>
+  mutate(year = paste0("p_", if_else(year < 0, paste0(-year, "bce"), paste0(year, "ce"))), mean = round(mean, 2)) |>
+  select(question, year, mean) |>
+  pivot_wider(names_from = year, values_from = mean) |>
+  left_join(typical |> group_by(question) |> summarise(year_50pct = year_at_half(year, mean)), by = "question") |>
+  arrange(match(question, all_questions))
+write_csv(table_curves, "tables/curves_typical_region.csv")
+print(table_curves, n = Inf)
+```
+
+```{r numbers_results}
+numbers_results <- tribble(
+  ~key, ~value, ~description,
+  "fits", nrow(diagnostics), "models fitted (main, + Abrahamic, + texts, and the grouped questions one by one)",
+  "fits_divergences", sum(diagnostics$divergences), "divergent transitions, all fits",
+  "fits_max_rhat", round(max(diagnostics$max_rhat), 3), "largest R-hat, all fits",
+  "fits_min_ess_bulk", round(min(diagnostics$min_ess_bulk)),
+    paste("smallest bulk ESS, all fits:", with(diagnostics, paste(model, question)[which.min(min_ess_bulk)])),
+  "fits_min_ess_tail", round(min(diagnostics$min_ess_tail)),
+    paste("smallest tail ESS, all fits:", with(diagnostics, paste(model, question)[which.min(min_ess_tail)]))
+)
+numbers_results
+```
+
+# All numbers
+
+```{r numbers}
+numbers <- bind_rows(numbers_sample, numbers_answers, numbers_results)
+write_csv(numbers, "tables/numbers.csv")
+print(numbers, n = Inf, width = Inf)
+```

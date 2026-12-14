@@ -1,0 +1,277 @@
+---
+title: "Ising model (bgms)"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+Network of direct links between the 36 questions, on the relations sample (`common.R`, from
+`preprocessing/5_relations_sample.py`): the same 316 groups as the latent class and MIRT models. Question: which features go together
+once all the other questions are taken into account?
+
+**Model.** P(x) ~ exp(sum_i main_i x_i + sum_{i<j} w_ij x_i x_j), with x = 1 (Yes) or 0 (No). There are no latent
+variables. The link w_ij is the change in the log-odds of "Yes" on question i when j goes from No to Yes, with the other 34
+answers held fixed. w = 0: no direct link. (bgms reports w / 2; everything here is w.)
+
+**Fitting.** Bayesian, with bgms, using its default priors: each of the 630 possible links is present with prior probability
+0.5, and has a normal(0, 1) prior on the bgms scale (w / 2) if present. bgms uses a pseudo-likelihood, so uncertainties are
+approximate. Missing answers (4%) are imputed during sampling (assumes missing at random).
+
+**Reading the links.** Inclusion Bayes factor (BF) per link: *present* if BF > 10, *absent* if BF < 1/10, otherwise
+*undecided*. Undecided is not the same as absent.
+
+Run from inside `relations/`. Fits are saved in `fits/ising/` and refitted when the input changes (about 15 minutes
+each for the two main fits).
+
+```{r setup, message = FALSE}
+source("common.R")  # input, question order, fit cache (loads tidyverse)
+library(bgms)
+
+theme_set(theme_bw(base_size = 11))
+fit_dir <- fits_dir("ising", inputs = c("groups", "entries"))  # entries: the Abrahamic node
+fig_dir <- "fig/ising"
+out_dir <- "data/ising"
+dir.create(fig_dir, recursive = TRUE, showWarnings = FALSE)
+dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+
+iter <- 10000
+warmup <- 2000
+bf_threshold <- 10
+
+```
+
+# Data
+
+```{r data}
+shared <- read_csv(input_files[["groups"]], show_col_types = FALSE)        # one row per group: entry_id + 36 answers
+questions <- read_csv(input_files[["questions"]], show_col_types = FALSE)  # one row per question (column of shared)
+entries <- read_csv(input_files[["entries"]], show_col_types = FALSE)      # one row per group, same order as shared
+stopifnot(identical(names(shared)[-1], questions$column), identical(shared$entry_id, entries$entry_id))
+
+x <- as.matrix(shared[-1])
+colnames(x) <- questions$question_short
+family <- set_names(if_else(questions$family == "mon", "monitoring", "high god"), questions$question_short)
+c(groups = nrow(x), questions = ncol(x), possible_links = choose(ncol(x), 2), missing = round(mean(is.na(x)), 3))
+```
+
+# Fit
+
+```{r fit}
+fit <- cached(fit_dir, "groups", bgm(x, variable_type = "ordinal", edge_selection = TRUE, na_action = "impute", iter = iter,
+                            warmup = warmup, chains = 4, seed = 2, display_progress = "none", verbose = FALSE))
+```
+
+# Did it converge?
+
+The four chains should agree (R-hat close to 1, below 1.01) with enough independent draws (n_eff, at least several hundred).
+Divergences, tree depth hits and a low E-BFMI (below 0.3) are signs that the sampler got into trouble.
+
+```{r convergence}
+s <- summary(fit)
+map(list(`main effects` = s$main, links = s$pairwise, `link present or not` = s$indicator),
+    \(d) tibble(parameters = nrow(d), max_rhat = max(d$Rhat, na.rm = TRUE), min_n_eff = min(d$n_eff, na.rm = TRUE),
+                no_rhat = sum(is.na(d$Rhat)))) |>
+  list_rbind(names_to = "what") |>
+  knitr::kable(digits = c(0, 0, 4, 0, 0))
+
+as_tibble(fit$nuts_diag$summary) |> knitr::kable(digits = 2)
+```
+
+`no_rhat`: links that (almost) never switched between present and absent, so R-hat is not defined for them.
+
+Verdicts per link, and how many are *fragile* (so close to a BF threshold that a rerun could change them):
+
+```{r verdicts}
+v <- verdicts(fit, evidence_threshold = bf_threshold)
+as_tibble(v) |> count(verdict, fragile) |> pivot_wider(names_from = fragile, values_from = n, values_fill = 0, names_prefix = "fragile_") |>
+  knitr::kable()
+```
+
+# Does it describe the data?
+
+Data simulated from the fitted model (one data set of 316 groups for each of 500 posterior draws), against the observed share
+"Yes" of each question and the correlation of each pair of questions.
+
+```{r simulate}
+sims <- cached(fit_dir, "simulated", simulate(fit, nsim = nrow(x), method = "posterior-sample", ndraws = 500, seed = 1,
+                                     display_progress = "none"))
+pairs <- which(upper.tri(diag(ncol(x))), arr.ind = TRUE)
+pair_cor <- function(m) suppressWarnings(cor(m, use = "pairwise.complete.obs"))[pairs]
+
+sim_yes <- sapply(sims, colMeans)
+sim_cor <- sapply(sims, pair_cor)
+fit_check <- bind_rows(
+  tibble(what = "share Yes", observed = colMeans(x, na.rm = TRUE), model = rowMeans(sim_yes),
+         low = apply(sim_yes, 1, quantile, 0.025), high = apply(sim_yes, 1, quantile, 0.975)),
+  tibble(what = "correlation of two questions", observed = pair_cor(x), model = rowMeans(sim_cor, na.rm = TRUE),
+         low = apply(sim_cor, 1, quantile, 0.025, na.rm = TRUE), high = apply(sim_cor, 1, quantile, 0.975, na.rm = TRUE))) |>
+  mutate(what = fct_inorder(what), inside = observed >= low & observed <= high)
+
+fit_check |>
+  filter(!is.na(observed)) |>
+  summarise(n = n(), r = cor(observed, model), mean_abs_difference = mean(abs(observed - model)),
+            inside_95_interval = mean(inside), .by = what) |>
+  knitr::kable(digits = 3)
+```
+
+```{r fit-check, fig.width = 9, fig.height = 4.5}
+p <- fit_check |>
+  filter(!is.na(observed)) |>
+  ggplot(aes(observed, model)) +
+  geom_abline(color = "grey60") +
+  geom_linerange(aes(ymin = low, ymax = high), color = "grey75", linewidth = 0.3, alpha = 0.5) +
+  geom_point(size = 1.2, color = "#2a78d6") +
+  facet_wrap(~ what, scales = "free") +
+  labs(x = "observed", y = "model (mean and 95% interval)", title = "Does the Ising model reproduce the data?")
+ggsave(file.path(fig_dir, "fit_check.png"), p, width = 9, height = 4.5, dpi = 200)
+p
+```
+
+# Does the prior matter?
+
+The verdicts under narrower and wider priors on the links (0.4 to 2.5 times the default scale; built-in check, with four
+short refits).
+
+```{r prior-sensitivity}
+prior_check <- cached(fit_dir, "prior_sensitivity", prior_sensitivity_check(fit, evidence_threshold = bf_threshold, seed = 1))
+print(prior_check)
+```
+
+# Links
+
+A link is *present* if BF > 10 under the default prior. It is *robust* if it is present under all five priors of the check above.
+
+```{r link-functions}
+link_table <- function(fit, prior_check, x, family) {
+  W <- 2 * fit$posterior_mean_pairwise
+  v <- as_tibble(verdicts(fit, evidence_threshold = bf_threshold))
+  by_prior <- as.data.frame(prior_check$edges)
+  robust <- rowSums(select(by_prior, starts_with("verdict_x")) == "presence") == 5
+  pairs <- which(upper.tri(W), arr.ind = TRUE)
+  out <- tibble(q1 = colnames(W)[pairs[, 1]], q2 = colnames(W)[pairs[, 2]], link = W[pairs], name = paste0(q1, "-", q2))
+  stopifnot(setequal(out$name, v$parameter), setequal(out$name, by_prior$edge))
+  out |>
+    bind_cols(v[match(out$name, v$parameter), c("pip", "log_bf", "verdict", "fragile")]) |>
+    mutate(robust = robust[match(name, by_prior$edge)] & verdict == "presence",
+           block = if_else(family[q1] == family[q2], paste("within", family[q1]), map2_chr(family[q1], family[q2], \(a, b) paste(sort(c(a, b)), collapse = " - "))),
+           observed_cor = suppressWarnings(cor(x, use = "pairwise.complete.obs"))[pairs]) |>
+    select(-name) |>
+    arrange(desc(abs(link)))
+}
+
+stopifnot(setequal(topic_order, colnames(x)))
+
+# lower triangle: each pair once. Hatched = present, but not under all five priors
+plot_links <- function(links, order, family, title) {
+  d <- links |>
+    mutate(a = match(q1, order), b = match(q2, order), col = pmin(a, b), row = pmax(a, b))
+  present <- filter(d, verdict == "presence")
+  hatch <- present |>
+    filter(!robust) |>
+    select(col, row) |>
+    crossing(shift = c(-0.5, 0, 0.5)) |>
+    mutate(x0 = col + pmax(-0.5, -0.5 + shift), x1 = col + pmin(0.5, 0.5 + shift),
+           y0 = row + 0.5 - pmax(0, -shift), y1 = row - 0.5 + pmax(0, shift))
+  ends <- head(cumsum(rle(unname(family[order]))$lengths), -1) + 0.5
+  n <- length(order)
+  ggplot(d, aes(col, row)) +
+    geom_tile(fill = "white", color = "grey90", linewidth = 0.2) +
+    geom_tile(data = present, aes(fill = link), color = "grey90", linewidth = 0.2) +
+    geom_segment(data = hatch, aes(x = x0, xend = x1, y = y0, yend = y1), color = "grey25", linewidth = 0.3) +
+    annotate("segment", x = ends, xend = ends, y = ends, yend = n + 0.5) +
+    annotate("segment", x = 0.5, xend = ends, y = ends, yend = ends) +
+    scale_fill_gradient2(low = "#2a78d6", mid = "#f7f7f5", high = "#eb6834", limits = c(-4, 4), oob = scales::squish,
+                         name = "link\n(log-odds)") +
+    scale_x_continuous(breaks = seq_len(n - 1), labels = order[-n], expand = expansion(add = 0.1)) +
+    scale_y_reverse(breaks = 2:n, labels = order[-1], expand = expansion(add = 0.1)) +
+    coord_fixed() +
+    labs(x = NULL, y = NULL, title = title,
+         subtitle = paste0("Coloured: link present (BF > 10) under all five priors. Hatched: present under the default prior, but not under all five.\n",
+                           "White: undecided or absent under the default prior.")) +
+    theme(axis.text.x = element_text(angle = 60, hjust = 1), panel.grid = element_blank(), panel.border = element_blank(),
+          axis.ticks = element_blank(), legend.position = "inside", legend.position.inside = c(0.85, 0.75))
+}
+```
+
+```{r links}
+links <- link_table(fit, prior_check, x, family)
+write_csv(links, file.path(out_dir, "links.csv"))
+links |>
+  mutate(status = case_when(robust ~ "present, robust", verdict == "presence" ~ "present, depends on prior", .default = as.character(verdict))) |>
+  count(block, status) |>
+  pivot_wider(names_from = status, values_from = n, values_fill = 0) |>
+  knitr::kable()
+```
+
+Links that are present, strongest first (`link` in log-odds; `observed_cor` = plain correlation in the data):
+
+```{r links-table}
+links |> filter(verdict == "presence") |> select(block, q1, q2, link, pip, robust, observed_cor) |> knitr::kable(digits = 2)
+```
+
+Questions in the same order as in the latent class profiles and the MIRT loadings:
+
+```{r links-plot, fig.width = 10, fig.height = 10}
+p <- plot_links(links, topic_order, family, "Direct links between questions (Ising)")
+ggsave(file.path(fig_dir, "links.png"), p, width = 10, height = 10, dpi = 200)
+p
+```
+
+# With Abrahamic as a node
+
+The same model with one more 0/1 variable: whether the group is Abrahamic (Christian, Islamic or Jewish). The links between the
+questions are now links *given* that answer as well. A link that was only there because Abrahamic groups differ from other groups on
+both questions should shrink. This assumes that the links themselves are the same in Abrahamic and other groups.
+
+```{r fit-abrahamic}
+stopifnot(identical(entries$entry_id, shared$entry_id), !anyNA(entries$abrahamic))
+x_abr <- cbind(x, Abrahamic = entries$abrahamic)
+family_abr <- c(family, Abrahamic = "Abrahamic")
+fit_abr <- cached(fit_dir, "groups_abrahamic", bgm(x_abr, variable_type = "ordinal", edge_selection = TRUE, na_action = "impute", iter = iter,
+                                          warmup = warmup, chains = 4, seed = 3, display_progress = "none", verbose = FALSE))
+s_abr <- summary(fit_abr)
+tibble(max_rhat = max(s_abr$main$Rhat, s_abr$pairwise$Rhat, s_abr$indicator$Rhat, na.rm = TRUE),
+       min_n_eff = min(s_abr$main$n_eff, s_abr$pairwise$n_eff, s_abr$indicator$n_eff, na.rm = TRUE)) |>
+  bind_cols(as_tibble(fit_abr$nuts_diag$summary)) |>
+  knitr::kable(digits = 3)
+```
+
+```{r links-abrahamic}
+prior_check_abr <- cached(fit_dir, "prior_sensitivity_abrahamic",
+                          suppressWarnings(prior_sensitivity_check(fit_abr, evidence_threshold = bf_threshold, seed = 1)))
+links_abr <- link_table(fit_abr, prior_check_abr, x_abr, family_abr)
+write_csv(links_abr, file.path(out_dir, "links_abrahamic.csv"))
+```
+
+Direct links of the Abrahamic node:
+
+```{r abrahamic-node}
+links_abr |>
+  filter(q2 == "Abrahamic", verdict == "presence") |>
+  select(question = q1, link, pip, robust, observed_cor) |>
+  knitr::kable(digits = 2)
+```
+
+```{r links-abrahamic-plot, fig.width = 10, fig.height = 10}
+p <- plot_links(links_abr, c(topic_order, "Abrahamic"), family_abr, "Direct links between questions, with Abrahamic as a node (Ising)")
+ggsave(file.path(fig_dir, "links_abrahamic.png"), p, width = 10, height = 10, dpi = 200)
+p
+```
+
+What changes between the questions? `link` and `robust` without and with the Abrahamic node, for links that are present in at least one of
+the two models; largest changes first:
+
+```{r compare-abrahamic}
+both <- links |>
+  select(block, q1, q2, link, verdict, robust) |>
+  inner_join(select(links_abr, q1, q2, link, verdict, robust), by = c("q1", "q2"), suffix = c("", "_abr"))
+stopifnot(nrow(both) == nrow(links))
+write_csv(both, file.path(out_dir, "links_with_without_abrahamic.csv"))
+both |> count(block, without = verdict, with = verdict_abr) |> knitr::kable()
+both |>
+  filter(verdict == "presence" | verdict_abr == "presence") |>
+  arrange(desc(abs(link - link_abr))) |>
+  head(25) |>
+  knitr::kable(digits = 2)
+```

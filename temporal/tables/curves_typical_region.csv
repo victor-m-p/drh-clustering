@@ -1,0 +1,35 @@
+question,p_3000bce,p_1000bce,p_0ce,p_1000ce,p_1500ce,year_50pct
+supernatural monitoring present,0.91,0.85,0.81,0.76,0.73,NA
+supreme high god present,0.52,0.77,0.86,0.92,0.94,NA
+murder coreligionists,0.71,0.77,0.79,0.81,0.81,NA
+murder out-group,0.48,0.63,0.7,0.77,0.79,-2770
+non-lethal fighting,0.26,0.53,0.68,0.8,0.84,-1170
+prosocial norm adherence,0.82,0.89,0.91,0.92,0.92,NA
+lying,0.53,0.78,0.86,0.92,0.93,NA
+honouring oaths,0.91,0.91,0.9,0.88,0.87,NA
+property crimes,0.69,0.82,0.86,0.89,0.91,NA
+economic fairness,0.24,0.52,0.68,0.81,0.86,-1130
+gossiping,0.11,0.41,0.64,0.83,0.88,-610
+laziness,0.3,0.58,0.72,0.83,0.87,-1510
+shirking risk,0.26,0.47,0.6,0.71,0.76,-780
+disrespecting elders,0.7,0.81,0.85,0.88,0.89,NA
+sex,0.45,0.69,0.8,0.87,0.89,-2540
+ritual observance,0.96,0.95,0.94,0.92,0.91,NA
+performance of rituals,0.96,0.96,0.96,0.95,0.94,NA
+taboos,0.76,0.83,0.85,0.86,0.87,NA
+personal hygiene,0.58,0.63,0.66,0.68,0.69,NA
+sorcery,0.23,0.54,0.72,0.84,0.89,-1230
+conversion non-religionists,0.02,0.2,0.51,0.81,0.9,-30
+knowledge this world,0.91,0.94,0.95,0.96,0.96,NA
+causal efficacy the world,0.93,0.93,0.92,0.91,0.9,NA
+indirect causal efficacy the world,0.93,0.87,0.81,0.74,0.7,NA
+communicates with living,0.83,0.85,0.86,0.86,0.85,NA
+is unquestionably good,0.11,0.54,0.8,0.93,0.96,-1120
+positive emotion,0.83,0.86,0.86,0.86,0.86,NA
+negative emotion,0.87,0.78,0.71,0.63,0.58,NA
+is anthropomorphic,0.89,0.81,0.74,0.66,0.61,NA
+possesses hunger,0.78,0.47,0.29,0.16,0.11,-1160
+is sky deity,0.93,0.77,0.63,0.45,0.37,720
+is chthonic,0.52,0.26,0.16,0.09,0.07,-2810
+permissible to worship other god?,0.98,0.83,0.59,0.3,0.19,290
+elite ties,0.76,0.6,0.5,0.41,0.36,50

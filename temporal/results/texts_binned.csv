@@ -1,0 +1,571 @@
+question,kind,year,share,n
+causal efficacy the world,groups,-2750,1,2
+causal efficacy the world,groups,-2250,1,1
+causal efficacy the world,groups,-1750,1,9
+causal efficacy the world,groups,-1250,1,8
+causal efficacy the world,groups,-750,1,18
+causal efficacy the world,groups,-250,0.9047619047619048,21
+causal efficacy the world,groups,250,0.9069767441860465,43
+causal efficacy the world,groups,750,0.9428571428571428,35
+causal efficacy the world,groups,1250,0.9354838709677419,31
+causal efficacy the world,texts,-1750,0.8888888888888888,9
+causal efficacy the world,texts,-1250,0.9,10
+causal efficacy the world,texts,-750,0.95,20
+causal efficacy the world,texts,-250,0.9047619047619048,21
+causal efficacy the world,texts,250,0.8947368421052632,19
+causal efficacy the world,texts,750,0.9375,16
+causal efficacy the world,texts,1250,1,19
+communicates with living,groups,-2750,0.5,2
+communicates with living,groups,-2250,1,1
+communicates with living,groups,-1750,1,9
+communicates with living,groups,-1250,1,5
+communicates with living,groups,-750,0.9375,16
+communicates with living,groups,-250,0.8,20
+communicates with living,groups,250,0.8857142857142857,35
+communicates with living,groups,750,0.8787878787878788,33
+communicates with living,groups,1250,0.8620689655172414,29
+communicates with living,texts,-1750,0.5,8
+communicates with living,texts,-1250,0.6666666666666667,9
+communicates with living,texts,-750,0.8888888888888888,18
+communicates with living,texts,-250,0.7777777777777778,18
+communicates with living,texts,250,0.8333333333333334,18
+communicates with living,texts,750,0.6875,16
+communicates with living,texts,1250,0.8947368421052632,19
+conversion non-religionists,groups,-2750,0,3
+conversion non-religionists,groups,-2250,0,3
+conversion non-religionists,groups,-1750,0.16666666666666669,6
+conversion non-religionists,groups,-1250,0,8
+conversion non-religionists,groups,-750,0.052631578947368425,19
+conversion non-religionists,groups,-250,0.2666666666666667,15
+conversion non-religionists,groups,250,0.7419354838709677,31
+conversion non-religionists,groups,750,0.8518518518518519,27
+conversion non-religionists,groups,1250,0.7727272727272727,22
+conversion non-religionists,texts,-2250,0,2
+conversion non-religionists,texts,-1750,0,7
+conversion non-religionists,texts,-1250,0,5
+conversion non-religionists,texts,-750,0,10
+conversion non-religionists,texts,-250,0,13
+conversion non-religionists,texts,250,0.3888888888888889,18
+conversion non-religionists,texts,750,1,10
+conversion non-religionists,texts,1250,0.7647058823529411,17
+disrespecting elders,groups,-2750,1,3
+disrespecting elders,groups,-2250,1,1
+disrespecting elders,groups,-1750,0.8571428571428571,7
+disrespecting elders,groups,-1250,0.875,8
+disrespecting elders,groups,-750,0.6923076923076923,13
+disrespecting elders,groups,-250,0.75,20
+disrespecting elders,groups,250,0.8666666666666667,30
+disrespecting elders,groups,750,0.9230769230769231,26
+disrespecting elders,groups,1250,0.9565217391304348,23
+disrespecting elders,texts,-2250,0.5,2
+disrespecting elders,texts,-1750,0.42857142857142855,7
+disrespecting elders,texts,-1250,0.25,4
+disrespecting elders,texts,-750,0.5,8
+disrespecting elders,texts,-250,0.42857142857142855,14
+disrespecting elders,texts,250,0.6842105263157895,19
+disrespecting elders,texts,750,0.7777777777777778,9
+disrespecting elders,texts,1250,0.9375,16
+economic fairness,groups,-2750,0.5,2
+economic fairness,groups,-2250,1,3
+economic fairness,groups,-1750,0.7142857142857143,7
+economic fairness,groups,-1250,0.5714285714285714,7
+economic fairness,groups,-750,0.26666666666666666,15
+economic fairness,groups,-250,0.4375,16
+economic fairness,groups,250,0.7692307692307693,26
+economic fairness,groups,750,0.8571428571428571,28
+economic fairness,groups,1250,0.9,20
+economic fairness,texts,-2250,0.5,2
+economic fairness,texts,-1750,0.28571428571428575,7
+economic fairness,texts,-1250,0.25,4
+economic fairness,texts,-750,0.7272727272727273,11
+economic fairness,texts,-250,0.2666666666666667,15
+economic fairness,texts,250,0.4375,16
+economic fairness,texts,750,0.8888888888888888,9
+economic fairness,texts,1250,0.9411764705882353,17
+elite ties,groups,-2750,0.5,2
+elite ties,groups,-2250,0,1
+elite ties,groups,-1750,0.7,10
+elite ties,groups,-1250,0.5,8
+elite ties,groups,-750,0.55,20
+elite ties,groups,-250,0.6363636363636364,22
+elite ties,groups,250,0.31818181818181823,44
+elite ties,groups,750,0.5142857142857142,35
+elite ties,groups,1250,0.3235294117647059,34
+elite ties,texts,-2250,1,1
+elite ties,texts,-1750,0.0909090909090909,11
+elite ties,texts,-1250,0.7,10
+elite ties,texts,-750,0.45,20
+elite ties,texts,-250,0.52,25
+elite ties,texts,250,0.4347826086956522,23
+elite ties,texts,750,0.1764705882352941,17
+elite ties,texts,1250,0.25,20
+gossiping,groups,-2750,0.5,2
+gossiping,groups,-2250,1,1
+gossiping,groups,-1750,0.6,5
+gossiping,groups,-1250,0.5,6
+gossiping,groups,-750,0.2857142857142857,14
+gossiping,groups,-250,0.11111111111111109,9
+gossiping,groups,250,0.7777777777777778,27
+gossiping,groups,750,0.8,25
+gossiping,groups,1250,0.9090909090909091,22
+gossiping,texts,-2250,0.5,2
+gossiping,texts,-1750,0,4
+gossiping,texts,-1250,0.25,4
+gossiping,texts,-750,0.5,8
+gossiping,texts,-250,0.07142857142857144,14
+gossiping,texts,250,0.5294117647058824,17
+gossiping,texts,750,0.8888888888888888,9
+gossiping,texts,1250,0.9411764705882353,17
+honouring oaths,groups,-2750,1,3
+honouring oaths,groups,-2250,1,3
+honouring oaths,groups,-1750,0.875,8
+honouring oaths,groups,-1250,1,11
+honouring oaths,groups,-750,0.9473684210526315,19
+honouring oaths,groups,-250,0.9130434782608695,23
+honouring oaths,groups,250,0.90625,32
+honouring oaths,groups,750,0.8928571428571429,28
+honouring oaths,groups,1250,0.8695652173913044,23
+honouring oaths,texts,-2250,0.5,2
+honouring oaths,texts,-1750,0.8571428571428571,7
+honouring oaths,texts,-1250,1,5
+honouring oaths,texts,-750,0.9166666666666666,12
+honouring oaths,texts,-250,0.5,14
+honouring oaths,texts,250,0.6111111111111112,18
+honouring oaths,texts,750,0.9,10
+honouring oaths,texts,1250,1,17
+indirect causal efficacy the world,groups,-2750,1,2
+indirect causal efficacy the world,groups,-1750,0.8571428571428571,7
+indirect causal efficacy the world,groups,-1250,1,5
+indirect causal efficacy the world,groups,-750,1,14
+indirect causal efficacy the world,groups,-250,0.9411764705882353,17
+indirect causal efficacy the world,groups,250,0.875,40
+indirect causal efficacy the world,groups,750,0.5625,32
+indirect causal efficacy the world,groups,1250,0.6774193548387097,31
+indirect causal efficacy the world,texts,-1750,1,9
+indirect causal efficacy the world,texts,-1250,0.875,8
+indirect causal efficacy the world,texts,-750,0.7333333333333334,15
+indirect causal efficacy the world,texts,-250,0.875,16
+indirect causal efficacy the world,texts,250,0.6875,16
+indirect causal efficacy the world,texts,750,0.5714285714285714,14
+indirect causal efficacy the world,texts,1250,0.8947368421052632,19
+is anthropomorphic,groups,-2750,1,2
+is anthropomorphic,groups,-2250,1,1
+is anthropomorphic,groups,-1750,0.9,10
+is anthropomorphic,groups,-1250,1,5
+is anthropomorphic,groups,-750,0.9473684210526315,19
+is anthropomorphic,groups,-250,0.7307692307692307,26
+is anthropomorphic,groups,250,0.711111111111111,45
+is anthropomorphic,groups,750,0.4848484848484849,33
+is anthropomorphic,groups,1250,0.625,32
+is anthropomorphic,texts,-2250,1,1
+is anthropomorphic,texts,-1750,0.8181818181818182,11
+is anthropomorphic,texts,-1250,0.7,10
+is anthropomorphic,texts,-750,0.6,20
+is anthropomorphic,texts,-250,0.7619047619047619,21
+is anthropomorphic,texts,250,0.52,25
+is anthropomorphic,texts,750,0.5294117647058824,17
+is anthropomorphic,texts,1250,0.4736842105263158,19
+is chthonic,groups,-2750,0.5,2
+is chthonic,groups,-2250,0,1
+is chthonic,groups,-1750,0.3,10
+is chthonic,groups,-1250,0.16666666666666666,6
+is chthonic,groups,-750,0.2777777777777778,18
+is chthonic,groups,-250,0.19047619047619047,21
+is chthonic,groups,250,0.04545454545454547,44
+is chthonic,groups,750,0.11428571428571427,35
+is chthonic,groups,1250,0.08823529411764706,34
+is chthonic,texts,-2250,0,1
+is chthonic,texts,-1750,0.2222222222222222,9
+is chthonic,texts,-1250,0.3,10
+is chthonic,texts,-750,0,20
+is chthonic,texts,-250,0.03999999999999999,25
+is chthonic,texts,250,0.04347826086956523,23
+is chthonic,texts,750,0.3529411764705882,17
+is chthonic,texts,1250,0.4,20
+is sky deity,groups,-2750,1,2
+is sky deity,groups,-2250,1,1
+is sky deity,groups,-1750,0.9,10
+is sky deity,groups,-1250,1,5
+is sky deity,groups,-750,0.631578947368421,19
+is sky deity,groups,-250,0.7692307692307693,26
+is sky deity,groups,250,0.5217391304347826,46
+is sky deity,groups,750,0.38888888888888895,36
+is sky deity,groups,1250,0.4242424242424242,33
+is sky deity,texts,-2250,1,1
+is sky deity,texts,-1750,0.7,10
+is sky deity,texts,-1250,0.8,10
+is sky deity,texts,-750,0.55,20
+is sky deity,texts,-250,0.8181818181818181,22
+is sky deity,texts,250,0.55,20
+is sky deity,texts,750,0.5882352941176471,17
+is sky deity,texts,1250,0.7894736842105263,19
+is unquestionably good,groups,-2750,0,2
+is unquestionably good,groups,-2250,0,1
+is unquestionably good,groups,-1750,0.5555555555555556,9
+is unquestionably good,groups,-1250,0.6,5
+is unquestionably good,groups,-750,0.4117647058823529,17
+is unquestionably good,groups,-250,0.631578947368421,19
+is unquestionably good,groups,250,0.9047619047619048,42
+is unquestionably good,groups,750,0.9411764705882353,34
+is unquestionably good,groups,1250,1,32
+is unquestionably good,texts,-2250,0,1
+is unquestionably good,texts,-1750,0.25,8
+is unquestionably good,texts,-1250,0.75,8
+is unquestionably good,texts,-750,0.33333333333333337,18
+is unquestionably good,texts,-250,0.5882352941176471,17
+is unquestionably good,texts,250,0.9,20
+is unquestionably good,texts,750,1,17
+is unquestionably good,texts,1250,1,20
+knowledge this world,groups,-2750,1,2
+knowledge this world,groups,-2250,1,1
+knowledge this world,groups,-1750,1,10
+knowledge this world,groups,-1250,1,9
+knowledge this world,groups,-750,1,18
+knowledge this world,groups,-250,0.9166666666666666,24
+knowledge this world,groups,250,0.9555555555555556,45
+knowledge this world,groups,750,1,35
+knowledge this world,groups,1250,1,35
+knowledge this world,texts,-2250,1,1
+knowledge this world,texts,-1750,0.7777777777777778,9
+knowledge this world,texts,-1250,1,9
+knowledge this world,texts,-750,1,17
+knowledge this world,texts,-250,0.9523809523809523,21
+knowledge this world,texts,250,0.85,20
+knowledge this world,texts,750,1,16
+knowledge this world,texts,1250,1,19
+laziness,groups,-2750,1,2
+laziness,groups,-2250,1,1
+laziness,groups,-1750,0.6666666666666666,6
+laziness,groups,-1250,0.5,4
+laziness,groups,-750,0.46153846153846156,13
+laziness,groups,-250,0.5333333333333333,15
+laziness,groups,250,0.7586206896551724,29
+laziness,groups,750,0.9259259259259259,27
+laziness,groups,1250,0.9047619047619048,21
+laziness,texts,-2250,0,1
+laziness,texts,-1750,0.16666666666666666,6
+laziness,texts,-1250,0.25,4
+laziness,texts,-750,0.375,8
+laziness,texts,-250,0.28571428571428575,14
+laziness,texts,250,0.6111111111111112,18
+laziness,texts,750,0.8888888888888888,9
+laziness,texts,1250,1,17
+lying,groups,-2750,1,2
+lying,groups,-2250,1,2
+lying,groups,-1750,0.8571428571428571,7
+lying,groups,-1250,0.875,8
+lying,groups,-750,0.6,15
+lying,groups,-250,0.8333333333333334,18
+lying,groups,250,0.90625,32
+lying,groups,750,0.9259259259259259,27
+lying,groups,1250,0.9565217391304348,23
+lying,texts,-2250,0.5,2
+lying,texts,-1750,0.7142857142857143,7
+lying,texts,-1250,0.5,4
+lying,texts,-750,0.7272727272727273,11
+lying,texts,-250,0.5,14
+lying,texts,250,0.7058823529411765,17
+lying,texts,750,0.8888888888888888,9
+lying,texts,1250,1,17
+murder coreligionists,groups,-2750,1,2
+murder coreligionists,groups,-2250,1,2
+murder coreligionists,groups,-1750,0.75,8
+murder coreligionists,groups,-1250,0.8571428571428571,7
+murder coreligionists,groups,-750,0.8888888888888888,18
+murder coreligionists,groups,-250,0.631578947368421,19
+murder coreligionists,groups,250,0.8709677419354839,31
+murder coreligionists,groups,750,0.8846153846153846,26
+murder coreligionists,groups,1250,0.75,24
+murder coreligionists,texts,-2250,0.5,2
+murder coreligionists,texts,-1750,0,5
+murder coreligionists,texts,-1250,0.33333333333333337,3
+murder coreligionists,texts,-750,0.5454545454545454,11
+murder coreligionists,texts,-250,0.3571428571428571,14
+murder coreligionists,texts,250,0.6111111111111112,18
+murder coreligionists,texts,750,0.6666666666666666,9
+murder coreligionists,texts,1250,0.8235294117647058,17
+murder out-group,groups,-2750,0.6666666666666666,3
+murder out-group,groups,-2250,1,1
+murder out-group,groups,-1750,0.5714285714285714,7
+murder out-group,groups,-1250,0.25,4
+murder out-group,groups,-750,0.7857142857142857,14
+murder out-group,groups,-250,0.5555555555555556,18
+murder out-group,groups,250,0.8333333333333333,30
+murder out-group,groups,750,0.8461538461538461,26
+murder out-group,groups,1250,0.7083333333333333,24
+murder out-group,texts,-2250,0,1
+murder out-group,texts,-1750,0.2,5
+murder out-group,texts,-1250,0.33333333333333337,3
+murder out-group,texts,-750,0.39999999999999997,10
+murder out-group,texts,-250,0.1,10
+murder out-group,texts,250,0.47058823529411764,17
+murder out-group,texts,750,0.6666666666666666,9
+murder out-group,texts,1250,0.8823529411764706,17
+negative emotion,groups,-2750,1,2
+negative emotion,groups,-2250,1,1
+negative emotion,groups,-1750,1,8
+negative emotion,groups,-1250,0.8,5
+negative emotion,groups,-750,0.875,16
+negative emotion,groups,-250,0.9411764705882353,17
+negative emotion,groups,250,0.7368421052631579,38
+negative emotion,groups,750,0.696969696969697,33
+negative emotion,groups,1250,0.6,30
+negative emotion,texts,-1750,1,9
+negative emotion,texts,-1250,0.8333333333333334,6
+negative emotion,texts,-750,0.8333333333333333,18
+negative emotion,texts,-250,0.6842105263157895,19
+negative emotion,texts,250,0.4,20
+negative emotion,texts,750,0.5294117647058825,17
+negative emotion,texts,1250,0.7894736842105263,19
+non-lethal fighting,groups,-2750,1,2
+non-lethal fighting,groups,-2250,1,1
+non-lethal fighting,groups,-1750,0.6666666666666666,6
+non-lethal fighting,groups,-1250,0.25,4
+non-lethal fighting,groups,-750,0.33333333333333337,15
+non-lethal fighting,groups,-250,0.3076923076923077,13
+non-lethal fighting,groups,250,0.7391304347826086,23
+non-lethal fighting,groups,750,0.9583333333333334,24
+non-lethal fighting,groups,1250,0.8181818181818182,22
+non-lethal fighting,texts,-2250,0,1
+non-lethal fighting,texts,-1750,0.2,5
+non-lethal fighting,texts,-1250,0,3
+non-lethal fighting,texts,-750,0.42857142857142855,7
+non-lethal fighting,texts,-250,0,14
+non-lethal fighting,texts,250,0.47058823529411764,17
+non-lethal fighting,texts,750,0.8888888888888888,9
+non-lethal fighting,texts,1250,0.7857142857142857,14
+performance of rituals,groups,-2750,1,4
+performance of rituals,groups,-2250,1,3
+performance of rituals,groups,-1750,1,7
+performance of rituals,groups,-1250,1,12
+performance of rituals,groups,-750,1,21
+performance of rituals,groups,-250,0.9583333333333334,24
+performance of rituals,groups,250,0.9705882352941176,34
+performance of rituals,groups,750,0.9666666666666667,30
+performance of rituals,groups,1250,1,24
+performance of rituals,texts,-2250,1,2
+performance of rituals,texts,-1750,1,7
+performance of rituals,texts,-1250,1,5
+performance of rituals,texts,-750,0.8333333333333333,12
+performance of rituals,texts,-250,0.7692307692307693,13
+performance of rituals,texts,250,0.7894736842105263,19
+performance of rituals,texts,750,1,10
+performance of rituals,texts,1250,1,17
+permissible to worship other god?,groups,-2750,1,2
+permissible to worship other god?,groups,-2250,1,1
+permissible to worship other god?,groups,-1750,0.8888888888888888,9
+permissible to worship other god?,groups,-1250,0.8571428571428571,7
+permissible to worship other god?,groups,-750,0.95,20
+permissible to worship other god?,groups,-250,0.7619047619047619,21
+permissible to worship other god?,groups,250,0.23809523809523805,42
+permissible to worship other god?,groups,750,0.5,34
+permissible to worship other god?,groups,1250,0.15151515151515152,33
+permissible to worship other god?,texts,-1750,1,11
+permissible to worship other god?,texts,-1250,0.9,10
+permissible to worship other god?,texts,-750,0.4736842105263158,19
+permissible to worship other god?,texts,-250,0.6521739130434783,23
+permissible to worship other god?,texts,250,0.5454545454545454,22
+permissible to worship other god?,texts,750,0.1764705882352941,17
+permissible to worship other god?,texts,1250,0.2,20
+personal hygiene,groups,-2750,1,3
+personal hygiene,groups,-2250,1,1
+personal hygiene,groups,-1750,0.8333333333333334,6
+personal hygiene,groups,-1250,0.5,6
+personal hygiene,groups,-750,0.5714285714285714,14
+personal hygiene,groups,-250,0.6111111111111112,18
+personal hygiene,groups,250,0.47826086956521746,23
+personal hygiene,groups,750,0.8846153846153846,26
+personal hygiene,groups,1250,0.7894736842105263,19
+personal hygiene,texts,-2250,0.5,2
+personal hygiene,texts,-1750,0.5714285714285714,7
+personal hygiene,texts,-1250,0.2,5
+personal hygiene,texts,-750,0.5,8
+personal hygiene,texts,-250,0.2666666666666667,15
+personal hygiene,texts,250,0.3888888888888889,18
+personal hygiene,texts,750,0.8888888888888888,9
+personal hygiene,texts,1250,0.9411764705882353,17
+positive emotion,groups,-2750,1,2
+positive emotion,groups,-2250,1,1
+positive emotion,groups,-1750,1,8
+positive emotion,groups,-1250,0.8,5
+positive emotion,groups,-750,0.9375,16
+positive emotion,groups,-250,0.9411764705882353,17
+positive emotion,groups,250,0.8974358974358975,39
+positive emotion,groups,750,0.911764705882353,34
+positive emotion,groups,1250,0.875,32
+positive emotion,texts,-1750,0.625,8
+positive emotion,texts,-1250,1,7
+positive emotion,texts,-750,0.7647058823529411,17
+positive emotion,texts,-250,0.7222222222222222,18
+positive emotion,texts,250,0.6842105263157895,19
+positive emotion,texts,750,0.75,16
+positive emotion,texts,1250,0.95,20
+possesses hunger,groups,-2750,0,1
+possesses hunger,groups,-2250,1,1
+possesses hunger,groups,-1750,0.75,8
+possesses hunger,groups,-1250,0.75,4
+possesses hunger,groups,-750,0.6363636363636364,11
+possesses hunger,groups,-250,0.47058823529411764,17
+possesses hunger,groups,250,0.09756097560975609,41
+possesses hunger,groups,750,0.30303030303030304,33
+possesses hunger,groups,1250,0.1818181818181818,33
+possesses hunger,texts,-1750,0.7777777777777778,9
+possesses hunger,texts,-1250,0.5714285714285714,7
+possesses hunger,texts,-750,0.3076923076923077,13
+possesses hunger,texts,-250,0.10526315789473684,19
+possesses hunger,texts,250,0,20
+possesses hunger,texts,750,0.0588235294117647,17
+possesses hunger,texts,1250,0.2,20
+property crimes,groups,-2750,1,3
+property crimes,groups,-2250,1,2
+property crimes,groups,-1750,0.875,8
+property crimes,groups,-1250,0.8333333333333334,6
+property crimes,groups,-750,1,16
+property crimes,groups,-250,0.7272727272727273,22
+property crimes,groups,250,0.8275862068965517,29
+property crimes,groups,750,0.9629629629629629,27
+property crimes,groups,1250,0.9565217391304348,23
+property crimes,texts,-2250,0.5,2
+property crimes,texts,-1750,0,5
+property crimes,texts,-1250,0.33333333333333337,3
+property crimes,texts,-750,0.7272727272727273,11
+property crimes,texts,-250,0.33333333333333337,15
+property crimes,texts,250,0.6470588235294118,17
+property crimes,texts,750,0.7777777777777778,9
+property crimes,texts,1250,0.9375,16
+prosocial norm adherence,groups,-2750,1,5
+prosocial norm adherence,groups,-2250,1,4
+prosocial norm adherence,groups,-1750,1,10
+prosocial norm adherence,groups,-1250,0.6363636363636364,11
+prosocial norm adherence,groups,-750,0.95,20
+prosocial norm adherence,groups,-250,0.8709677419354839,31
+prosocial norm adherence,groups,250,0.9736842105263158,38
+prosocial norm adherence,groups,750,0.9333333333333333,30
+prosocial norm adherence,groups,1250,0.92,25
+prosocial norm adherence,texts,-2250,0.5,2
+prosocial norm adherence,texts,-1750,0.42857142857142855,7
+prosocial norm adherence,texts,-1250,0.6,5
+prosocial norm adherence,texts,-750,0.8333333333333334,12
+prosocial norm adherence,texts,-250,0.75,16
+prosocial norm adherence,texts,250,0.7,20
+prosocial norm adherence,texts,750,0.9,10
+prosocial norm adherence,texts,1250,1,16
+ritual observance,groups,-2750,1,3
+ritual observance,groups,-2250,1,3
+ritual observance,groups,-1750,0.8888888888888888,9
+ritual observance,groups,-1250,1,13
+ritual observance,groups,-750,1,21
+ritual observance,groups,-250,1,26
+ritual observance,groups,250,0.96875,32
+ritual observance,groups,750,0.8333333333333333,30
+ritual observance,groups,1250,0.96,25
+ritual observance,texts,-2250,1,2
+ritual observance,texts,-1750,0.8571428571428571,7
+ritual observance,texts,-1250,1,5
+ritual observance,texts,-750,0.8333333333333333,12
+ritual observance,texts,-250,0.7142857142857143,14
+ritual observance,texts,250,0.7222222222222222,18
+ritual observance,texts,750,0.9,10
+ritual observance,texts,1250,1,17
+sex,groups,-2750,1,2
+sex,groups,-2250,1,2
+sex,groups,-1750,0.5714285714285714,7
+sex,groups,-1250,0.75,8
+sex,groups,-750,0.8235294117647058,17
+sex,groups,-250,0.6111111111111112,18
+sex,groups,250,0.9310344827586207,29
+sex,groups,750,0.8928571428571429,28
+sex,groups,1250,0.9565217391304348,23
+sex,texts,-2250,1,2
+sex,texts,-1750,0.28571428571428575,7
+sex,texts,-1250,0.5,4
+sex,texts,-750,0.6363636363636364,11
+sex,texts,-250,0.14285714285714288,14
+sex,texts,250,0.5882352941176471,17
+sex,texts,750,0.6666666666666666,9
+sex,texts,1250,0.7647058823529411,17
+shirking risk,groups,-2750,0,2
+shirking risk,groups,-2250,0,1
+shirking risk,groups,-1750,0.6,5
+shirking risk,groups,-1250,0.33333333333333337,3
+shirking risk,groups,-750,0.3,10
+shirking risk,groups,-250,0.5,14
+shirking risk,groups,250,0.5416666666666667,24
+shirking risk,groups,750,0.826086956521739,23
+shirking risk,groups,1250,0.7894736842105263,19
+shirking risk,texts,-2250,0,1
+shirking risk,texts,-1750,0.5,6
+shirking risk,texts,-1250,0.25,4
+shirking risk,texts,-750,0,7
+shirking risk,texts,-250,0.07142857142857144,14
+shirking risk,texts,250,0.29411764705882354,17
+shirking risk,texts,750,0.7777777777777778,9
+shirking risk,texts,1250,0.8,15
+sorcery,groups,-2750,0.33333333333333337,3
+sorcery,groups,-2250,0.6666666666666666,3
+sorcery,groups,-1750,0.6666666666666666,6
+sorcery,groups,-1250,0.6,5
+sorcery,groups,-750,0.5333333333333333,15
+sorcery,groups,-250,0.42105263157894735,19
+sorcery,groups,250,0.9259259259259259,27
+sorcery,groups,750,0.8928571428571429,28
+sorcery,groups,1250,0.8695652173913043,23
+sorcery,texts,-2250,0.5,2
+sorcery,texts,-1750,0.42857142857142855,7
+sorcery,texts,-1250,0.5,4
+sorcery,texts,-750,0.625,8
+sorcery,texts,-250,0.13333333333333336,15
+sorcery,texts,250,0.6111111111111112,18
+sorcery,texts,750,0.8888888888888888,9
+sorcery,texts,1250,0.9411764705882353,17
+supernatural monitoring present,groups,-2750,0.8333333333333334,6
+supernatural monitoring present,groups,-2250,1,5
+supernatural monitoring present,groups,-1750,0.8461538461538461,13
+supernatural monitoring present,groups,-1250,0.9333333333333333,15
+supernatural monitoring present,groups,-750,0.8518518518518519,27
+supernatural monitoring present,groups,-250,0.8936170212765958,47
+supernatural monitoring present,groups,250,0.7627118644067798,59
+supernatural monitoring present,groups,750,0.825,40
+supernatural monitoring present,groups,1250,0.6585365853658536,41
+supernatural monitoring present,texts,-2250,0.6666666666666666,3
+supernatural monitoring present,texts,-1750,0.5,14
+supernatural monitoring present,texts,-1250,0.38461538461538464,13
+supernatural monitoring present,texts,-750,0.5,24
+supernatural monitoring present,texts,-250,0.4130434782608695,46
+supernatural monitoring present,texts,250,0.4181818181818182,55
+supernatural monitoring present,texts,750,0.3703703703703704,27
+supernatural monitoring present,texts,1250,0.3953488372093025,43
+supreme high god present,groups,-2750,0.4,5
+supreme high god present,groups,-2250,0.33333333333333337,3
+supreme high god present,groups,-1750,0.9166666666666666,12
+supreme high god present,groups,-1250,0.75,16
+supreme high god present,groups,-750,0.7241379310344828,29
+supreme high god present,groups,-250,0.8,35
+supreme high god present,groups,250,0.9423076923076923,52
+supreme high god present,groups,750,0.925,40
+supreme high god present,groups,1250,0.9230769230769231,39
+supreme high god present,texts,-2250,0.33333333333333337,3
+supreme high god present,texts,-1750,0.8333333333333334,12
+supreme high god present,texts,-1250,0.7142857142857143,14
+supreme high god present,texts,-750,0.9090909090909091,22
+supreme high god present,texts,-250,0.6410256410256411,39
+supreme high god present,texts,250,0.7428571428571429,35
+supreme high god present,texts,750,0.7083333333333333,24
+supreme high god present,texts,1250,0.875,24
+taboos,groups,-2750,1,2
+taboos,groups,-2250,1,2
+taboos,groups,-1750,1,5
+taboos,groups,-1250,0.8888888888888888,9
+taboos,groups,-750,0.7777777777777778,18
+taboos,groups,-250,0.8636363636363636,22
+taboos,groups,250,0.7586206896551724,29
+taboos,groups,750,0.9333333333333333,30
+taboos,groups,1250,0.9090909090909091,22
+taboos,texts,-2250,0.5,2
+taboos,texts,-1750,0,5
+taboos,texts,-1250,0.6,5
+taboos,texts,-750,0.6666666666666667,12
+taboos,texts,-250,0.14285714285714288,14
+taboos,texts,250,0.5,18
+taboos,texts,750,0.7,10
+taboos,texts,1250,0.8125,16
