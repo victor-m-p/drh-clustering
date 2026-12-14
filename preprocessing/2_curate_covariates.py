@@ -1,6 +1,8 @@
 """
-Step 2 of the preprocessing. Covariates for exploring how beliefs relate to society (not used in the models yet;
-literacy is passed on to model_data.csv).
+Not used in models for the draft as of December 2026.
+
+Step 2 of the preprocessing. Covariates for exploring how beliefs relate to society. Nothing downstream
+reads its outputs (kept while we decide on literacy).
 Only entries in the sample of 1_curate_answers.py (run that first): entries with a yes/no answer to a supreme high
 god or monitoring question, or to one of their parent questions.
 
@@ -153,7 +155,7 @@ entry_covariates = (
     .merge(adherents_pct, on="entry_id", how="left")
 )
 assert len(entry_covariates) == len(entries)
-entry_covariates.to_csv(f"{OUT_DIR}/entry_covariates.csv", index=False)
+# entry_covariates.to_csv(f"{OUT_DIR}/entry_covariates.csv", index=False)
 
 """
 Yes/no covariate questions (constants.covariate_coding).
@@ -198,7 +200,7 @@ for child, parent in covariate_infer_no.items():
     ))
 answers_covariates = pd.concat([answers_covariates] + inferred, ignore_index=True)
 assert np.isclose(answers_covariates["weight"].sum(), len(answers_covariates[["entry_id", "question_id"]].drop_duplicates()))
-answers_covariates.to_csv(f"{OUT_DIR}/answers_covariates.csv", index=False)
+# answers_covariates.to_csv(f"{OUT_DIR}/answers_covariates.csv", index=False)
 
 print(answers_covariates.assign(poll=answers_covariates["poll_name"].str.contains("Group").map({True: "group", False: "text"}))
       .groupby(["question_short", "poll", "inferred"])["entry_id"].nunique().unstack(["poll", "inferred"], fill_value=0))

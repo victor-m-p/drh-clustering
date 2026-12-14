@@ -60,15 +60,12 @@ sample_flow
 
 ```{r numbers_sample}
 all_groups <- filter(all_entries, poll == "group")
-group_entries <- groups |>
-  distinct(entry_id, expert, region, year_from, abrahamic) |>
-  left_join(distinct(read_sample("group"), entry_id, christian), by = "entry_id")
+group_entries <- distinct(groups, entry_id, expert, region, year_from, abrahamic)
 
 entries_per_expert <- count(group_entries, expert, name = "entries")
 western <- filter(group_entries, region != "East Asia")  # Southwest Asia, Europe, Africa
 
-abrahamic_tags <- read_tsv("../preprocessing/tables/coding_traditions_tags.tsv", show_col_types = FALSE) |>
-  filter(tradition %in% c("christian", "islamic", "jewish"))
+abrahamic_tags <- read_tsv("../preprocessing/tables/coding_abrahamic_tags.tsv", show_col_types = FALSE)
 
 numbers_sample <- tribble(
   ~key, ~value, ~description,
@@ -90,8 +87,7 @@ numbers_sample <- tribble(
   "expert_max_groups", max(entries_per_expert$entries), "most groups coded by one expert",
   "abrahamic", sum(group_entries$abrahamic), "Abrahamic groups in the sample",
   "abrahamic_pct", percent(sum(group_entries$abrahamic), nrow(group_entries)), "... percent of the groups",
-  "abrahamic_christian", sum(group_entries$christian), "... of them Christian",
-  "abrahamic_tags", nrow(abrahamic_tags) + 1, "DRH tags coded as Abrahamic (Christian, Islamic, Jewish, and the tag 'Abrahamic')",
+  "abrahamic_tags", nrow(abrahamic_tags), "DRH tags coded as Abrahamic (matching groups or texts in the sample)",
   "western_from_0ce", sum(western$year_from >= 0), "groups from 0 CE on in Southwest Asia, Europe and Africa",
   "western_from_0ce_abrahamic", sum(western$year_from >= 0 & western$abrahamic == 1), "... of them Abrahamic",
   "abrahamic_before_0ce", sum(group_entries$year_from < 0 & group_entries$abrahamic == 1), "Abrahamic groups before 0 CE",

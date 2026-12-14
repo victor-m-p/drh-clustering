@@ -383,7 +383,7 @@ save_plot(p, "map_3d_AB_time_labelled", 13, 10.5)
 ## Raw answers over time
 
 The "two steps" without the MIRT model: first broad monitoring with a good, exclusive god, later also a god without emotions. Share "Yes"
-on the raw answers, by start year and tradition (n = groups answering; periods with fewer than 5 are left out). The last two panels combine answers:
+on the raw answers, by start year, Abrahamic or not (n = groups answering; periods with fewer than 5 are left out). The last two panels combine answers:
 *good and exclusive god, broad monitoring* = unquestionably good, other gods not permitted, and at least 90% of the answered monitoring questions "Yes";
 *the same, and no emotions* = also "No" on both emotion questions.
 
@@ -391,10 +391,8 @@ on the raw answers, by start year and tradition (n = groups answering; periods w
 raw <- as_tibble(x) |>
   mutate(entry_id = shared$entry_id,
          monitoring = rowMeans(x[, questions$question_short[questions$family == "mon"]], na.rm = TRUE)) |>
-  left_join(select(groups, entry_id, year_from, kind = tradition), by = "entry_id") |>
-  left_join(select(entries, entry_id, religion = tradition), by = "entry_id") |>
-  mutate(who = case_when(religion == "christian" ~ "Christian", religion == "islamic" ~ "Islamic", religion == "jewish" ~ "Jewish", .default = "other"),
-         period = cut(year_from, c(-Inf, 0, 600, 1200, 1800, Inf), right = FALSE,
+  left_join(select(groups, entry_id, year_from, who = tradition), by = "entry_id") |>
+  mutate(period = cut(year_from, c(-Inf, 0, 600, 1200, 1800, Inf), right = FALSE,
                       labels = c("before 0", "0-599", "600-1199", "1200-1799", "1800+")),
          step1 = `is unquestionably good` == 1 & `permissible to worship other god?` == 0 & monitoring >= 0.9,
          step2 = step1 & `positive emotion` == 0 & `negative emotion` == 0)
@@ -416,10 +414,10 @@ p <- raw_time |>
   geom_line(linewidth = 0.8) +
   geom_point(aes(size = n)) +
   facet_wrap(~ variable, ncol = 2) +
-  scale_color_manual(values = c(Christian = "#7a4fc4", Islamic = "#1b8a6b", Jewish = "#c43d6b", other = "#b5761a")) +
+  scale_color_manual(values = c(Abrahamic = "#7a4fc4", other = "#b5761a")) +
   scale_size_area(max_size = 4.5, breaks = c(10, 30, 60)) +
   scale_y_continuous(labels = scales::percent, limits = c(0, 1)) +
-  labs(x = "start year", y = NULL, color = NULL, size = "groups", title = "Raw answers by start year and tradition") +
+  labs(x = "start year", y = NULL, color = NULL, size = "groups", title = "Raw answers by start year, Abrahamic or not") +
   theme(panel.grid.minor = element_blank())
 save_plot(p, "raw_time", 10, 10)
 ```

@@ -16,7 +16,7 @@ All 36 child questions are kept; none are collapsed. The parents are constant he
 Writes (to OUT_DIR):
 - relations_groups.csv: one row per entry (entry_id + one column per question; 0 = No, 1 = Yes, empty = missing)
 - relations_questions.csv: question id, name, family (shg / mon), column name, answers, share "Yes", minority answers
-- relations_entries.csv: name, years, region, tradition, source and expert per entry (same row order)
+- relations_entries.csv: name, years, region, Abrahamic, source and expert per entry (same row order)
 
 Run from inside preprocessing/ after 4_model_data.py.
 """
@@ -65,7 +65,7 @@ assert questions["column"].is_unique and (questions["minority"] > 0).all()
 
 # entries
 entries = (
-    data[["entry_id", "entry_name", "year_from", "year_to", "world_region", "tradition", "abrahamic", "expert", "data_source"]]
+    data[["entry_id", "entry_name", "year_from", "year_to", "world_region", "abrahamic", "expert", "data_source"]]
     .drop_duplicates("entry_id").set_index("entry_id").loc[shared.index]
 )
 entries["n_missing"] = n_missing.loc[shared.index]

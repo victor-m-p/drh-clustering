@@ -18,14 +18,14 @@ run_all.sh            runs the pipeline (all of it, or one part)
 data/sccsrv3/         input: the SCCSR.v3 tables (drh_tables.zip; unzipped by run_all.sh)
 data/preprocessed/    everything the preprocessing writes; both analyses read from here
 preprocessing/        1_curate_answers.py      answers to the 3 parent and 36 child questions (groups, texts)
-                      2_curate_covariates.py   literacy, social complexity (editorial recode) and other covariates
-                      3_code_traditions.py     traditions (Christian, Islamic, Jewish, ...) from the DRH tags
+                      2_curate_covariates.py   covariates: literacy, social complexity (editorial recode); not used downstream
+                      3_code_traditions.py     Abrahamic (Christian, Islamic, Jewish) or not, from the DRH tags
                       4_model_data.py          model_data.csv (one row per answer) and entries.csv (one per entry)
                       5_relations_sample.py    the sample of the relations models (relations_*.csv)
                       6_table_questions.py     table of the questions (tables/questions.tex)
-                      7_tradition_sheets.py    review sheets of the tradition coding, for an expert (tables/coding_*.tsv)
+                      7_tradition_sheets.py    review sheets of the Abrahamic coding, for an expert (tables/coding_*.tsv)
                       constants.py             question ids, polls, input folder
-                      traditions.py            tag lists and hand-coded entries for 3_code_traditions.py
+                      traditions.py            Abrahamic tags and hand-coded entries for 3_code_traditions.py
 temporal/             common.R                 sample, questions, fitting, and summaries shared by the documents
                       1_sample.py              Figure 1: entries by start year and region
                       2_main.Rmd               main model: region x time, expert intercept
