@@ -126,24 +126,24 @@ questions <- bind_rows(sets) |> distinct(family, question_short)
 stopifnot(setequal(topic_order, filter(questions, family != "parent")$question_short))
 ```
 
-Entries per region, groups and texts (any question):
+Entries per region, groups and texts (entries in at least one model):
 
 ```{r data_regions}
-d_window |>
+bind_rows(sets) |>
   distinct(entry_id, poll, region) |>
   count(region, poll) |>
   pivot_wider(names_from = poll, values_from = n, values_fill = 0)
 ```
 
-Experts by the polls they code (entries in the window):
+Experts by the polls they code (entries in at least one model):
 
 ```{r data_experts}
-d_window |>
+bind_rows(sets) |>
   distinct(entry_id, poll, expert) |>
   group_by(expert) |>
   summarise(polls = paste(sort(unique(poll)), collapse = " + "), entries = n(), texts = sum(poll == "text")) |>
   group_by(polls) |>
-  summarise(experts = n(), entries = sum(entries), texts = sum(texts), experts_2plus = sum(entries >= 2))
+  summarise(experts = n(), experts_2plus = sum(entries >= 2), entries = sum(entries), texts = sum(texts))
 ```
 
 Entries per question and share "Yes", groups and texts:
@@ -416,23 +416,38 @@ binned <- answers |>
   summarise(share = mean(answer_value), n = n(), .groups = "drop") |>
   mutate(year = bin_edges[bin] + 250 + offsets[as.character(kind)])
 
-kind_plot <- function(questions_, ncol = 6) {
+# plot data for the example figures in 17_figures.Rmd
+saveRDS(list(curves = curves, binned = binned), "fits/curves_texts.rds")
+
+# curve figures are drawn at print size (7.5 in wide, 5 panels per row), so text sizes are as on the page
+curve_theme <- theme_bw(base_size = 9) +
+  theme(legend.position = "top", legend.box = "vertical", legend.spacing.y = unit(0, "pt"),
+        legend.margin = margin(0, 0, 0, 0), legend.key.size = unit(12, "pt"),
+        legend.text = element_text(size = 8), legend.title = element_text(size = 8),
+        panel.grid.minor = element_blank(), panel.spacing = unit(5, "pt"),
+        strip.text = element_text(size = 8, margin = margin(2, 2, 2, 2)),
+        axis.text = element_text(size = 7))
+# gridlines every 1,000 years, labels at 2000 BCE, 0 and 1000 CE (all five do not fit side by side)
+year_labels <- function(x) case_when(x == -2000 ~ "2000 BCE", x == 0 ~ "0", x == 1000 ~ "1000 CE", TRUE ~ "")
+
+kind_plot <- function(questions_, ncol = 5) {
   keep <- function(x) filter(x, question %in% questions_) |> mutate(question = factor(question, levels = questions_))
   lines <- keep(curves)
   ggplot(mapping = aes(year)) +
-    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.3) +
+    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
     geom_ribbon(data = lines, aes(ymin = lo95, ymax = hi95, fill = kind), alpha = 0.18, show.legend = FALSE) +
     geom_point(data = keep(binned), aes(y = share, colour = kind, size = n), alpha = 0.7) +
-    geom_line(data = lines, aes(y = mean, colour = kind), linewidth = 1) +
-    facet_wrap(~ question, ncol = ncol) +
+    geom_line(data = lines, aes(y = mean, colour = kind), linewidth = 0.7) +
+    facet_wrap(~ question, ncol = ncol, labeller = label_wrap_gen(width = 26)) +
     scale_colour_manual(values = poll_colors) +
     scale_fill_manual(values = poll_colors) +
-    scale_size_area(max_size = 4.5, breaks = c(1, 5, 10, 20, 40)) +
-    scale_x_continuous(breaks = seq(year_min, year_max, by = 1000)) +
-    scale_y_continuous(breaks = c(0, 0.5, 1)) +
+    scale_size_area(max_size = 2.8, breaks = c(1, 5, 10, 20, 40)) +
+    scale_x_continuous(breaks = seq(year_min, year_max, by = 1000), labels = year_labels) +
+    scale_y_continuous(breaks = c(0, 0.5, 1), labels = c("0", "0.5", "1")) +
     coord_cartesian(ylim = c(0, 1), xlim = c(year_min, year_max)) +
+    guides(colour = guide_legend(order = 1, override.aes = list(linewidth = 1, size = 0)), size = guide_legend(order = 2)) +
     labs(x = "Year (start year)", y = "P(yes)", colour = NULL, size = "entries") +
-    theme(legend.position = "top", panel.grid.minor = element_blank(), axis.text.x = element_text(size = 7))
+    curve_theme
 }
 
 monitoring_questions <- c(parent_of[["monitoring"]], intersect(topic_order, filter(questions, family == "monitoring")$question_short))
@@ -441,12 +456,12 @@ shg_questions <- c(parent_of[["shg"]], intersect(topic_order, filter(questions, 
 
 ## Supernatural monitoring
 
-```{r curves_monitoring, fig.width = 16, fig.height = 12}
-save_plot(kind_plot(monitoring_questions), "curves_monitoring", 16, 12)
+```{r curves_monitoring, fig.width = 7.5, fig.height = 7.6}
+save_plot(kind_plot(monitoring_questions), "curves_monitoring", 7.5, 7.6)
 ```
 
 ## Supreme high god
 
-```{r curves_shg, fig.width = 16, fig.height = 9.5}
-save_plot(kind_plot(shg_questions), "curves_shg", 16, 9.5)
+```{r curves_shg, fig.width = 7.5, fig.height = 6}
+save_plot(kind_plot(shg_questions), "curves_shg", 7.5, 6)
 ```

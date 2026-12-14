@@ -137,7 +137,7 @@ Entries by poll, before and from 0 CE (start year), Abrahamic or not. The cells 
 before 0 CE, not Abrahamic from 0 CE) separate the Abrahamic term from time:
 
 ```{r data_pattern}
-d_window |>
+bind_rows(sets) |>  # entries in at least one model
   distinct(entry_id, poll, year_from, abrahamic) |>
   mutate(period = if_else(year_from < 0, "before 0 CE", "from 0 CE"),
          abrahamic = if_else(abrahamic == 1, "Abrahamic", "not_Abrahamic")) |>
@@ -148,7 +148,7 @@ d_window |>
 The same by region:
 
 ```{r data_pattern_region}
-d_window |>
+bind_rows(sets) |>
   distinct(entry_id, poll, region, year_from, abrahamic) |>
   mutate(period = if_else(year_from < 0, "before 0 CE", "from 0 CE"),
          abrahamic = if_else(abrahamic == 1, "Abrahamic", "not_Abrahamic")) |>
@@ -160,7 +160,7 @@ d_window |>
 Abrahamic texts before 0 CE:
 
 ```{r data_abrahamic_bce}
-d_window |>
+bind_rows(sets) |>
   filter(poll == "text", abrahamic == 1, year_from < 0) |>
   distinct(entry_id, entry_name, region, year_from, expert) |>
   arrange(year_from) |>

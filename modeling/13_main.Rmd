@@ -127,10 +127,10 @@ questions <- bind_rows(sets) |> distinct(family, question_short)
 stopifnot(setequal(topic_order, filter(questions, family != "parent")$question_short))
 ```
 
-Groups per region and experts in the window (any question):
+Groups per region and experts (entries in at least one model):
 
 ```{r data_regions}
-d_window |>
+bind_rows(sets) |>
   group_by(region) |>
   summarise(entries = n_distinct(entry_id), experts = n_distinct(expert))
 ```
@@ -357,15 +357,46 @@ Change in log-odds per 1,000 years within each region (mean and 95% interval), a
 region slopes (grey). Panels: parent questions, monitoring children and supreme high god children (as answered).
 The three pooled estimates are compared in "Pooled slopes (a)" above.
 
-```{r slopes, fig.width = 9, fig.height = 12}
-p_slopes <- ggplot(estimates, aes(mean, question, colour = region, group = fct_rev(region))) +  # top to bottom in legend order
-  geom_vline(xintercept = 0, colour = "grey60") +
-  geom_pointrange(aes(xmin = lower, xmax = upper), position = position_dodge(width = 0.75), size = 0.15) +
+Filled and opaque: the 95% interval excludes 0 (P(slope > 0) >= 0.975 or <= 0.025, as in `17_figures.Rmd`);
+open and faded otherwise. The average is on top of each question, in black.
+
+```{r slopes, fig.width = 7.5, fig.height = 10.5}
+slope_colors <- c(average = "black", region_colors[regions])
+slopes_data <- estimates |>
+  mutate(region = factor(region, levels = names(slope_colors)),
+         sure = p_positive >= 0.975 | p_positive <= 0.025)
+# light band behind every other question (positions count from the bottom within each panel)
+bands <- slopes_data |>
+  distinct(panel, question) |>
+  group_by(panel) |>
+  mutate(pos = dense_rank(as.integer(question))) |>
+  filter(pos %% 2 == 0)
+dodge <- position_dodge(width = 0.8)
+
+p_slopes <- ggplot(slopes_data, aes(mean, question, colour = region, group = fct_rev(region))) +  # top to bottom in legend order
+  geom_blank() +  # sets the discrete y scale before the bands
+  geom_rect(data = bands, aes(xmin = -Inf, xmax = Inf, ymin = pos - 0.5, ymax = pos + 0.5),
+            inherit.aes = FALSE, fill = "grey94") +
+  geom_vline(xintercept = 0, colour = "grey55", linewidth = 0.4) +
+  geom_linerange(aes(xmin = lower, xmax = upper, alpha = sure, linewidth = region == "average"), position = dodge) +
+  geom_point(aes(fill = if_else(sure, region, NA), alpha = sure, size = region == "average"),
+             shape = 21, stroke = 0.6, position = dodge) +
   facet_grid(panel ~ ., scales = "free_y", space = "free_y") +
-  scale_colour_manual(values = region_colors, breaks = c(regions, "average")) +
+  scale_colour_manual(values = slope_colors, breaks = names(slope_colors),
+                      labels = c("average of regions", regions)) +
+  scale_fill_manual(values = slope_colors, na.value = "white", guide = "none") +
+  scale_alpha_manual(values = c(`TRUE` = 1, `FALSE` = 0.4), guide = "none") +
+  scale_linewidth_manual(values = c(`TRUE` = 0.8, `FALSE` = 0.45), guide = "none") +
+  scale_size_manual(values = c(`TRUE` = 1.9, `FALSE` = 1.3), guide = "none") +
+  guides(colour = guide_legend(override.aes = list(fill = slope_colors, size = 2.2, linewidth = 0.8, alpha = 1))) +
   labs(x = "Time slope within region (log-odds per 1,000 years)", y = NULL, colour = NULL) +
-  theme(legend.position = "top", strip.text.y = element_text(angle = 0))
-save_plot(p_slopes, "slopes", 9, 12)
+  theme_bw(base_size = 10) +
+  theme(legend.position = "top", legend.text = element_text(size = 10), legend.key.width = unit(20, "pt"),
+        legend.margin = margin(0, 0, 0, 0),
+        axis.text.y = element_text(size = 9, colour = "grey15"),
+        panel.grid.major.y = element_blank(), panel.grid.minor = element_blank(),
+        strip.text.y = element_text(angle = 0, size = 9), panel.spacing.y = unit(4, "pt"))
+save_plot(p_slopes, "slopes", 7.5, 10.5)
 ```
 
 ## Expert SD
@@ -510,27 +541,44 @@ binned_pooled <- answers |>
   summarise(share = mean(answer_value), n = n(), .groups = "drop") |>
   mutate(year = bin_edges[bin] + 250)
 
+# plot data for the example figures in 17_figures.Rmd
+saveRDS(list(region_lines = region_lines, overall = overall_curves, binned = binned, binned_pooled = binned_pooled),
+        "fits/curves_main.rds")
+
+# curve figures are drawn at print size (7.5 in wide, 5 panels per row), so text sizes are as on the page
+curve_theme <- theme_bw(base_size = 9) +
+  theme(legend.position = "top", legend.box = "vertical", legend.spacing.y = unit(0, "pt"),
+        legend.margin = margin(0, 0, 0, 0), legend.key.size = unit(12, "pt"),
+        panel.grid.minor = element_blank(), panel.spacing = unit(5, "pt"),
+        legend.text = element_text(size = 8), legend.title = element_text(size = 8),
+        strip.text = element_text(size = 8, margin = margin(2, 2, 2, 2)),
+        axis.text = element_text(size = 7))
+# gridlines every 1,000 years, labels at 2000 BCE, 0 and 1000 CE (all five do not fit side by side)
+year_labels <- function(x) case_when(x == -2000 ~ "2000 BCE", x == 0 ~ "0", x == 1000 ~ "1000 CE", TRUE ~ "")
+
 together_colors <- c(region_colors[regions], overall = "black")
-together_plot <- function(questions_, ncol = 6) {
+together_plot <- function(questions_, ncol = 5) {
   keep <- function(x) filter(x, question %in% questions_) |> mutate(question = factor(question, levels = questions_))
   lines <- keep(region_lines)
   overall <- keep(overall_curves)
   ggplot(mapping = aes(year)) +
-    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.3) +
+    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
     geom_ribbon(data = overall, aes(ymin = lo95, ymax = hi95), fill = "grey60", alpha = 0.3) +
     geom_point(data = keep(binned), aes(y = share, colour = region, size = n), alpha = 0.65) +
-    geom_line(data = lines, aes(y = mean, colour = region, group = region), linewidth = 0.5, linetype = "22") +
-    geom_line(data = lines, aes(y = solid, colour = region, group = region), linewidth = 0.8, na.rm = TRUE) +
-    geom_line(data = overall, aes(y = mean, colour = "overall"), linewidth = 1.2) +
-    geom_point(data = keep(binned_pooled), aes(y = share, size = n), shape = 21, fill = "white", colour = "black", stroke = 0.9) +
-    facet_wrap(~ question, ncol = ncol) +
+    geom_line(data = lines, aes(y = mean, colour = region, group = region), linewidth = 0.3, linetype = "22") +
+    geom_line(data = lines, aes(y = solid, colour = region, group = region), linewidth = 0.5, na.rm = TRUE) +
+    geom_line(data = overall, aes(y = mean, colour = "overall"), linewidth = 0.8) +
+    geom_point(data = keep(binned_pooled), aes(y = share, size = n), shape = 21, fill = "white", colour = "black", stroke = 0.5) +
+    facet_wrap(~ question, ncol = ncol, labeller = label_wrap_gen(width = 26)) +
     scale_colour_manual(values = together_colors, breaks = names(together_colors), labels = c(regions, "overall (typical region)")) +
-    scale_size_area(max_size = 4.5, breaks = c(1, 5, 10, 20, 40)) +
-    scale_x_continuous(breaks = seq(year_min, year_max, by = 1000)) +
-    scale_y_continuous(breaks = c(0, 0.5, 1)) +
+    scale_size_area(max_size = 2.8, breaks = c(1, 5, 10, 20, 40)) +
+    scale_x_continuous(breaks = seq(year_min, year_max, by = 1000), labels = year_labels) +
+    scale_y_continuous(breaks = c(0, 0.5, 1), labels = c("0", "0.5", "1")) +
     coord_cartesian(ylim = c(0, 1), xlim = c(year_min, year_max)) +
+    guides(colour = guide_legend(order = 1, override.aes = list(linewidth = 1, size = 0)),
+           size = guide_legend(order = 2)) +
     labs(x = "Year (start year)", y = "P(yes)", colour = NULL, size = "entries") +
-    theme(legend.position = "top", panel.grid.minor = element_blank(), axis.text.x = element_text(size = 7))
+    curve_theme
 }
 
 monitoring_questions <- c(parent_of[["monitoring"]], intersect(topic_order, filter(questions, family == "monitoring")$question_short))
@@ -539,14 +587,14 @@ shg_questions <- c(parent_of[["shg"]], intersect(topic_order, filter(questions, 
 
 ## Supernatural monitoring
 
-```{r curves_together_monitoring, fig.width = 16, fig.height = 12}
-save_plot(together_plot(monitoring_questions), "curves_together_monitoring", 16, 12)
+```{r curves_together_monitoring, fig.width = 7.5, fig.height = 7.6}
+save_plot(together_plot(monitoring_questions), "curves_together_monitoring", 7.5, 7.6)
 ```
 
 ## Supreme high god
 
-```{r curves_together_shg, fig.width = 16, fig.height = 9.5}
-save_plot(together_plot(shg_questions), "curves_together_shg", 16, 9.5)
+```{r curves_together_shg, fig.width = 7.5, fig.height = 6}
+save_plot(together_plot(shg_questions), "curves_together_shg", 7.5, 6)
 ```
 
 Temporary, understanding.

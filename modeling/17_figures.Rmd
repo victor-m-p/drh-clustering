@@ -108,24 +108,25 @@ slopes |>
 # Figure 2: average slopes, three models
 
 ```{r fig2, fig.width = 7, fig.height = 10}
-# filled points: 95% sure of the direction (P(slope > 0) >= 0.95 or <= 0.05); open otherwise
+# filled and opaque: the 95% interval excludes 0 (P(slope > 0) >= 0.975 or <= 0.025); open and faded otherwise
 fig2_data <- slopes |>
   mutate(
     model = factor(model, levels = rev(names(model_files))),  # main on top within each question, then texts
     label = factor(label, levels = rev(questions$label)),
-    sure = p_positive >= 0.95 | p_positive <= 0.05
+    sure = p_positive >= 0.975 | p_positive <= 0.025
   )
 dodge <- position_dodge(width = 0.72)
 
 fig2 <- ggplot(fig2_data, aes(mean, label, colour = model, group = model)) +
   geom_vline(xintercept = 0, colour = "grey60", linewidth = 0.4) +
-  geom_linerange(aes(xmin = lower, xmax = upper), position = dodge, linewidth = 0.55) +
-  geom_point(aes(fill = if_else(sure, model, NA)), shape = 21, size = 1.7, stroke = 0.7, position = dodge) +
+  geom_linerange(aes(xmin = lower, xmax = upper, alpha = sure), position = dodge, linewidth = 0.55) +
+  geom_point(aes(fill = if_else(sure, model, NA), alpha = sure), shape = 21, size = 1.7, stroke = 0.7, position = dodge) +
   facet_grid(panel ~ ., scales = "free_y", space = "free_y") +
   scale_colour_manual(values = model_colors, labels = model_labels, breaks = names(model_files), name = NULL) +
   scale_fill_manual(values = model_colors, na.value = "white", guide = "none") +
+  scale_alpha_manual(values = c(`TRUE` = 1, `FALSE` = 0.4), guide = "none") +
   scale_x_continuous(breaks = seq(-2, 2, 1)) +
-  guides(colour = guide_legend(override.aes = list(fill = model_colors, size = 2.6, linewidth = 1))) +
+  guides(colour = guide_legend(override.aes = list(fill = model_colors, size = 2.6, linewidth = 1, alpha = 1))) +
   labs(x = "Average time slope (log-odds per 1,000 years)", y = NULL) +
   theme(
     legend.position = "top",
@@ -139,4 +140,202 @@ fig2 <- ggplot(fig2_data, aes(mean, label, colour = model, group = model)) +
   )
 fig2
 ggsave(file.path(fig_dir, "fig2_slopes.jpg"), fig2, width = 7, height = 10, dpi = 300)
+```
+
+# Example curves: three models side by side
+
+One row per question, one column per model: main model (region curves and the typical region, as in
+`fig/main/curves_together_*.jpg`), + texts (groups and texts, as in `fig/texts/curves_*.jpg`) and + Abrahamic
+(non-Abrahamic and Abrahamic groups, as in `fig/abrahamic/curves_*.jpg`). The plot data are saved by the `curves`
+chunks of `13_main.Rmd`, `15_texts.Rmd` and `14_abrahamic.Rmd` (`fits/curves_*.rds`).
+
+Grey is the groups baseline in every column; colour marks what a model adds. The main column shows the typical region
+(the region curves are in the SI figures; `show_regions = TRUE` adds them as faint lines). Dots: observed share in
+500-year bins of start year, sized by the number of entries (same scale in all columns; for the caption).
+
+```{r example_curves_setup}
+curves_main <- readRDS("fits/curves_main.rds")
+curves_texts <- readRDS("fits/curves_texts.rds")
+curves_abrahamic <- readRDS("fits/curves_abrahamic.rds")
+
+year_min <- -3000
+year_max <- 1500
+regions <- c("Southwest Asia", "Europe", "Africa", "East Asia")
+# colours as in 13_main.Rmd, 15_texts.Rmd and 14_abrahamic.Rmd
+main_colors <- c("Southwest Asia" = "#2a78d6", "Europe" = "#eb6834", "Africa" = "#1baf7a", "East Asia" = "#eda100",
+                 overall = "black")
+poll_colors <- c("groups" = "#52514e", "texts" = "#2a78d6")
+abrahamic_colors <- c("not Abrahamic" = "#52514e", "Abrahamic" = "#8a63d2")
+
+# text sizes as printed (7.5 in wide); keys in one row, short and tight so they fit above a column
+curve_theme <- theme_bw(base_size = 11) +
+  theme(legend.position = "top", legend.margin = margin(0, 0, 0, 0),
+        legend.key.width = unit(11, "pt"), legend.key.height = unit(10, "pt"),
+        legend.key.spacing.x = unit(7, "pt"),
+        legend.text = element_text(size = 10, margin = margin(0, 0, 0, 3)),
+        plot.title = element_text(size = 13, hjust = 0.5, margin = margin(0, 0, 3, 0)),
+        axis.title = element_text(size = 13),
+        panel.grid.minor = element_blank(), panel.spacing = unit(5, "pt"),
+        strip.text = element_text(size = 10, margin = margin(2, 2, 2, 2)),
+        axis.text = element_text(size = 9))
+# gridlines every 1,000 years, labels at 2000 BCE, 0 and 1000 CE
+year_labels <- function(x) case_when(x == -2000 ~ "2000 BCE", x == 0 ~ "0", x == 1000 ~ "1000 CE", TRUE ~ "")
+curve_scales <- list(
+  scale_x_continuous(breaks = seq(year_min, year_max, by = 1000), labels = year_labels),
+  scale_y_continuous(breaks = c(0, 0.5, 1), labels = c("0", "0.5", "1")),
+  coord_cartesian(ylim = c(0, 1), xlim = c(year_min, year_max))
+)
+
+# column 1: main model (question labels on the left)
+main_column <- function(keep, size_scale, show_regions = FALSE) {
+  # typical region and dots pooled over regions, in the same grey as "groups" in the other columns;
+  # with regions = TRUE, the region curves are added as thin faint lines (not in the legend)
+  overall <- keep(curves_main$overall)
+  colors <- c(groups = poll_colors[["groups"]], main_colors[regions])
+  p <- ggplot(mapping = aes(year)) +
+    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25)
+  if (show_regions) {
+    p <- p + geom_line(data = keep(curves_main$region_lines), aes(y = mean, colour = region, group = region),
+                       linewidth = 0.35, alpha = 0.6)
+  }
+  p +
+    geom_ribbon(data = overall, aes(ymin = lo95, ymax = hi95), fill = colors[["groups"]], alpha = 0.18) +
+    geom_point(data = keep(curves_main$binned_pooled), aes(y = share, colour = "groups", size = n), alpha = 0.7) +
+    geom_line(data = overall, aes(y = mean, colour = "groups"), linewidth = 0.7) +
+    facet_grid(question ~ ., switch = "y", labeller = label_wrap_gen(width = 14)) +
+    scale_colour_manual(values = colors, breaks = "groups", labels = "groups") +
+    size_scale +
+    curve_scales +
+    guides(colour = guide_legend(nrow = 1, override.aes = list(linewidth = 1, size = 0)), size = "none") +
+    labs(title = "main model", x = NULL, y = "P(yes)", colour = NULL) +
+    curve_theme +
+    theme(strip.placement = "outside", strip.background.y = element_blank(),
+          strip.text.y.left = element_text(angle = 0, size = 11, hjust = 1, margin = margin(0, 4, 0, 0)))
+}
+
+# columns 2 and 3: two kinds of entries (groups and texts; not Abrahamic and Abrahamic)
+kind_column <- function(data, colors, title, keep, size_scale, x_title = NULL, legend_just = "center") {
+  lines <- keep(data$curves)
+  ggplot(mapping = aes(year)) +
+    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
+    geom_ribbon(data = lines, aes(ymin = lo95, ymax = hi95, fill = kind), alpha = 0.18, show.legend = FALSE) +
+    geom_point(data = keep(data$binned), aes(y = share, colour = kind, size = n), alpha = 0.7) +
+    geom_line(data = lines, aes(y = mean, colour = kind), linewidth = 0.7) +
+    facet_grid(question ~ .) +
+    scale_colour_manual(values = colors) +
+    scale_fill_manual(values = colors) +
+    size_scale +
+    curve_scales +
+    guides(colour = guide_legend(nrow = 1, override.aes = list(linewidth = 1, size = 0)), size = "none") +
+    labs(title = title, x = x_title, y = NULL, colour = NULL) +
+    curve_theme +
+    theme(strip.text.y = element_blank(), strip.background = element_blank(),
+          axis.text.y = element_blank(), axis.ticks.y = element_blank(),
+          legend.justification.top = legend_just)
+}
+
+# questions_: question names as in `questions$question`, top to bottom;
+# relabel: optional named vector (question = label) replacing the display label in this figure only
+example_curves <- function(questions_, show_regions = FALSE, relabel = NULL) {
+  stopifnot(all(questions_ %in% questions$question), all(names(relabel) %in% questions_))
+  labels <- setNames(questions$label, questions$question)[questions_]
+  labels[names(relabel)] <- relabel
+  keep <- function(x) {
+    filter(x, question %in% questions_) |> mutate(question = factor(labels[question], levels = labels))
+  }
+  size_max <- max(keep(curves_main$binned_pooled)$n, keep(curves_texts$binned)$n, keep(curves_abrahamic$binned)$n)
+  size_scale <- scale_size_area(max_size = 2.8, limits = c(0, size_max))
+  columns <- list(
+    main_column(keep, size_scale, show_regions),
+    kind_column(curves_texts, poll_colors, "+ texts", keep, size_scale, x_title = "Year (start year)"),
+    kind_column(curves_abrahamic, abrahamic_colors, "+ Abrahamic", keep, size_scale,
+                legend_just = "right")  # wider key, kept inside the figure
+  )
+  do.call(cbind, c(lapply(columns, ggplotGrob), size = "max"))  # rows aligned across the columns
+}
+
+save_examples <- function(questions_, name, show_regions = FALSE, relabel = NULL, width = 7.5,
+                          height = 1.35 * length(questions_) + 1.5) {
+  g <- example_curves(questions_, show_regions, relabel)
+  grid::grid.newpage()
+  grid::grid.draw(g)
+  ggsave(file.path(fig_dir, paste0(name, ".jpg")), g, width = width, height = height, dpi = 300)
+}
+```
+
+## Supreme high god: unquestionably good, other gods, hunger, sky deity
+
+```{r examples_shg, fig.width = 7.5, fig.height = 6.9}
+save_examples(c("is unquestionably good", "permissible to worship other god?", "possesses hunger", "is sky deity"),
+              "examples_shg")
+```
+
+## Extensions: robust (conversion, unquestionably good), absorbed (other gods), credible only with texts (murder of out-group), stronger with Abrahamic (negative emotion)
+
+```{r examples_extensions, fig.width = 7.5, fig.height = 8.25}
+save_examples(c("conversion non-religionists", "is unquestionably good",
+                "permissible to worship other god?", "murder out-group", "negative emotion"),
+              "examples_extensions", relabel = c("murder out-group" = "murder of out-group"))
+```
+
+# Example curves: main model with regions
+
+Selected questions from the main model only, in the layout of the figure above but with the regions drawn as in the
+SI figures (`fig/main/curves_together_*.jpg`): typical region in black with its 95% interval; region curves dashed where
+fewer than 10 entries start within 250 years, solid otherwise; coloured dots are the observed share per region in
+500-year bins (shifted slightly so they do not overlap) and white dots pool the four regions. Left column: monitoring
+domains, right column: supreme high god features.
+
+```{r examples_main_setup}
+# one column of panels; question labels on the left as in main_column()
+region_column <- function(questions_, title, size_scale, y_title = NULL) {
+  stopifnot(all(questions_ %in% questions$question))
+  labels <- setNames(questions$label, questions$question)[questions_]
+  keep <- function(x) filter(x, question %in% questions_) |> mutate(question = factor(labels[question], levels = labels))
+  lines <- keep(curves_main$region_lines)
+  overall <- keep(curves_main$overall)
+  ggplot(mapping = aes(year)) +
+    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
+    geom_ribbon(data = overall, aes(ymin = lo95, ymax = hi95), fill = "grey60", alpha = 0.3) +
+    geom_point(data = keep(curves_main$binned), aes(y = share, colour = region, size = n), alpha = 0.65) +
+    geom_line(data = lines, aes(y = mean, colour = region, group = region), linewidth = 0.35, linetype = "22") +
+    geom_line(data = lines, aes(y = solid, colour = region, group = region), linewidth = 0.6, na.rm = TRUE) +
+    geom_line(data = overall, aes(y = mean, colour = "overall"), linewidth = 0.9) +
+    geom_point(data = keep(curves_main$binned_pooled), aes(y = share, size = n),
+               shape = 21, fill = "white", colour = "black", stroke = 0.5) +
+    facet_grid(question ~ ., switch = "y", labeller = label_wrap_gen(width = 14)) +
+    scale_colour_manual(values = main_colors, breaks = names(main_colors), labels = c(regions, "typical region")) +
+    size_scale +
+    curve_scales +
+    guides(colour = guide_legend(nrow = 1, order = 1, override.aes = list(linewidth = 1, size = 0)),
+           size = guide_legend(nrow = 1, order = 2)) +
+    labs(title = title, x = NULL, y = y_title, colour = NULL, size = "entries") +
+    curve_theme +
+    theme(strip.placement = "outside", strip.background.y = element_blank(),
+          strip.text.y.left = element_text(angle = 0, size = 11, hjust = 1, margin = margin(0, 4, 0, 0)))
+}
+
+# monitoring_ and shg_: question names as in `questions$question`, top to bottom (same number in both)
+region_examples <- function(monitoring_, shg_) {
+  stopifnot(length(monitoring_) == length(shg_))
+  keep_n <- filter(curves_main$binned, question %in% c(monitoring_, shg_))$n
+  size_scale <- scale_size_area(max_size = 2.8, limits = c(0, max(keep_n, curves_main$binned_pooled$n[
+    curves_main$binned_pooled$question %in% c(monitoring_, shg_)])), breaks = c(1, 5, 10, 20))
+  columns <- list(region_column(monitoring_, "supernatural monitoring", size_scale, y_title = "P(yes)"),
+                  region_column(shg_, "supreme high god", size_scale))
+  # one shared legend (taken from the first column), above both columns
+  legend_grob <- ggplotGrob(columns[[1]])
+  legend <- legend_grob$grobs[[which(legend_grob$layout$name == "guide-box-top")]]
+  body <- do.call(cbind, c(lapply(columns, function(p) ggplotGrob(p + theme(legend.position = "none"))), size = "max"))
+  gridExtra::arrangeGrob(legend, body, heights = grid::unit.c(grid::grobHeight(legend) + unit(4, "pt"), unit(1, "null")),
+                         bottom = grid::textGrob("Year (start year)", gp = grid::gpar(fontsize = 13)))
+}
+```
+
+```{r examples_main, fig.width = 7.5, fig.height = 5.9}
+g <- region_examples(c("conversion non-religionists", "gossiping", "performance of rituals"),
+                     c("is unquestionably good", "permissible to worship other god?", "is sky deity"))
+grid::grid.newpage()
+grid::grid.draw(g)
+ggsave(file.path(fig_dir, "examples_main.jpg"), g, width = 7.5, height = 5.9, dpi = 300)
 ```
