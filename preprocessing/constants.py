@@ -55,9 +55,6 @@ parent_coding = {
 }
 monitoring_questions = [2861, 2883, 2887, 2898, 2902, 2911, 2917, 2921, 2923, 2928, 2930, 2939, 2942, 2962, 2970, 2972, 2974, 2978, 2982, 2985]
 shg_questions = [2899, 2910, 2941, 2944, 2948, 2958, 2984, 3192, 3218, 3229, 3233, 3247, 3283, 3288, 3296, 3328]
-parent_question = {q: 2890 for q in monitoring_questions} | {q: 2919 for q in shg_questions} | {2919: 2893}
-# inferred "Yes" (not "No") when the parent is "No": no supreme high god -> permissible to worship other gods
-infer_yes = [3218]
 
 # Polls included
 polls = ["Religious Group (v6)", "Religious Group (v5)", "Religious Text (v1.0)"]

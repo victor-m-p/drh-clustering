@@ -78,7 +78,7 @@ question ids in `constants.py`, and the recode files `literacy_recode.csv` and `
 
 - Polls: Religious Group (v5, v6) and Religious Text (v1.0). Questions: "A supreme high god is present" and "Is
   supernatural monitoring present", and their 16 and 20 child questions. Child questions are only asked when the
-  parent is "Yes"; the models use the answers as given (no inferred "No").
+  parent is "Yes"; the models use the answers as given.
 - Temporal sample: start year from 3000 BCE to 1500 CE, world regions Southwest Asia, Europe, Africa and East Asia, no
   eHRAF or Pulotu entries; entries with both "Yes" and "No" to a question are left out for that question. Two sets of
   child questions are combined ("Yes" if any is "Yes"): murder of out-groups, and elite ties of the high god (also

@@ -54,15 +54,14 @@ question_panel <- function(question) {
 # Data --------------------------------------------------------------------------------------------------------------
 
 # All answers of the entries in the sample: the four regions, start year in [year_min, year_max), no eHRAF or Pulotu
-# entries, answers as given (no inferred "No"). polls: "group", or c("group", "text").
+# entries. polls: "group", or c("group", "text").
 read_sample <- function(polls) {
   read_csv(model_data_file, show_col_types = FALSE) |>
     filter(
       poll %in% polls,
       world_region %in% regions,
       year_from >= year_min, year_from < year_max,
-      is.na(data_source) | (data_source != "eHRAF" & !str_starts(data_source, "Pulotu")),
-      !inferred
+      is.na(data_source) | (data_source != "eHRAF" & !str_starts(data_source, "Pulotu"))
     ) |>
     mutate(
       region = factor(world_region, levels = regions),

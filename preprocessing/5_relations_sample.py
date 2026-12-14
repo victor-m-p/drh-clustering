@@ -4,7 +4,7 @@ vmp 2026-12-07 (from drh-networks data/prepare_shared.py, 2026-12-14)
 Step 5 of the preprocessing. The relations sample: the one data set that the latent class, MIRT and Ising models in
 relations/ are fitted on. Reads OUT_DIR/model_data.csv (from 4_model_data.py), the file the temporal models read.
 
-Answers: as given (inferred answers left out). Conflicting answers (both "Yes" and "No" for the same entry and
+Answers: as given. Conflicting answers (both "Yes" and "No" for the same entry and
 question) count as missing, for children and parents.
 
 Sample:
@@ -33,7 +33,7 @@ mon_questions = monitoring_questions
 child_ids = shg_questions + mon_questions
 
 data = pd.read_csv(f"{OUT_DIR}/model_data.csv", low_memory=False)
-data = data[(data["poll"] == "group") & ~data["inferred"] & data["question_id"].isin(parent_ids + child_ids)]
+data = data[(data["poll"] == "group") & data["question_id"].isin(parent_ids + child_ids)]
 print(f"groups with an answer to a parent or child question: {data['entry_id'].nunique()}")
 
 # one value per entry and question; conflicting answers -> missing

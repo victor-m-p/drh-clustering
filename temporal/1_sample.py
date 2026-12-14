@@ -3,7 +3,7 @@ Sample figure: entries by start year, region and source (groups, texts), Abraham
 
 Figure 1 of the paper. Same sample as 2_main.Rmd (groups) and 4_texts.Rmd (texts), see read_sample() and
 model_answers() in common.R: start year from 3000 BCE to before 1500 CE, the four regions, no eHRAF or Pulotu entries,
-and at least one answer to a modelled question (no inferred or conflicting answers). Abrahamic coding from
+and at least one answer to a modelled question (no conflicting answers). Abrahamic coding from
 preprocessing/3_code_traditions.py.
 One point per entry at its start year, jittered vertically; grey band: 800-200 BCE.
 
@@ -37,7 +37,7 @@ d = d[
     & d["world_region"].isin(regions)
     & (ds != "eHRAF") & ~ds.str.startswith("Pulotu")
     & d["year_from"].between(year_min, year_max - 1)
-    & (d["weight"] == 1) & ~d["inferred"]
+    & (d["weight"] == 1)
     & ((d["family"] != "parent") | d["question_short"].isin(parents))
 ]
 entries = d[["entry_id", "poll", "world_region", "year_from", "abrahamic"]].drop_duplicates()

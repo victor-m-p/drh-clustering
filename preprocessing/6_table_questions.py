@@ -1,14 +1,15 @@
 """
 Step 6 of the preprocessing: the table of the 36 child questions and their parent question (paper, Methods).
 Writes tables/questions.csv and tables/questions.tex.
-Run from inside preprocessing/ after 1_curate_answers.py.
+Run from inside preprocessing/.
 """
 
 import os
 import pandas as pd
-from constants import OUT_DIR, monitoring_questions
+from constants import question_coding, monitoring_questions
 
-questions = pd.read_csv(f"{OUT_DIR}/answers_subset_groups.csv")[["question_id", "question_short"]].drop_duplicates()
+questions = pd.DataFrame(list(question_coding.items()), columns=["question_id", "question_short"])
+questions["question_id"] = questions["question_id"].astype(int)
 questions["parent"] = questions["question_id"].isin(monitoring_questions).map(
     {True: "supernatural monitoring", False: "supreme high god"}
 )

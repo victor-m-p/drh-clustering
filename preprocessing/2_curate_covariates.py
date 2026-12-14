@@ -1,10 +1,8 @@
 """
-vmp 2026-10-23
-
 Step 2 of the preprocessing. Covariates for exploring how beliefs relate to society (not used in the models yet;
 literacy is passed on to model_data.csv).
-Only entries in the sample of 1_curate_answers.py (run that first): entries with a yes/no answer
-(answered or inferred) to a supreme high god or monitoring question, or to one of their parent questions.
+Only entries in the sample of 1_curate_answers.py (run that first): entries with a yes/no answer to a supreme high
+god or monitoring question, or to one of their parent questions.
 
 Writes (to OUT_DIR):
 - entry_covariates.csv: one row per entry
@@ -42,10 +40,7 @@ answers = answers[["poll_name", "entry_id", "question_id", "question_name", "ans
 answers = answers.merge(question_relation, on=["question_id", "poll_name"], how="inner")
 
 # entries in the sample (1187 of the 1240 entries in the polls; each entry is in one poll)
-sample = pd.concat([
-    pd.read_csv(f"{OUT_DIR}/answers_subset_all_unconditional.csv", usecols=["entry_id", "poll_name"]),
-    pd.read_csv(f"{OUT_DIR}/answers_parents_all.csv", usecols=["entry_id", "poll_name"]),
-]).drop_duplicates()
+sample = pd.read_csv(f"{OUT_DIR}/answers.csv", usecols=["entry_id", "poll_name"]).drop_duplicates()
 answers = answers[answers["entry_id"].isin(sample["entry_id"])]
 entries = answers[["entry_id", "poll_name"]].drop_duplicates()
 assert not entries["entry_id"].duplicated().any()

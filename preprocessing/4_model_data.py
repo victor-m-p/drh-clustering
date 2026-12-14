@@ -1,12 +1,8 @@
 """
 Step 4 of the preprocessing. The data the models read, for group and text entries:
 - model_data.csv: one row per answer (entry x question), with the entry's variables
-  - family "monitoring" / "shg": the 36 child questions; inferred = True where the answer is inferred from a "No" to
-    the parent question ("No", except "Yes" for 3218, permissible to worship other gods). The temporal models and the
-    relations sample leave these out.
-  - family "parent": the parent questions (supernatural monitoring, supreme high god and supernatural beings
-    present), as answered
-  - conflicting answers are kept, weighted 1/n (weight column)
+  - the answers of 1_curate_answers.py: family "monitoring" / "shg" (the 36 child questions) or "parent"; conflicting
+    answers are kept, weighted 1/n (weight column)
 - entries.csv: one row per group and text entry in the DRH tables, answered or not (for the sample flow in
   temporal/6_numbers.Rmd)
 Entry variables: poll (group / text), start and end year, world region, traditions, Abrahamic, literacy (missing when
@@ -16,18 +12,9 @@ Run from inside preprocessing/ after 1_curate_answers.py, 2_curate_covariates.py
 """
 
 import pandas as pd
-from constants import DATA_DIR, OUT_DIR, monitoring_questions
+from constants import DATA_DIR, OUT_DIR
 
-### answers: child questions and parent questions ###
-children = pd.read_csv(f"{OUT_DIR}/answers_subset_all_unconditional.csv")
-children = children.dropna(subset=["answer_value"])
-children["family"] = children["question_id"].isin(monitoring_questions).map({True: "monitoring", False: "shg"})
-parents = pd.read_csv(f"{OUT_DIR}/answers_parents_all.csv")
-parents["family"] = "parent"
-answers = pd.concat([children, parents], ignore_index=True)
-answers["answer_value"] = answers["answer_value"].astype(int)
-answers["poll"] = answers["poll_name"].str.contains("Group").map({True: "group", False: "text"})
-answers = answers[["entry_id", "poll", "poll_name", "question_id", "question_short", "family", "answer_value", "weight", "inferred"]]
+answers = pd.read_csv(f"{OUT_DIR}/answers.csv")
 
 ### entry-level variables ###
 entry_tags = pd.read_csv(f"{OUT_DIR}/entry_tags.csv")
@@ -70,7 +57,7 @@ assert model_data[["year_from", "world_region", "expert"]].notna().all().all()
 model_data["literacy"] = model_data["literacy"].astype("Int64")  # missing when unanswered
 
 model_data.to_csv(f"{OUT_DIR}/model_data.csv", index=False)
-print(f"answers: {len(model_data)} ({model_data['inferred'].sum()} inferred), entries: {model_data['entry_id'].nunique()}")
+print(f"answers: {len(model_data)}, entries: {model_data['entry_id'].nunique()}")
 
 entries["literacy"] = entries["literacy"].astype("Int64")
 entries.to_csv(f"{OUT_DIR}/entries.csv", index=False)
