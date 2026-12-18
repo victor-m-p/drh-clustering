@@ -41,7 +41,7 @@ answers = answerset[answerset["poll_name"].isin(polls)]
 answers = answers[["poll_name", "entry_id", "question_id", "question_name", "answer", "answer_value"]].drop_duplicates()
 answers = answers.merge(question_relation, on=["question_id", "poll_name"], how="inner")
 
-# entries in the sample (1187 of the 1240 entries in the polls; each entry is in one poll)
+# entries in the sample (each entry is in one poll)
 sample = pd.read_csv(f"{OUT_DIR}/answers.csv", usecols=["entry_id", "poll_name"]).drop_duplicates()
 answers = answers[answers["entry_id"].isin(sample["entry_id"])]
 entries = answers[["entry_id", "poll_name"]].drop_duplicates()
@@ -58,13 +58,13 @@ but nearly all text answers have answer_value = -1 (report to DRH editors).
 Levels: band (1) < tribe (2) < chiefdom (3) < state (4) < empire (5); social_complexity_large: state or empire.
 Entries with conflicting levels get the highest level.
 
-social_complexity_status (sample of 1187: v5 / v6 / text):
-- coded: one level in the raw answers (126 / 478 / 173)
-- recoded: in the recode table (63 / 113 / 88); it overrides two coded raw answers (1595: state -> chiefdom, 1767: state -> empire)
-- conflict: several levels, highest level taken (3 / 12 / 3); 12 are state and empire
+social_complexity_status:
+- coded: one level in the raw answers
+- recoded: in the recode table; it overrides two coded raw answers (1595: state -> chiefdom, 1767: state -> empire)
+- conflict: several levels, highest level taken (most are state and empire)
 - not codable: "Other" (most with notes: the group is a denomination, network, etc., not a society),
-  "Un groupe" (mistranslated, see constants), don't know (4 / 55 / 48)
-- unanswered: no answer to 3492 (8 / 12 / 1)
+  "Un groupe" (mistranslated, see constants), don't know
+- unanswered: no answer to 3492
 """
 
 society = answers[answers["related_question_id"] == 3492][["entry_id", "answer", "answer_value"]]

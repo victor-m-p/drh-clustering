@@ -124,10 +124,23 @@ binned_shares <- function(answers, ...) {
 
 # Figures -----------------------------------------------------------------------------------------------------------
 
-region_colors <- c("Southwest Asia" = "#2a78d6", "Europe" = "#eb6834", "Africa" = "#1baf7a", "East Asia" = "#eda100")
-model_colors <- c("main model" = "#2b2a28", "+ texts" = "#2a78d6", "+ Abrahamic" = "#8a63d2")
-poll_colors <- c("groups" = "#52514e", "texts" = "#2a78d6")
-abrahamic_colors <- c("not Abrahamic" = "#52514e", "Abrahamic" = "#8a63d2")
+# Colours: the same in all figures of the project (temporal/common.R, relations/common.R and the .py figure scripts).
+# Colours from Okabe & Ito, chosen so that the colours in one figure stay apart with colour blindness.
+ink <- "#2b2a28"         # near black: main model, typical region, text
+grey_dark <- "#52514e"   # groups, not Abrahamic
+grey_mid <- "#a3a29b"    # reference lines; the main model when compared with another
+grey_light <- "#e1e0d9"  # gridlines, lines at 0 and 1
+grey_band <- "#ecebe6"   # shaded bands
+blue <- "#0072B2"
+red <- "#CC3311"
+green <- "#009E73"
+amber <- "#E69F00"
+purple <- "#8a63d2"      # Abrahamic
+
+region_colors <- c("Southwest Asia" = blue, "Europe" = red, "Africa" = green, "East Asia" = amber)
+model_colors <- c("main model" = ink, "+ texts" = red, "+ Abrahamic" = purple)
+poll_colors <- c("groups" = grey_dark, "texts" = red)
+abrahamic_colors <- c("not Abrahamic" = grey_dark, "Abrahamic" = purple)
 
 # curve figures are drawn at print size (7.5 in wide, 5 panels per row)
 curve_theme <- theme_bw(base_size = 9) +
@@ -157,7 +170,7 @@ kind_curves_plot <- function(curves, binned, colors, questions) {
   shift <- setNames(c(-40, 40), names(colors))  # so the two kinds of points do not overlap
   points <- keep(binned) |> mutate(year = year + shift[as.character(kind)])
   ggplot(mapping = aes(year)) +
-    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
+    geom_hline(yintercept = c(0, 1), colour = grey_light, linewidth = 0.25) +
     geom_ribbon(data = keep(curves), aes(ymin = lower, ymax = upper, fill = kind), alpha = 0.18, show.legend = FALSE) +
     geom_point(data = points, aes(y = share, colour = kind, size = n), alpha = 0.7) +
     geom_line(data = keep(curves), aes(y = mean, colour = kind), linewidth = 0.7) +
@@ -178,7 +191,7 @@ compare_slopes_plot <- function(estimates, colors) {
     mutate(question = factor(question, levels = rev(all_questions)), panel = question_panel(question),
            model = factor(model, levels = names(colors))) |>
     ggplot(aes(mean, question, colour = model, group = fct_rev(model))) +
-    geom_vline(xintercept = 0, colour = "grey60") +
+    geom_vline(xintercept = 0, colour = grey_mid) +
     geom_pointrange(aes(xmin = lower, xmax = upper), position = position_dodge(width = 0.6), size = 0.15) +
     scale_colour_manual(values = colors) +
     labs(x = "Time slope (log-odds per 1,000 years)", y = NULL, colour = NULL) +

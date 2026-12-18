@@ -1,317 +1,317 @@
-entry_id,S5A,S5B,S5C,S5D,S5E,package,entry_name,year_from,year_to,world_region,tradition,abrahamic,expert,data_source,n_missing
-174,0,1.86885257366986e-6,4.4661374866169494e-114,3.1871233570775995e-15,0.9999981311474231,S5E,Matthew-James-Didache Movement,50,160,Southwest Asia,christian,1,vojtech kase,Database of Religious History (DRH) [default],0
-176,0,1.5086773666453393e-8,0.9997604414667096,5e-324,2.39543446516657e-4,S5C,Qumran Movement,-150,68,Southwest Asia,jewish,1,jutta jokiranta,Database of Religious History (DRH) [default],1
-182,0,0.0015783027076501893,0,0,0.9984216972923498,S5E,Pauline Christianity,48,56,Europe,christian,1,anders petersen,Database of Religious History (DRH) [default],2
-196,0,4.259190672226719e-7,2.5843328670758145e-32,1.5934247101268435e-14,0.9999995740809169,S5E,Pauline Christianity (ca. 45-60 CE),45,60,Europe,christian,1,fred tappenden,Database of Religious History (DRH) [default],7
-211,0,1,1.6478603084737098e-179,0,6.921378333878405e-54,S5B,Amarna Religion,-1350,-1320,Africa,other,0,thomas schneider,Database of Religious History (DRH) [default],8
-224,0.9999998927413234,1.0725867663736672e-7,0,0,8.501972146041556e-26,S5A,Old Norse Fornsed,600,1100,Europe,other,0,neil price,Database of Religious History (DRH) [default],2
-230,0,0.9999999997024054,3.361382034721338e-119,0,2.9759468837601503e-10,S5B,Religion in Mesopotamia,-3300,-539,Southwest Asia,other,0,karen sonik,Database of Religious History (DRH) [default],6
-263,0,1.2261232243990153e-8,3.706559630717287e-115,3.62622166627322e-15,0.9999999877387641,S5E,Irish Catholicism,2000,2015,Europe,christian,1,conn herriott,Database of Religious History (DRH) [default],0
-308,0,0.0708597137615129,1.2801493470261774e-29,2.2161244958279454e-14,0.9291402862384649,S5E,Neo-Assyrian Scholars,-900,-501,Southwest Asia,other,0,anne-caroline rendu loisel,Database of Religious History (DRH) [default],6
-355,0,5.7077363820401185e-6,2.773048499174311e-29,1.649912772868524e-15,0.9999942922636165,S5E,Paul the Apostle,50,60,Europe,christian,1,robyn walsh,Database of Religious History (DRH) [default],6
-358,0,4.33811287138514e-6,8.036812070426355e-29,1.3883489706415383e-41,0.9999956618871286,S5E,16th-17th c. Gauḍīya Vaiṣṇava Tradition,1500,1699,South Asia,hindu,0,travis chilcott,Database of Religious History (DRH) [default],1
-361,0.9999991978822758,8.021177241523687e-7,0,0,2.4285992148336983e-25,S5A,Classical Greek Religion,-500,-300,Europe,other,0,source: osborne et al.,Database of Religious History (DRH) [default],2
-381,0,1.874251426226822e-9,0,0.9871766979166845,0.012823300209064106,S5D,Sikhism: Guru Nanak to Guru Arjan,1469,1606,South Asia,other,0,toby braden johnson,Database of Religious History (DRH) [default],2
-383,0,0.9958627757046563,0,0.004032721779553401,1.0450251579024956e-4,S5B,Varkaris,1200,1700,South Asia,hindu,0,ravi khangai,Database of Religious History (DRH) [default],1
-390,0,0.9999999999999399,0,0,6.007669341330453e-14,S5B,Dasara,1610,2016,South Asia,hindu,0,caleb simmons,Database of Religious History (DRH) [default],0
-392,0,1.920128663229887e-8,0,0.9947065484597554,0.005293432338957996,S5D,Sikhism: Guru Hargobind to Guru Gobind Singh,1606,1708,South Asia,other,0,toby braden johnson,Database of Religious History (DRH) [default],2
-395,0,0.0011898447736300802,1.639489550211285e-29,5.501457480852917e-16,0.9988101552263694,S5E,International Society for Krishna Consciousness (ISKCON),1966,2016,Africa,hindu,0,aleksandar uskokov,Database of Religious History (DRH) [default],3
-400,0,0.05416121550147081,0,1.0507632537507123e-15,0.9458387844985281,S5E,Singaporean Mega-Churches,1980,2015,Southeast Asia,christian,1,justin lane,Database of Religious History (DRH) [default],0
-416,0,1.0199829225458586e-4,3.9314233868961214e-145,3.4415182739491322e-15,0.9998980017077419,S5E,Edinoverie,1800,1918,Europe,christian,1,james white,Database of Religious History (DRH) [default],0
-420,0,1.1355608328394404e-4,3.2114274985112066e-29,1.2486130669771928e-40,0.999886443916716,S5E,Swaminarayan Sampraday,1800,2017,Africa,hindu,0,bhakti mamtora,Database of Religious History (DRH) [default],2
-424,0,0.9999975824581318,0,1.5030843347497367e-161,2.4175418682788784e-6,S5B,Achaemenid Religion,-550,-330,Southwest Asia,other,0,amirardalan emami,Database of Religious History (DRH) [default],1
-439,0,0.9999999999999873,0,0,1.2707190200388395e-14,S5B,Śaiva Magic,800,1500,South Asia,hindu,0,aaron michael ullrey,Database of Religious History (DRH) [default],3
-441,0,0.9999999999937791,0,0,6.220950100383632e-12,S5B,Worshipers of Śītalā,1690,2017,South Asia,hindu,0,jeremy hanes,Database of Religious History (DRH) [default],2
-442,0,3.041969664843788e-7,1.615967676232149e-115,5.091876633077422e-15,0.9999996958030285,S5E,Donatism,311,427,Africa,christian,1,heather barkman,Database of Religious History (DRH) [default],4
-456,0,3.858197507185974e-6,6.603736271558533e-31,1.1938984146815268e-13,0.9999961418023734,S5E,The Essenes,-165,75,Southwest Asia,jewish,1,carson bay,Database of Religious History (DRH) [default],5
-472,0,3.600408396408717e-5,0.9999635953615629,0,4.0055447307918625e-7,S5C,Karma Kagyu or Kamtsang Kagyu,1110,2017,South Asia,buddhist,0,mriti gyana,Database of Religious History (DRH) [default],0
-476,0,3.350051996563361e-5,0.9127688281006716,1.1813915457865624e-29,0.08719767137936277,S5C,Cham Bani,1000,2015,Southeast Asia,islamic,1,william noseworthy,Database of Religious History (DRH) [default],0
-483,0,3.1844586070167855e-5,1.7973836488276188e-145,6.2923043723967536e-15,0.9999681554139235,S5E,Northern Irish Roman Catholics,2015,2016,Europe,christian,1,samuel ward,Database of Religious History (DRH) [default],3
-484,0,1.8833489940293608e-6,0,4.025083384524201e-14,0.9999981166509656,S5E,Northern Irish Protestants,2015,2016,Europe,christian,1,samuel ward,Database of Religious History (DRH) [default],2
-486,0,6.646401322906798e-10,1.347817074148984e-32,6.8148266084188744e-15,0.999999999335353,S5E,Church of Jesus Christ of Latter-day Saints (early),1830,1951,North America,christian,1,kevin pepper,Database of Religious History (DRH) [default],0
-492,0,0.9999999999999946,0,0,5.3829984850265684e-15,S5B,Roman Divination,-800,380,Europe,other,0,paul robertson,Database of Religious History (DRH) [default],0
-520,0,0.00299217901333888,0.9970076198434847,0,2.0114317636206394e-7,S5C,Cham Ahiér,1600,2015,Southeast Asia,hindu,0,william noseworthy,Database of Religious History (DRH) [default],0
-525,0,6.646401322906798e-10,1.347817074148984e-32,6.8148266084188744e-15,0.999999999335353,S5E,Church of Jesus Christ of Latter-day Saints (modern),1951,2018,Africa,christian,1,kevin pepper,Database of Religious History (DRH) [default],0
-526,0,3.922222335217141e-7,1.8417354061919277e-61,2.2897567175609322e-14,0.9999996077777437,S5E,Hmong Christianity,1900,2018,Southeast Asia,christian,1,seb rumsby,Database of Religious History (DRH) [default],0
-534,0,0.559471536585913,0,3.068171331668116e-40,0.4405284634140871,S5B,Roman Imperial Cult,-42,518,Europe,other,0,gretel rodríguez,Database of Religious History (DRH) [default],9
-562,0,2.021057775871177e-8,3.6764204599553297e-31,3.0385131601910005e-15,0.9999999797894191,S5E,Medieval Śrīvaiṣṇavism,1017,1445,South Asia,hindu,0,suganya anandakichenin,Database of Religious History (DRH) [default],1
-563,0,0.9999848204553351,0,1.014358032052105e-308,1.5179544664892427e-5,S5B,"Gaddi, a Hindu community of the Western Himalayas",1845,2018,South Asia,hindu,0,stephen christopher,Database of Religious History (DRH) [default],0
-564,0,8.314885900837283e-6,0,9.456765239093413e-171,0.9999916851140991,S5E,Tribal Christianity (and allied castes) in the Himalayas,1950,2018,South Asia,christian,1,stephen christopher,Database of Religious History (DRH) [default],0
-567,0,2.3910500642531778e-5,4.1496120724266784e-172,4.876859136231883e-16,0.999976089499357,S5E,Gay and Lesbian Vaishnava Association (GALVA-108),2001,2024,Europe,hindu,0,stephen christopher,Database of Religious History (DRH) [default],0
-570,0,2.257350818695899e-5,2.1714581509708435e-31,0.8242600774062457,0.17571734908556716,S5D,Supreme Master Ching Hai World Society,1986,2018,Southeast Asia,buddhist,1,stephen christopher,Database of Religious History (DRH) [default],6
-592,0,0.001970739577719538,0,3.111223729735195e-15,0.9980292604222774,S5E,Veerashaivas,1200,2018,South Asia,hindu,0,sushumna kannan,Database of Religious History (DRH) [default],0
-624,0,6.749687148346371e-9,1.433433882940311e-30,2.4546574705869206e-14,0.9999999932502882,S5E,The Roshaniyya,1550,1640,South Asia,islamic,1,william sherman,Database of Religious History (DRH) [default],1
-632,0,0.9999999997327607,9.287674450047294e-179,2.5226957331973265e-48,2.672392574182757e-10,S5B,Local Religion at Selinous,-650,-409,Europe,other,0,ryan johnson,Database of Religious History (DRH) [default],2
-633,0,0.2008424277417936,0.7991570146570244,0,5.576011819533802e-7,S5C,Mādhva,1238,2018,South Asia,hindu,0,anusha rao,Database of Religious History (DRH) [default],4
-639,0,5.773403534519287e-5,1.6422321998660187e-124,0.9999422659646549,1.0832968969119232e-49,S5D,Chinese Esoteric Buddhism (Tang Tantrism),716,900,East Asia,buddhist,0,xing wang,Database of Religious History (DRH) [default],4
-645,0,5.3426862928612307e-8,6.526782121014109e-32,0.9297547349590302,0.07024521161410682,S5D,"Meo Muslim, Mev, Mewati Muslim",1100,2020,South Asia,islamic,1,reena kukreja,Database of Religious History (DRH) [default],3
-661,0,1.544337528514569e-7,6.867556993818258e-115,2.803673933355744e-15,0.9999998455662444,S5E,Congregation of Savigny,1113,1147,Europe,christian,1,jacob doss,Database of Religious History (DRH) [default],0
-676,0,5.554698849903754e-8,6.285720874706877e-31,1.5852676892446137e-15,0.99999994445301,S5E,"The Order of the Holy Trinity for the Redemption of Captives, 1198-1500",1198,1500,Europe,christian,1,hazel j. hunter blair,Database of Religious History (DRH) [default],1
-680,0,3.010563680843627e-5,7.296118317148713e-30,5.99803428640397e-40,0.9999698943631916,S5E,Gujarati Mata Worshipers,1850,2019,South Asia,hindu,0,darry dinnell,Database of Religious History (DRH) [default],1
-688,0,4.166439111055527e-11,6.493872319161036e-127,0.9999999999583357,3.300703022013176e-51,S5D,Darul Uloom Deoband,1866,2019,South Asia,islamic,1,quinn clark,Database of Religious History (DRH) [default],0
-690,0,8.924783674506733e-10,1.8904749458100529e-31,1.1577405131985912e-13,0.9999999991074059,S5E,Ahl-e-Sunnat wa Jamaat,1880,2019,South Asia,islamic,1,quinn clark,Database of Religious History (DRH) [default],0
-714,0,0.9999999902227537,8.749070202603353e-178,0,9.777246341214748e-9,S5B,Tamil Śaiva Bhakti,550,850,South Asia,hindu,0,will sweetman,Database of Religious History (DRH) [default],0
-738,0,0.9957430199903057,4.593602530657854e-59,2.436967497721726e-17,0.004256980009694355,S5B,Ancient Egyptian,-3000,300,Africa,other,0,bethany simpson,Database of Religious History (DRH) [default],0
-771,0,4.270338755172674e-8,0,5.374310622981251e-14,0.9999999572965588,S5E,Muscular Christianity,1762,2020,Europe,christian,1,adam park,Database of Religious History (DRH) [default],0
-788,0.9999705142406079,2.9485759392041542e-5,0,0,3.6343492081299616e-24,S5A,The Late Bronze Age City-State of Ugarit,-1500,-1200,Southwest Asia,other,0,shane m. thompson,Database of Religious History (DRH) [default],1
-839,0,1.7271443121443952e-7,1.3608550264193264e-144,7.299988149341766e-14,0.9999998272854957,S5E,19th century German Protestantism,1788,1914,Europe,christian,1,ryan fitzgerald,Database of Religious History (DRH) [default],1
-842,0,1.4991194035803596e-5,4.566191970403613e-145,1.184798485646917e-14,0.9999850088059523,S5E,American Evangelicalism,1730,2020,North America,christian,1,andrew gardner,Database of Religious History (DRH) [default],0
-843,0,2.8429741717078384e-9,8.215264447517703e-32,4.467691501274571e-15,0.9999999971570214,S5E,Bnay Qyāmā and Bnāt Qyāmā,300,900,Southwest Asia,christian,1,jonathan warner,Database of Religious History (DRH) [default],0
-849,0,9.993440190980292e-146,1.713607433643286e-124,1,2.1743387596857846e-51,S5D,"""Gaiwiio Religion,"" ""Longhouse Religion,"" or ""The Way of Handsome Lake"" of the Seneca Tribe",1750,1850,North America,other,0,james waters,Database of Religious History (DRH) [default],0
-851,0,3.048801065472817e-9,0,0.9978912296018816,0.0021087673493174345,S5D,Sikhism in the United States,1899,2020,North America,other,0,tejpaul singh bainiwal,Database of Religious History (DRH) [default],1
-854,0,0.999999999999241,0,0,7.589572108508519e-13,S5B,pre-Christian Irish,-400,900,Europe,other,0,ronald hicks,Database of Religious History (DRH) [default],2
-855,0,9.654903897761701e-10,2.847060757270203e-157,0.9999999990345095,3.144262291720381e-51,S5D,Middle-Class Migrant Muslims in the UAE,1900,2020,Southwest Asia,islamic,1,joud alkorani,Database of Religious History (DRH) [default],0
-857,0,1.3875311902790185e-6,3.231373590211942e-288,1.264937851664086e-13,0.9999986124686833,S5E,Wesleyanism,1738,2020,Africa,christian,1,tasi perkins,Database of Religious History (DRH) [default],0
-859,0,0.9999999999981813,0,0,1.818645631537849e-12,S5B,Valentinians,135,400,Europe,christian,1,chance bonar,Database of Religious History (DRH) [default],0
-860,0,0.0978672476614509,0,0.9021327523385491,4.4498188320190834e-52,S5D,Kimpa Vita,1704,2020,Africa,christian,1,sandry matondo,Database of Religious History (DRH) [default],0
-869,0,8.905626521086701e-6,2.0503697123404307e-29,0.1408230463504889,0.8591680480229901,S5E,Sichuan Esoteric Buddhist Cult,855,1279,East Asia,buddhist,0,yi liu,Database of Religious History (DRH) [default],4
-873,0,4.010103201971691e-9,1.1123955574306627e-31,1.0372302575164005e-14,0.9999999959898863,S5E,The Branch Davidians,1962,1993,North America,christian,1,joanna smith,Database of Religious History (DRH) [default],0
-879,0,6.518749087083668e-10,0,2.4351264457983144e-13,0.9999999993478816,S5E,Free Methodist Church,1860,2020,Africa,christian,1,steven lane,Database of Religious History (DRH) [default],0
-880,0,9.258486867192247e-9,1.208144328491439e-31,1.2195800893431474e-13,0.9999999907413912,S5E,Egyptian Salafism (inluding North Africa and West Asia),1870,2015,Southwest Asia,islamic,1,nareman amin,Database of Religious History (DRH) [default],1
-883,0,1.3203112795375146e-8,0,1.924273205003542e-14,0.9999999867968682,S5E,Catholics in the People's Republic of China (PRC),1949,2020,Central Eurasia,christian,1,john lindblom,Database of Religious History (DRH) [default],0
-884,0,2.2196856291565272e-10,5.255129705601638e-32,5.5053455244170536e-14,0.9999999997779764,S5E,Sub Saharan Africa Pentecostalism,1907,2022,Africa,christian,1,azizou atte-oudeyi,Database of Religious History (DRH) [default],0
-885,0,1.0946142208384852e-5,3.1423536597012557e-112,2.4446191674417406e-41,0.9999890538577917,S5E,Contemporary West African Vodun,1960,2022,Africa,other,0,azizou atte-oudeyi,Database of Religious History (DRH) [default],0
-886,0,1.7748362045009806e-7,1.0521029584814323e-30,1.96313369021586e-40,0.9999998225163795,S5E,Pushtimarg (The Path of Grace) in the UK and Gujarat,1990,2020,Europe,hindu,0,anishka gheewala lohiya,Database of Religious History (DRH) [default],0
-888,0,1.999400564796991e-5,3.744699232654376e-60,1.494614659375745e-14,0.9999800059943371,S5E,Céli Dé monks,780,900,Europe,christian,1,exequiel monge allen,Database of Religious History (DRH) [default],0
-891,0,4.3979975594903425e-6,2.0889515246069664e-29,8.540772097174902e-41,0.9999956020024405,S5E,Peruvian Mormons,1956,2020,South America,christian,1,jason palmer,Database of Religious History (DRH) [default],0
-892,0,8.17092753358119e-9,1.6155863918556625e-115,5.01026425073065e-15,0.9999999918290675,S5E,Charismatic Renewal Movement in Christianity - Second Wave Pentecostalism,1960,2020,North America,christian,1,nathan womack,Database of Religious History (DRH) [default],0
-894,0,1.0892714418020822e-5,0,5.0613233762613055e-171,0.999989107285582,S5E,Universal Fellowship of Metropolitan Community Churches,1968,2020,North America,christian,1,william stell,Database of Religious History (DRH) [default],0
-896,0,0.9999884749368593,0,0,1.1525063140838443e-5,S5B,Sannō Shintō,800,1571,East Asia,buddhist,0,emanuela sala,Database of Religious History (DRH) [default],0
-899,0,4.695508496994882e-7,2.0299278632400257e-157,0.9999995304491502,3.770060574324451e-52,S5D,Nahdlatul Ulama (NU),1926,2020,Southeast Asia,islamic,1,verena meyer,Database of Religious History (DRH) [default],1
-906,0,4.010103201971691e-9,1.1123955574306627e-31,1.0372302575164005e-14,0.9999999959898863,S5E,The Church of England,1963,2020,Europe,christian,1,jamie franklin,Database of Religious History (DRH) [default],0
-910,0,6.777420846580814e-5,7.981101414230989e-256,1.8214492267299924e-40,0.9999322257915341,S5E,Christian Base Community movement,1968,1998,North America,christian,1,brendan jordan,Database of Religious History (DRH) [default],0
-914,0,0.027160966679521163,0,3.756771555116175e-170,0.9728390333204789,S5E,Tariqa Shadhiliyya,1258,2020,Africa,islamic,1,john thibdeau,Database of Religious History (DRH) [default],0
-915,0,1.3056923583249658e-7,0,1.8788923606446602e-14,0.9999998694307455,S5E,Protestantism welcoming People with Disabilities,2000,2020,North America,christian,1,kevin vollrath,Database of Religious History (DRH) [default],0
-919,0,2.8240285919307555e-5,0,1.494338709947298e-39,0.9999717597140807,S5E,Catholicism in contemporary Croatia,1995,2020,Europe,christian,1,miguel alcalde,Database of Religious History (DRH) [default],0
-921,0,0.9999897927619551,5.467263868758024e-119,1.3966194514921156e-47,1.0207238044879555e-5,S5B,Bhils,1700,2020,South Asia,christian,1,maharshi vyas,Database of Religious History (DRH) [default],1
-925,0,0.011239312181408005,3.7687028705921563e-143,2.887638257264846e-14,0.9887606878185632,S5E,Rabbinic Judaism (Babylonia),220,650,Southwest Asia,jewish,1,yoni nadiv,Database of Religious History (DRH) [default],0
-927,0,3.1277144212435307e-6,8.557588518123838e-30,8.142999536295678e-14,0.9999968722854974,S5E,Zealots,0,74,Southwest Asia,jewish,1,m. john-patrick o’connor,Database of Religious History (DRH) [default],4
-931,0,3.104298957893387e-8,0,5.398177681974317e-15,0.999999968957005,S5E,The Society of Jesus (Jesuits) in Britain,1580,2020,Europe,christian,1,katherine ajibade,Database of Religious History (DRH) [default],0
-933,0,0.014357726426686274,4.7042596766841195e-144,0.9574732687690743,0.028169004804239433,S5D,Marcionites,144,1000,Europe,christian,1,chance bonar,Database of Religious History (DRH) [default],0
-935,0,1.4289297099694108e-7,2.199026655262792e-31,1.3905675175547087e-14,0.9999998571070151,S5E,Nigerian Pentecostalism,1910,2020,Africa,christian,1,naomi richman,Database of Religious History (DRH) [default],0
-937,0,0.02078719807041627,2.7791436171688025e-27,7.01395732560244e-41,0.9792128019295837,S5E,Vestal Virgins,-800,394,Europe,other,0,juan dopico,Database of Religious History (DRH) [default],1
-941,0,0.004782194826354232,1.4472954435372565e-173,0.07788781124049776,0.917329993933148,S5E,Chan Buddhists in early Qing period,1600,1700,East Asia,buddhist,0,nan ouyang,Database of Religious History (DRH) [default],9
-942,0,2.0321938529616534e-9,4.4909963525561953e-116,2.3825058987985e-15,0.9999999979678036,S5E,African Methodist Episcopal Church,1816,2020,Africa,christian,1,mélena laudig,Database of Religious History (DRH) [default],0
-943,0,1.7153071489668583e-8,6.780314442970872e-31,6.799915862621817e-15,0.9999999828469217,S5E,Moravian Missionaries in Nunatsiavut,1752,2020,North America,christian,1,emma gilheany,Database of Religious History (DRH) [default],0
-944,0,1.3424170079655276e-4,1.4699214885506545e-29,2.8956855887894735e-15,0.9998657582992005,S5E,Mohyla's Ukrainian Church,1620,1700,Europe,christian,1,ievgeniia sakal,Database of Religious History (DRH) [default],7
-948,0,8.298688573056442e-6,4.103759584410668e-31,7.0882279141488475e-15,0.9999917013114199,S5E,Christianity in Ephesus,120,300,Southwest Asia,christian,1,travis proctor,Database of Religious History (DRH) [default],6
-950,0,4.1732394159400507e-13,0,0.9999999999995827,8.350177506400455e-52,S5D,The Religious Society of Friends,1652,2020,Africa,christian,1,andrew taylor,Database of Religious History (DRH) [default],0
-953,0,3.533283015571297e-8,0,0.9829379409334817,0.01706202373368805,S5D,Sachchai,1975,2020,South Asia,other,0,amar bk,Database of Religious History (DRH) [default],0
-958,0,8.380534147554858e-8,3.0573233064944915e-115,4.539038409647676e-15,0.9999999161946539,S5E,Society of Jesus,1540,1773,Europe,christian,1,thomas santa maria,Database of Religious History (DRH) [default],1
-961,0,2.98266579498515e-7,1.705892031269879e-145,3.806640880309731e-15,0.9999997017334167,S5E,Romanian Orthodox Church,1885,2020,Europe,christian,1,giuseppe tateo,Database of Religious History (DRH) [default],0
-963,0,1.4667747016918486e-6,6.831982274757258e-30,1.7660296432399007e-293,0.9999985332252982,S5E,The Knights Templar,1119,1312,Europe,christian,1,emma zürcher,Database of Religious History (DRH) [default],2
-965,0,1.3392463133405034e-9,4.3372228052160215e-31,8.379246159655726e-14,0.9999999986606698,S5E,Pachomian Monasticism,323,548,Africa,christian,1,tola rodrick,Database of Religious History (DRH) [default],0
-966,0,1.1776256387133637e-8,1.0347764349394643e-30,0.9764687648251674,0.023531223398576245,S5D,"Naqshbandī Order, Naqshbandī Tarīqa, Naqshbandīyyah, Khwājagān,",1318,2020,Central Eurasia,islamic,1,adam tyson,Database of Religious History (DRH) [default],1
-968,0,4.67075725613226e-8,0,1.0630336124367612e-13,0.999999953292321,S5E,"Anabaptist Mennonites in North America, 1683-2021",1683,2021,North America,christian,1,sarah bixler,Database of Religious History (DRH) [default],0
-970,0,3.913557501645203e-6,2.8703648972660066e-30,8.873518715021919e-16,0.9999960864424975,S5E,Cult of Isis (Mysteries of Isis),-323,500,Europe,other,0,juan dopico,Database of Religious History (DRH) [default],3
-971,0,0.9999999618627934,6.105070045459218e-209,1.3612050490709865e-32,3.8137206619449e-8,S5B,Gāṇapatya,500,2020,South Asia,hindu,0,aditya bhattacharjee,Database of Religious History (DRH) [default],0
-972,0,1.0290395471315667e-6,1.299094821440272e-60,7.718977606713188e-15,0.999998970960445,S5E,Nestorian Christianity,431,1500,Southwest Asia,christian,1,srecko koralija,Database of Religious History (DRH) [default],0
-973,0,2.4546282534009087e-145,0.9999999999733975,0,2.660253778861076e-11,S5C,The Sarna religion of the Oraons of Jharkhand,1845,2019,South Asia,other,0,meenakshi munda,Database of Religious History (DRH) [default],0
-974,0,1.240974325781391e-7,3.279081709455456e-240,0.9999998759025673,3.129516955833795e-50,S5D,"Greek Chalcedonian Christians, Nicaea",1204,1261,Southwest Asia,christian,1,nikolas churik,Database of Religious History (DRH) [default],0
-975,0,1.3542610008236003e-9,1.9575005641822997e-116,3.291851737083577e-15,0.9999999986457356,S5E,Neo-Charismatic Movement - Third Wave Charismatic Movement,1980,2020,North America,christian,1,nathan womack,Database of Religious History (DRH) [default],0
-976,0,0.011720045173503332,1.4146930313757912e-32,2.780689456085731e-13,0.9882799548262187,S5E,Mising Community,1187,2019,South Asia,hindu,0,nimisha thakur,Database of Religious History (DRH) [default],3
-977,0,3.4786928030088597e-9,4.325066542421599e-157,0.9999999965213072,7.239409365202578e-52,S5D,Chishti Sufis,1200,2020,South Asia,islamic,1,hallie swanson,Database of Religious History (DRH) [default],0
-978,0,2.74543567925021e-7,1.2443628933053634e-30,2.8788617307871003e-40,0.999999725456432,S5E,Indonesian Catholicism,1500,2020,Southeast Asia,christian,1,meghan rose donnelly,Database of Religious History (DRH) [default],1
-980,0,3.781926788380906e-4,0,0.9909469558618653,0.008674851459296569,S5D,Pure Land Buddhist Schools in Early Medieval Japan,1175,1333,East Asia,buddhist,0,kentaro ide,Database of Religious History (DRH) [default],0
-982,0,4.955306942728826e-5,1.3523232277068441e-31,1.2706437869372404e-14,0.99995044693056,S5E,The Samaritans (Persian to early Roman periods),-499,100,Southwest Asia,jewish,1,sara boston,Database of Religious History (DRH) [default],6
-984,0,1.4050513837895799e-7,9.006204273340099e-145,7.139433408180497e-14,0.9999998594947902,S5E,Calvinism (Early/Reformation),1520,1565,Europe,christian,1,chelsea williams,Database of Religious History (DRH) [default],0
-987,0,5.285518225923264e-148,1.1656919202870204e-124,1,1.2030355589937982e-51,S5D,"Parsis, Zoroastrians of India",1600,2020,South Asia,other,0,kerman daruwalla,Database of Religious History (DRH) [default],2
-988,0,0.0646347640757837,0,3.6913751316400597e-278,0.9353652359242163,S5E,Churches of Christ- United States,1832,2020,North America,christian,1,mason lee,Database of Religious History (DRH) [default],1
-989,0,5.846818390971035e-10,3.313627271039269e-32,0.9355368707872617,0.06446312862805655,S5D,Opus Dei,1928,2020,Europe,christian,1,margaret freddoso,Database of Religious History (DRH) [default],0
-993,0,8.110876082409834e-6,0.9992377348296162,0,7.54154294301426e-4,S5C,Pontifex Maximus and Pontifices (Pontifical College),-712,380,Europe,other,0,juan dopico,Database of Religious History (DRH) [default],0
-994,0,2.6723466225315304e-9,4.8486232491856136e-32,1.4331163792441374e-14,0.9999999973276391,S5E,"Monastic Communities of Lower Egypt: Nitria, Kellia, Scetis",330,470,Africa,christian,1,tola rodrick,Database of Religious History (DRH) [default],0
-995,0,0.009009158033280132,0,0.9897484640907294,0.0012423778759905022,S5D,Tamil Neo-Saivism,1841,2020,South Asia,hindu,0,collin sibley,Database of Religious History (DRH) [default],1
-1004,1.633377214497713e-42,0.999999999999934,0,0,6.595415235074288e-14,S5B,Religion in Roman Ostia,-200,300,Europe,other,0,mark locicero,Database of Religious History (DRH) [default],3
-1012,0,0.014982239634629644,6.556008153129603e-112,1.0250181815901028e-293,0.9850177603653703,S5E,Inhabitants of Medieval Kurgus,550,1500,Africa,christian,1,loretta kilroe,Database of Religious History (DRH) [default],2
-1013,0,0.9957786164951509,0,0,0.004221383504849194,S5B,Estado da Índia Renegades in Deccan,1510,1640,South Asia,islamic,1,eduardo nogueira,Database of Religious History (DRH) [default],1
-1024,0,7.5899144886332065e-149,6.9983380259364635e-127,1,1.1896899840745786e-50,S5D,Universal Salvation Ritual,1200,1920,East Asia,buddhist,0,jingyu liu,Database of Religious History (DRH) [default],3
-1028,0,1.7866971224983505e-7,0,0.9999998213302879,4.686997043495313e-52,S5D,German Pietists (Hasidei Ashkenaz),1100,1250,Europe,jewish,1,caroline gruenbaum,Database of Religious History (DRH) [default],7
-1037,0,0.04318012842187933,0.6895219714391639,6.006383945058226e-42,0.2672979001389566,S5C,Third Intermediate Period in Ancient Egypt,-1100,-650,Africa,other,0,john taylor,Database of Religious History (DRH) [default],8
-1038,0,1.0510331594852652e-11,1.1975559702542108e-127,0.9999999999894896,5.023736118008678e-51,S5D,Sino-Muslims in Qing China,1644,1911,East Asia,islamic,1,shaodan zhang,Database of Religious History (DRH) [default],0
-1041,0,1.1430866128307673e-8,2.955350744572385e-31,9.395282071954067e-15,0.9999999885691245,S5E,Korean Catholicism,1600,2021,East Asia,christian,1,franklin rausch,Database of Religious History (DRH) [default],0
-1043,0,8.281425767111624e-8,5.619313881109757e-31,0.3783157282906509,0.6216841888950914,S5E,Islam in Aceh,1500,2020,Southeast Asia,islamic,1,joshua gedacht,Database of Religious History (DRH) [default],7
-1044,1,1.0458431044882795e-150,0,0,1.1389490853790213e-77,S5A,Han Imperial Cult under Emperor Wu,-141,-87,East Asia,chinese,0,rebecca robinson,Database of Religious History (DRH) [default],2
-1051,0,0.9999999999996881,8.776651545793276e-180,0,3.118626133515498e-13,S5B,Religion at Tell el-Dab'a (ancient Avaris) in Ancient Egypt,-1960,-1550,Africa,other,0,uros matic,Database of Religious History (DRH) [default],3
-1069,0,6.294063242055652e-4,0.9993660241340476,0,4.5695417467834145e-6,S5C,Religion at Deir el-Medina,-1504,-1069,Africa,other,0,iria souto,Database of Religious History (DRH) [default],3
-1076,0,0.0011369723083173037,6.767621925851383e-86,1.8687589624076655e-14,0.9988630276916639,S5E,Inquisitors of Goa's Santo Ofício,1560,1773,South Asia,christian,1,eduardo nogueira,Database of Religious History (DRH) [default],3
-1087,0,0.010366765372461261,2.0736141622045353e-31,2.375597561117567e-15,0.9896332346275365,S5E,The Bogomils,969,1400,Europe,christian,1,ian randall,Database of Religious History (DRH) [default],6
-1108,0,3.1187903325759193e-7,0.006336363034151237,7.078131529792692e-15,0.9936633250868084,S5E,Early Christianity and Monasticism in Egypt,0,600,Southwest Asia,christian,1,tim vivian,Database of Religious History (DRH) [default],5
-1127,0,4.010103201971691e-9,1.1123955574306627e-31,1.0372302575164005e-14,0.9999999959898863,S5E,Anglican Church of Korea,1890,2021,East Asia,christian,1,sean kim,Database of Religious History (DRH) [default],0
-1129,0,0.999999999956578,2.787171586285064e-293,1.5217430162752074e-24,4.342202018749946e-11,S5B,Ancient Thessalians,-700,476,Europe,other,0,gino canlas,Database of Religious History (DRH) [default],1
-1140,0.999806523142362,1.9347685763799563e-4,0,0,1.4622622475158383e-19,S5A,Early Medieval Confucianism,220,589,East Asia,chinese,0,keith knapp,Database of Religious History (DRH) [default],0
-1149,0,2.120125697936965e-6,0.13129145109308957,4.1688563587292724e-43,0.8687064287812125,S5E,Christianity in Tang China,618,906,East Asia,christian,1,dingjian xie,Database of Religious History (DRH) [default],3
-1172,0,0.9124532582235627,5.6060414880371854e-61,0.02667721621465761,0.06086952556177957,S5B,Twofold Mystery (Chongxuan 重玄),500,700,East Asia,chinese,0,friederike assandri,Database of Religious History (DRH) [default],1
-1178,0,1.857279483877806e-9,0,0.9999999981427206,4.4120935629549546e-52,S5D,Modern Mystery School (MMS),1997,2021,South America,other,0,stephen christopher,Database of Religious History (DRH) [default],1
-1180,0,0.9501005696693647,5.588903950164571e-59,5.117544468168449e-43,0.049899430330635396,S5B,Batak Traditional Religions,1600,2020,Southeast Asia,other,0,william noseworthy,Database of Religious History (DRH) [default],0
-1192,0,6.293856044784117e-4,1.590137911104171e-59,2.5383981105782933e-39,0.9993706143955217,S5E,Kaharingan,1945,2021,Southeast Asia,hindu,0,william noseworthy,Database of Religious History (DRH) [default],2
-1218,0,7.570426142101755e-6,2.1860637100276913e-30,0.4068537276103159,0.593138701963542,S5E,Yiguan Dao/I-Kuan Tao 一貫道,1870,2021,East Asia,chinese,0,yong chen,Database of Religious History (DRH) [default],2
-1229,0,2.7408997536786924e-8,9.17549794512591e-32,1.2983288498254743e-14,0.9999999725909895,S5E,Three Self Patriotic Movement (TSPM),1950,2021,Central Eurasia,christian,1,mark mcleister,Database of Religious History (DRH) [default],1
-1241,0,3.9674568131516035e-5,7.338381701394683e-30,9.435857556061247e-15,0.9999603254318591,S5E,Taiping 太平 Movement,1837,1866,East Asia,christian,1,p. richard bohr,Database of Religious History (DRH) [default],4
-1247,0,1.7153071489668583e-8,6.780314442970872e-31,6.799915862621817e-15,0.9999999828469217,S5E,Exovedate,1885,1885,North America,christian,1,patrick miller,Database of Religious History (DRH) [default],0
-1248,0,1.0154242753657006e-4,6.9756573287871654e-31,3.2219770107376065e-40,0.9998984575724634,S5E,Religion in the Old Assyrian Period,-1972,-1718,Southwest Asia,other,0,trey nation,Database of Religious History (DRH) [default],3
-1258,0,2.604228010065162e-6,0.003157732937286677,2.3592935544122286e-14,0.9968396628346796,S5E,Religion in Judah,-1000,-586,Southwest Asia,other,0,kurtis peters,Database of Religious History (DRH) [default],5
-1259,0,0.01008466306223822,0,0.9899153369377618,6.2860907663712555e-52,S5D,"The LuWang School, the School of Lu Xiangshan and Wang Yangming",1200,1900,Central Eurasia,chinese,0,johanna liden,Database of Religious History (DRH) [default],7
-1293,0,0.9999745020702937,0,0,2.549792970628642e-5,S5B,The Zapotec or Ben 'Zaa (The Cloud People),-2000,2022,North America,other,0,marijke stoll,Database of Religious History (DRH) [default],2
-1295,0,1.2922849190808969e-8,2.4769516179611168e-31,9.400804158397854e-14,0.9999999870770568,S5E,Donatism,311,600,Africa,christian,1,jesse hoover,Database of Religious History (DRH) [default],3
-1300,0,1.1322842528144287e-6,4.881096782744189e-30,1.0870653526317645e-40,0.9999988677157471,S5E,"Enlace de Agentes de Pastoral Indígena (EAPI, Network of Indigenous Ministry Agents)",1990,2022,North America,christian,1,eben levey,Database of Religious History (DRH) [default],1
-1307,0,4.0325672440018986e-8,1.2074759305272804e-31,1.2113436761517167e-13,0.9999999596742063,S5E,Southern Baptists,1845,2022,North America,christian,1,nathaniel a. moats,Database of Religious History (DRH) [default],3
-1308,0.9999999685198953,3.148010477510483e-8,0,0,1.446273425199626e-22,S5A,Jews and Jewish-Sympathizers in South Arabia,275,530,Southwest Asia,jewish,1,valentina a. grasso,Database of Religious History (DRH) [default],3
-1309,0,0.001154188180603814,1.4374930176435743e-85,1.9811947967683525e-43,0.9988458118193961,S5E,Circumcellions,315,500,Africa,christian,1,chance bonar,Database of Religious History (DRH) [default],3
-1311,0,7.720711439995242e-9,0,2.5669684766011118e-15,0.999999992279286,S5E,Jehovah's Witnesses,1870,2022,North America,christian,1,joanna smith,Database of Religious History (DRH) [default],0
-1321,0,1.3108464745466236e-6,8.543365133893284e-258,2.4670162600418995e-14,0.9999986891535008,S5E,Mourides (Muridiyya),1853,2022,Africa,islamic,1,tasi perkins,Database of Religious History (DRH) [default],0
-1322,0,0.9999999999915847,0,0,8.415263717963921e-12,S5B,Pagans under the Emperor Julian,361,363,Europe,other,0,jeremy swist,Database of Religious History (DRH) [default],0
-1333,0,8.997559656056626e-5,5.6437706618827376e-61,1.1483059111558498e-14,0.999910024403428,S5E,Cult of Thecla,150,600,Europe,christian,1,ryan fitzgerald,Database of Religious History (DRH) [default],0
-1334,0,1.3542610008236003e-9,1.9575005641822997e-116,3.291851737083577e-15,0.9999999986457356,S5E,No-debt Movement in US Evangelicalism,1980,2022,North America,christian,1,nathan womack,Database of Religious History (DRH) [default],0
-1335,0,8.794025184451311e-7,1.248141013479386e-208,0.9999991205974815,1.2214134659396137e-49,S5D,Congregation of the Oratory,1575,1700,Europe,christian,1,thomas santa maria,Database of Religious History (DRH) [default],0
-1341,0,2.768279997440107e-7,3.275848148905991e-30,4.7071804525142816e-14,0.9999997231719532,S5E,Muslim Students Association of the United States and Canada,1960,2022,North America,islamic,1,sherafgan tareen,Database of Religious History (DRH) [default],0
-1348,0,5.423316946787545e-6,0,2.311315266656316e-13,0.9999945766828221,S5E,Disability-focused Christianity for Palestinians,2012,2022,Southwest Asia,christian,1,kevin vollrath,Database of Religious History (DRH) [default],0
-1352,0,0.9999999999929916,1.008870885952741e-149,0,7.008309204336539e-12,S5B,Śākadvīpīya Brāhmaṇas,2,21,South Asia,hindu,0,martina palladino,Database of Religious History (DRH) [default],0
-1357,0,4.643613796489325e-5,0.9999341261954984,0,1.9437666536782457e-5,S5C,Encratites,100,400,Southwest Asia,christian,1,naiara leão,Database of Religious History (DRH) [default],6
-1371,0,4.166439111055527e-11,6.493872319161036e-127,0.9999999999583357,3.300703022013176e-51,S5D,Twelver Shi'ism in post-revolutionary Iran,1979,2022,Southwest Asia,islamic,1,hasan doagoo,Database of Religious History (DRH) [default],0
-1374,0,3.280855855287413e-8,1.410796256589455e-156,0.9999999671914416,9.379399837487184e-51,S5D,The Reformed Church (Early Orthodoxy),1560,1620,Europe,christian,1,wesley viner,Database of Religious History (DRH) [default],0
-1419,0,1.5634169367278626e-4,0.8844125951198647,6.259086672623439e-42,0.11543106318646258,S5C,Ancient Egyptian Religion in the Early 18th Dynasty,-1550,-1425,Africa,other,0,lisa sartini,Database of Religious History (DRH) [default],6
-1426,0,9.89902623831177e-7,1.0120858711758801e-30,4.531234526426563e-15,0.9999990100973717,S5E,Early Missionary Christianity in China,1580,1740,East Asia,christian,1,hui-hung chen,Database of Religious History (DRH) [default],2
-1466,0,2.10153043474936e-8,4.168138605317058e-31,0.47947659496511574,0.5205233840195799,S5E,Islamic modernists,1800,1980,Africa,islamic,1,julian weideman,Database of Religious History (DRH) [default],6
-1517,0,1.534178430232528e-7,3.468923295083325e-31,4.680695101346999e-14,0.9999998465821102,S5E,Tunisian Women's Associations,1936,1962,Africa,islamic,1,tatiana hernández-justo,Database of Religious History (DRH) [default],5
-1522,0,0.002479531978699757,0,1.1439777474616216e-13,0.9975204680211859,S5E,Tijaniyya Tariqa الطريقة التجانية,1781,2022,Africa,islamic,1,ali makhlabi,Database of Religious History (DRH) [default],8
-1535,0,0.9999989795040803,1.4291479897930444e-247,0,1.0204959197365863e-6,S5B,الجمعية الخيرية الإسلامية بمدينة سوق الأربعاء The Islamic Benevolent Society in Souk-el-Arba,1921,1956,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-1544,0,2.1604786534560494e-7,1.2562645113272614e-30,5.257468386162529e-15,0.9999997839521294,S5E,Ukrainian Greek Catholic Church,1596,2022,Europe,christian,1,kathryn david,Database of Religious History (DRH) [default],0
-1555,0,9.063485653729358e-7,0.6025532498014425,9.193628195313483e-43,0.39744584384999204,S5C,Al-Ahbash الأحباش,1970,2022,Southwest Asia,islamic,1,ali makhlabi,Database of Religious History (DRH) [default],0
-1570,0,1.1289699905331537e-10,0,0.9900611210123305,0.009938878874772596,S5D,Tamil Muslims,1900,2024,South Asia,islamic,1,harini kumar,Database of Religious History (DRH) [default],0
-1574,0.9999974425193113,2.557480688737364e-6,0,0,1.892224256094579e-24,S5A,Household religion at Ur,-2000,-1800,Southwest Asia,other,0,frances pinnock,Database of Religious History (DRH) [default],2
-1582,0,0.9999599770554667,4.665249603638396e-147,1.0668078627423108e-73,4.0022944533431134e-5,S5B,Cult of Bona Dea,-300,500,Europe,other,0,juan dopico,Database of Religious History (DRH) [default],3
-1607,0,1.5028501471264887e-8,7.326370768714349e-31,7.810886975319585e-14,0.9999999849714205,S5E,Zaydism and the state in Yemen,897,1700,Southwest Asia,islamic,1,ekaterina pukhovaia,Database of Religious History (DRH) [default],2
-1653,0,1.1116209467021029e-4,1.70766006754529e-155,0.9998888379053299,3.7158438253568126e-49,S5D,Visigothic Homoian Christianity,341,589,Europe,christian,1,cédrik michel,Database of Religious History (DRH) [default],8
-1654,0,5.753587920185918e-8,0,2.1454312883336987e-12,0.9999999424619753,S5E,Le Parti du Mouvement de La Nahda حزب حركة النهضة,1981,2023,Africa,islamic,1,ali makhlabi,Database of Religious History (DRH) [default],0
-1677,0,0.18908521960578717,1.3949506513035342e-28,4.132074941030606e-40,0.8109147803942128,S5E,Royal Hittite Religion,-1650,-1180,Southwest Asia,other,0,tayfun bilgin,Database of Religious History (DRH) [default],5
-1689,0,6.575366497685212e-9,6.875667324203624e-32,0.9293175806797704,0.07068241274486299,S5D,The Isma'ilis in the Ottoman Empire,1516,1919,Southwest Asia,islamic,1,amaan merali,Database of Religious History (DRH) [default],1
-1697,0,2.5977231979091706e-7,2.24038851800059e-30,3.707384561596763e-40,0.9999997402276802,S5E,Stylite Monks,450,1450,Europe,christian,1,elizabeth zanghi,Database of Religious History (DRH) [default],1
-1701,0,4.529998092277753e-4,3.0376756694704005e-59,5.285069115990945e-293,0.9995470001907721,S5E,The Premonstratensian Order in the Middle Ages,1120,2023,Europe,christian,1,yvonne seale,Database of Religious History (DRH) [default],1
-1708,0,1.1426040799484215e-8,2.498473736337274e-29,1.4863219795212797e-13,0.9999999885738106,S5E,الإباضية  Al-Ibadia,708,2023,Southwest Asia,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-1709,0,9.633603132502798e-11,2.6628600376181958e-126,0.999999999903664,2.8295995479089314e-51,S5D,Almohads (al-Muwaḥḥidūn),1115,1269,Africa,islamic,1,daniel watling,Database of Religious History (DRH) [default],0
-1737,0,7.6366022620792e-6,0.9995300086818816,4.041523346736977e-71,4.623547158564022e-4,S5C,الإمامية Al-Imamia,661,2023,Southwest Asia,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-1741,0,3.7652332789874873e-6,8.145773927211021e-28,0.08572680817652283,0.9142694265901982,S5E,Methodism in Zimbabwe or Methodist Church in Zimbabwe,1891,2023,Africa,christian,1,peter masvotore,Database of Religious History (DRH) [default],0
-1759,0,5.198239998895938e-9,0.9999988681002552,0,1.1267015048803685e-6,S5C,الطريقة الشاذلية = Attarika Achadoulia,1195,2023,Africa,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-1774,0,0.008119915940223047,1.859783177886227e-59,1.8753106385247397e-38,0.991880084059777,S5E,إباضية جزيرة جربة Ibadis of Jerba,1557,1864,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-1776,0,1.588374623177784e-4,1.0162623862931557e-29,2.0904759534171504e-40,0.9998411625376822,S5E,الطريقة القادرية في البلاد التونسية The Qadiriyya Order in Tunisia,1881,1939,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-1777,0,7.474329320022844e-6,1.4548191559148976e-30,7.408679013772875e-41,0.9999925256706799,S5E,الطريقة التّيجانية بالبلاد التونسية The Tijaniyya Order in Tunisia,1881,1939,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],1
-1779,0,4.101180585133499e-9,2.4706535162387558e-30,9.033851058578837e-40,0.9999999958988194,S5E,المذهب المالكي بالبلاد التونسية The Maliki school in Tunisia,1956,2023,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],1
-1780,0,1.1518497710550944e-6,3.9402159420756627e-29,9.988654549034254e-26,0.999998848150229,S5E,الطريقة الشاذلية في تونس The Shadhiliyya Order in Tunisia,1881,1939,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-1791,0,1.534424273807563e-8,0.9999998506470296,0,1.3400872762303517e-7,S5C,"الطريقة القادرية في بغداد: فترة التأسيس ق12 Attarika Al Qadiria à Bagdad: la période fondatrice, le XIIe siècle",1100,1200,Southwest Asia,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-1808,0,6.740315756245251e-6,0,0.9983559195034546,0.001637340180789078,S5D,'yan Taru (Women Cadre of the Nana Asma'u),1793,1864,Africa,islamic,1,jabir musa,Database of Religious History (DRH) [default],1
-1820,0,2.8429741717078384e-9,8.215264447517703e-32,4.467691501274571e-15,0.9999999971570214,S5E,"Cherubim and Seraphim Church Unification, Campus Fellowship",1980,2019,Africa,christian,1,oluwasegun aluko,Database of Religious History (DRH) [default],0
-1829,0,1.94365834648264e-6,3.733393999067276e-61,0.6750497624926475,0.3249482938490061,S5D,Cherubim and Seraphim Unification Church of Nigeria (C&SUCN),1986,2019,Africa,christian,1,oluwasegun aluko,Database of Religious History (DRH) [default],0
-1835,0,2.8429741717078384e-9,8.215264447517703e-32,4.467691501274571e-15,0.9999999971570214,S5E,"The Cherubim and Seraphim Church of Zion, Ugbonla",1948,2023,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1869,0,7.003909810730508e-4,8.052329258838181e-172,1.540475510952805e-41,0.999299609018927,S5E,IFA RELIGIOUS GROUP IN ILE- IFE,1930,2015,Africa,other,0,olusegun oladosu,Personal Expertise,0
-1872,0,1.2648163572696556e-8,2.7167230405373527e-30,1.5914021924332103e-15,0.9999999873518349,S5E,"The Holy Apostles Community, Ayetoro",1947,2023,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1897,0,2.0963243955013673e-9,3.2916759705646406e-31,1.045585587698934e-15,0.9999999979036746,S5E,"The Episcopal Church of Cherubim and Seraphim, Zion Pepe",1951,2023,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1903,0,2.1756729784959237e-8,0.0013712532129533713,0.9269396040025816,0.07168912102773523,S5D,The 'Abbāsids,750,1258,Southwest Asia,islamic,1,sara ann knutson,Database of Religious History (DRH) [default],4
-1904,0,1.2329027003362576e-8,0.9999998169064709,0,1.707645020259385e-7,S5C,الطريقة القادرية في تونس القرن  19 و20   =  L'ordre Qadiri en Tunisie aux XIXe et XXe siècles,1800,2000,Africa,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-1908,0,1.40265280540104e-6,1.1857744136695253e-29,0.1336273891769888,0.8663712081702057,S5E,"Buddhist Traders in the Chinese Quarter in Hakata, Japan",1100,1300,East Asia,buddhist,0,yiwen li,Database of Religious History (DRH) [default],0
-1928,0,2.097766183227856e-7,6.454925769638394e-28,6.14957746521083e-261,0.9999997902233817,S5E,(The gathering of the Messenger of God does not falter)وجمع رسول الله لا يتشعث,1793,1864,Africa,islamic,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-1940,0,1.2648163572696556e-8,2.7167230405373527e-30,1.5914021924332103e-15,0.9999999873518349,S5E,"The Holy Apostles Community, Ori-Oke Iwamimo",1950,2023,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1943,1,0,0,0,0,S5A,Cult of Gauchito Gil,1990,2020,South America,christian,1,ana inés aldazabal,Database of Religious History (DRH) [default],6
-1958,0,1.7168765588465672e-8,2.1979214869021835e-4,1.4145772813558819e-14,0.9997801906825301,S5E,The Apostolic Faith Mission in Zimbabwe,1915,2018,Africa,christian,1,terence mupangwa,Database of Religious History (DRH) [default],2
-1961,0,4.44449166743472e-8,1.3867975986116317e-29,3.89566402959952e-41,0.9999999555550834,S5E,"Grace Covenant Centre, Ado-Ekiti",1990,2023,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1966,0,1.7153071489668583e-8,6.780314442970872e-31,6.799915862621817e-15,0.9999999828469217,S5E,Cherubim & Seraphim Movement Church (Worldwide) Ayo Ni O,1972,2023,Africa,christian,1,samuel okanlawon,Database of Religious History (DRH) [default],0
-1972,0,8.17092753358119e-9,1.6155863918556625e-115,5.01026425073065e-15,0.9999999918290675,S5E,Shepherding Movement,1970,2000,North America,christian,1,nathan womack,Database of Religious History (DRH) [default],0
-1974,0,4.44449166743472e-8,1.3867975986116317e-29,3.89566402959952e-41,0.9999999555550834,S5E,"Chapel of Grace, Ile-Ife",1989,2023,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-1993,0,0.9999999997308554,4.1176512366655475e-293,2.5021044717754776e-23,2.691445946580865e-10,S5B,Ancient Boeotians,-600,400,Europe,other,0,thomas alexander husøy,Database of Religious History (DRH) [default],2
-1994,0,6.027490236442641e-8,3.4611270786716334e-30,1.6645815530650306e-40,0.9999999397250976,S5E,Nigeria Fellowship of Evangelical Students (NIFES),1968,2023,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-2000,0,4.44449166743472e-8,1.3867975986116317e-29,3.89566402959952e-41,0.9999999555550834,S5E,"The Community Church of Apostles Nigeria and Oversea (COCANO), Ajegunle",1933,2023,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-2003,0,2.0321938529616534e-9,4.4909963525561953e-116,2.3825058987985e-15,0.9999999979678036,S5E,Nigerian Baptist Convention,1914,2023,Africa,christian,1,oyeyemi oyekan,Database of Religious History (DRH) [default],0
-2006,0,4.44449166743472e-8,1.3867975986116317e-29,3.89566402959952e-41,0.9999999555550834,S5E,New Life for All Nations Ministries,1972,2023,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-2009,0,0.9999999999797123,3.245993532564889e-293,2.3371144461481323e-50,2.028770869884101e-11,S5B,Ancient Arcadians,-800,300,Europe,other,0,thomas alexander husøy,Database of Religious History (DRH) [default],0
-2011,0,1.1987462143114314e-7,6.633444751070207e-29,4.544257534299826e-41,0.9999998801253785,S5E,Scripture Union Nigeria,1885,2023,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-2016,0,2.64971673717402e-8,2.3774345388166934e-30,1.2154604096527321e-39,0.9999999735028325,S5E,الدولة الفاطمية Fatimid Dynasty,909,1171,Southwest Asia,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2021,0,6.5757892301630826e-9,1.2509595155022705e-125,0.9999999934242109,4.067315399490853e-50,S5D,The United Missionary Church of Africa,1905,2023,Africa,christian,1,olusegun olawoyin,Database of Religious History (DRH) [default],0
-2023,0,5.751374938776054e-10,1.0748471201066963e-30,3.154006246699826e-40,0.9999999994248625,S5E,الدولة الزيرية Zirid Dynasty,971,1152,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2027,0,2.10153043474936e-8,4.168138605317058e-31,0.47947659496511574,0.5205233840195799,S5E,Hizb-ut-Tahrir,1953,2023,Europe,islamic,1,michele benazzo,Database of Religious History (DRH) [default],6
-2031,0,2.64971673717402e-8,2.3774345388166934e-30,1.2154604096527321e-39,0.9999999735028325,S5E,الدولة الأغلبية The Aghlabid Dynasty,800,909,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2051,0,5.676603476796731e-6,9.950514961967682e-30,1.6495583133981547e-15,0.9999943233965217,S5E,Tibeto-Vietnamese Đạo Mẫu,2022,2024,Southeast Asia,buddhist,0,stephen christopher,Database of Religious History (DRH) [default],0
-2052,0,6.157170250365114e-10,1.6124719326614832e-31,0.14566279010675792,0.854337209277525,S5E,Christ Way Ministries International,1992,2023,Africa,christian,1,enoch gbadegesin,Database of Religious History (DRH) [default],2
-2054,0,5.613239718738805e-8,5.9451581340309786e-30,1.4485049306763032e-40,0.9999999438676029,S5E,Christ Apostolic Church,1918,2023,Africa,christian,1,michael akande,Database of Religious History (DRH) [default],2
-2061,0,1.0242531519508207e-4,1.0709476867221436e-171,1.793692175007778e-15,0.9998975746848031,S5E,OYA RELIGIOUS GROUP IN OYO,1800,1900,Africa,other,0,olusegun oladosu,Personal Expertise,0
-2069,0,1.1426040799484215e-8,2.498473736337274e-29,1.4863219795212797e-13,0.9999999885738106,S5E,L'ordre Soufi Qasimite Hadfite الطريقة الصوفية القاسميّة الهادفية,1969,2022,Africa,islamic,1,barhoumi romdhane,Database of Religious History (DRH) [default],0
-2070,0,2.8429741717078384e-9,8.215264447517703e-32,4.467691501274571e-15,0.9999999971570214,S5E,Overcomers Evangelical Mission International (Ori-Oke Asegun),2003,2018,Africa,christian,1,oluwasegun aluko,Database of Religious History (DRH) [default],0
-2084,0,0.9999998525906029,0,0,1.4740939709646533e-7,S5B,MAITATSINE: NIGERIA'S BLOODY RELIGIOUS TERRORIST MOVEMENT,1980,1985,Africa,islamic,1,jabir musa,Database of Religious History (DRH) [default],5
-2089,0,1.8937680486073843e-9,3.0272375320882542e-30,9.765456188715272e-14,0.9999999981061344,S5E,L'ordre Soufit karkariya en Tunisie الطريقة الكركرية في تونس,1974,2023,Africa,islamic,1,barhoumi romdhane,Database of Religious History (DRH) [default],0
-2104,0,9.935659560412906e-7,2.1745401963211753e-27,8.960966468273711e-40,0.9999990064340439,S5E,الطريقة التجانية في تونس ق18-ق19 ATARIKA TJENIA FI TOUNES  XVIII-XIXème siècle,1700,1900,Africa,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2111,0,4.308637624268581e-6,0.9998762845367271,8.94416770372236e-310,1.1940682564875039e-4,S5C,Tsinburbura Traditional Religion,700,1463,Africa,other,0,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2114,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,Tijaniyyah Sufi Movement in North-Western Nigeria,1837,1990,Africa,islamic,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2116,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,Qadiriyyah Movement in the Sokoto Caliphate.,1804,1923,Africa,islamic,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2122,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,Jama'at Izalat al-Bid'ah wa Iqamat al-Sunnah (JIBWIS),1978,2008,Africa,islamic,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2126,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,Nasrul-lahi-li Fathi Society of Nigeria (NASFAT),1984,2023,Africa,islamic,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2133,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,ANSAR-UD-DEEN SOCIETY OF NIGERIA,1923,2000,Africa,islamic,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2138,0,2.718460491276667e-10,6.03762274200204e-126,0.9999999997281539,5.0347520011868385e-51,S5D,الجماعة الأحمدية الإسلامية في نيجيريا,1916,2024,Africa,islamic,1,jabir musa,Database of Religious History (DRH) [default],0
-2139,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,Shi'a Group in Nigeria,1980,2020,Africa,islamic,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2141,0,7.365031964832222e-10,2.301028276710292e-125,0.9999999992634968,8.698233634712446e-52,S5D,(Ahl al-Sunnah Group for Preaching and Jihad)جماعة أهل السنة للدعوة والجهاد,2002,2022,Africa,islamic,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2147,0,3.5601984122668355e-10,0,1.8143039954139882e-39,0.99999999964398,S5E,الدولة الحفصية Hafsid Dynasty,1229,1574,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2148,0,3.809404103119799e-5,1.9065068061913495e-246,9.27350171134464e-99,0.9999619059589687,S5E,الدولة الحسينية The Husaynid Dynasty,1705,1957,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2149,0,2.3556603132882948e-5,1.4544082687555234e-29,1.1002791630245875e-14,0.9999764433968561,S5E,Judaism in Byzantium,330,1453,Europe,jewish,1,ethan schmidt,Database of Religious History (DRH) [default],3
-2157,0,1.83615689788891e-7,3.771619958826035e-30,1.6321285536259158e-15,0.9999998163843085,S5E,Blue Light Evangelicals in the Late Eighteenth-Century Royal Navy,1775,1815,North America,christian,1,bethany henderson,Database of Religious History (DRH) [default],0
-2178,0,2.012989186010397e-8,1.3494911733187252e-29,1.3447292929961233e-39,0.9999999798701081,S5E,Aladura Christianity in Nigeria,1918,2023,Africa,christian,1,oluwasegun aluko,Database of Religious History (DRH) [default],0
-2180,0,0.0019229180658232804,3.2686799706575447e-143,7.458579823069492e-14,0.9980770819341022,S5E,Cao Đài,1921,2024,North America,other,0,william noseworthy,Database of Religious History (DRH) [default],0
-2194,0,8.230073794812784e-10,0,9.398660892872174e-15,0.9999999991769833,S5E,The Redeemed Christian Church of God,1952,2023,Africa,christian,1,olusegun olawoyin,Database of Religious History (DRH) [default],0
-2209,0,8.217701736626013e-9,1.8932517115878435e-30,1.903756295498877e-15,0.9999999917822964,S5E,The Church of Nigeria Anglican Communion,1842,2024,Africa,christian,1,peter adelaja oyebanjo,Database of Religious History (DRH) [default],2
-2210,0,5.728577744532987e-9,2.643640069359701e-30,5.4932999653379846e-14,0.9999999942713673,S5E,Living Faith Church Worldwide,1981,2024,Africa,christian,1,enoch gbadegesin,Database of Religious History (DRH) [default],0
-2220,0.9999999829220731,1.7077926890468253e-8,0,0,6.846023495251518e-21,S5A,Ansar-ud-deen Society of Nigeria,1923,2023,Africa,islamic,1,abdul mumin alawiye,Database of Religious History (DRH) [default],4
-2228,0,2.8429741717078384e-9,8.215264447517703e-32,4.467691501274571e-15,0.9999999971570214,S5E,Church of God Mission,1972,2024,Africa,christian,1,oyeyemi oyekan,Database of Religious History (DRH) [default],0
-2232,0,1.9231721987279506e-147,0,1.8750400801720424e-73,1,S5E,"Lollards, Lollard, the Lollard movement, Lollardism,  Lollardy, Wycliffites",1350,1500,Europe,christian,1,john gallagher,Database of Religious History (DRH) [default],5
-2233,0,1.669294293455872e-5,1.1279581108699584e-174,0.9293782785445174,0.07060502851254813,S5D,The Way of Former Heaven (Xiantiandao 先天道),1734,2024,East Asia,buddhist,0,nikolas broy,Database of Religious History (DRH) [default],3
-2238,0,2.463063943983019e-8,0.9999893271449326,0,1.0648224427959265e-5,S5C,XX ــــــــ    ـق  XVIII   الطريقة التجانية في الجزائر :ق,1700,2000,Africa,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2240,0,1,1.063993666802223e-96,1.7867699900770693e-32,1.5058959168132524e-53,S5B,"Inka and non-Inka groups in Cusco, Peru",900,1532,South America,other,0,julia earle,Database of Religious History (DRH) [default],9
-2241,0,0.9999999947655326,0,1.661613423478746e-207,5.234467420412776e-9,S5B,The Cult of Cybele and Attis,-750,400,Europe,other,0,juan dopico,Database of Religious History (DRH) [default],2
-2243,0,3.78860504992193e-11,5.5894731981193125e-127,0.9999999999621139,2.872861826909144e-51,S5D,Hui People,700,2024,Central Eurasia,islamic,1,jonathan ouellet,Database of Religious History (DRH) [default],1
-2245,0,5.28402703914374e-9,4.461620019176687e-30,1.176332683439881e-40,0.999999994715973,S5E,صقلية الإسلامية Islamic Sicily,652,1240,Europe,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2246,0,1.7946014010584558e-7,0,3.901157612592691e-40,0.99999982053986,S5E,المذهب الحنفي بالبلاد التونسية The Hanafi school in Tunisia,819,1957,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2247,0,2.7802142230055037e-9,0,1.8611506509715546e-98,0.9999999972197857,S5E,الفتح العربي الإسلامي لشمال إفريقيا The Arab-Islamic Conquest of North Africa,647,712,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2248,0,2.2481920523388128e-9,0,5.1844618772846875e-40,0.999999997751808,S5E,الدولة المرادية في تونس The Muradid Dynasty in Tunisia,1631,1702,Africa,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2255,0,1.3392463133405034e-9,4.3372228052160215e-31,8.379246159655726e-14,0.9999999986606698,S5E,Dongxiang,1340,2024,Central Eurasia,islamic,1,jonathan ouellet,Database of Religious History (DRH) [default],0
-2256,0,4.099661627265637e-8,0.9999996942268984,0,2.6477648525207094e-7,S5C,الطريقة الرحمانية في الجزائر  ق18-ق20,1700,2000,Africa,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2264,0,1.3614803733839997e-7,0.9998927963828126,0,1.070674691499933e-4,S5C,Puritans,1560,1720,Europe,christian,1,bethany henderson,Database of Religious History (DRH) [default],0
-2271,0,7.196932189539023e-10,0,0.9935488781716967,0.006451121108610107,S5D,The Gideons International in Ngeria,1964,2024,Africa,christian,1,abimbola adesoji,Personal Expertise,0
-2274,0,1.044020100733618e-5,1.5566759111901312e-30,4.505052747234652e-15,0.9999895597989881,S5E,Ìjọ Àdìmúlà (An Institutionalised Indigenous Religious Movement in Yorubaland,1920,2023,Africa,other,0,ebenezer elesemoyo,Database of Religious History (DRH) [default],0
-2278,0,4.099661627265637e-8,0.9999996942268984,0,2.6477648525207094e-7,S5C,الطريقة القادرية البودشيشية في المغرب الأقصى,1700,2024,Africa,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2279,0,2.7204384050568967e-146,5.512276939934602e-29,8.925034669423964e-40,1,S5E,The Ndau people of Chimanimani area in Zimbabwe,1890,2024,Africa,other,0,terence mupangwa,Personal Expertise,1
-2290,0,4.099661627265637e-8,0.9999996942268984,0,2.6477648525207094e-7,S5C,الطريقة القادرية في مصر ق13م-ق21م,1200,2024,Africa,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2297,0,9.5353051280922e-9,4.282916089474394e-248,3.42834288854725e-74,0.999999990464695,S5E,Waldensians (Waldenses),1173,1699,Europe,christian,1,bethany henderson,Database of Religious History (DRH) [default],1
-2299,0,4.5328276958541936e-9,0.9999973378945196,0,2.6575726526989145e-6,S5C,الحشاشين  ق11-ق13   =   Assassins   XI-XIII,1100,1300,Southwest Asia,islamic,1,ltaief zorgui,Database of Religious History (DRH) [default],0
-2308,0,1.1252426989932374e-8,0,1.5712913382811078e-98,0.999999988747573,S5E,الفتح العربي الإسلامي للأندلس The Arab-Islamic Conquest of the Iberian Peninsula,711,726,Europe,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2309,0,1.7849466526475019e-10,0,6.7054892260388995e-40,0.9999999998215053,S5E,الدولة الأموية بالأندلس The Umayyad Dynasty in the Iberian Peninsula,756,1031,Europe,islamic,1,helmi ghazouani,Database of Religious History (DRH) [default],0
-2312,0,1.4730541602409924e-8,3.077821295617159e-28,1.6201913426780177e-14,0.9999999852694421,S5E,The philosophical system of 'Ubuntu' in Southern Africa,-1800,2024,Africa,other,0,peter masvotore,Database of Religious History (DRH) [default],0
-2313,0,4.010103201971691e-9,1.1123955574306627e-31,1.0372302575164005e-14,0.9999999959898863,S5E,Dungan people,600,2024,Central Eurasia,islamic,1,jonathan ouellet,Database of Religious History (DRH) [default],0
-2322,0,3.9305005244822305e-8,0.9994286213101625,0,5.713393848321447e-4,S5C,الدّولة الأمويّة في المشرق  بين662 م و750م (The Umayyad State in the Mashriq from 662 to 750),661,750,Southwest Asia,islamic,1,bou ali malika,Database of Religious History (DRH) [default],0
-2324,0,3.7740616595366e-7,4.2061791575082866e-100,0.999999622593834,2.9313596565100696e-51,S5D,"Justice and Development Party (PJD), Morocco",1970,2024,Africa,islamic,1,ian vandermeulen,Database of Religious History (DRH) [default],9
-2327,0,6.243200583046871e-4,2.0281657184392096e-172,3.518318832296219e-14,0.99937567994166,S5E,ỌBÀTÁLA RELIGIOUS GROUP AMONG THE YORUBA OF ILÉ-IFẸ̀,1900,2024,Africa,other,0,ebenezer elesemoyo,Database of Religious History (DRH) [default],0
-2328,0,8.861276029680056e-8,0,9.205154421695214e-14,0.9999999113871475,S5E,Church of Almighty God (Quannengshen jiaohui 全能神教會) / Eastern Lightning (Dongfang shandian 東方閃電),1991,2024,East Asia,christian,1,nikolas broy,Database of Religious History (DRH) [default],4
-2329,0,4.720442623720068e-6,4.858260834135505e-30,2.7692247172464543e-40,0.9999952795573761,S5E,Hòa Hảo,1937,2024,Southeast Asia,buddhist,0,nhung lu rots,Database of Religious History (DRH) [default],2
-2330,0,1.3392463133405034e-9,4.3372228052160215e-31,8.379246159655726e-14,0.9999999986606698,S5E,Evangelical Church Winning All,1893,2024,Africa,christian,1,oyeyemi oyekan,Database of Religious History (DRH) [default],0
-2331,0,5.826920118059578e-8,0.9999627838308349,0,3.715789996382039e-5,S5C,الدولة العباسيبّة في المشرق  من 750 م الى 1517 م (The Abbasid State in the Mashriq from 750 to 1517),750,1517,Southwest Asia,islamic,1,bou ali malika,Database of Religious History (DRH) [default],1
-2335,0,1.3392463133405034e-9,4.3372228052160215e-31,8.379246159655726e-14,0.9999999986606698,S5E,The Seventh-day Adventist Church in Nigeria,1914,2024,Africa,christian,1,olabode omotosho,Database of Religious History (DRH) [default],0
-2339,0,4.6903473521855694e-4,5.2279228668972854e-173,2.1672995280142297e-15,0.9995309652647792,S5E,Yorùbá Traditional Religion,1100,2024,Africa,other,0,oyeyemi oyekan,Database of Religious History (DRH) [default],0
-2346,0,6.549347304567195e-6,1.2020203388904753e-28,1.5189050534127014e-15,0.9999934506526941,S5E,Igbo Traditional Religion,1800,2024,Africa,other,0,eze ekenedirichukwu,Database of Religious History (DRH) [default],1
-2348,0,0.001341721702829452,0.05118437503,1.1512306372982002e-14,0.9474739032671591,S5E,Ancient Israelite Religion (Iron Age),-1200,-500,Southwest Asia,other,0,matthew saunders,Database of Religious History (DRH) [default],7
-2349,0,8.146910875418253e-7,0,9.559221460464533e-42,0.9999991853089125,S5E,Methodism (Wesleyanism),1738,2024,Africa,christian,1,bethany henderson,Database of Religious History (DRH) [default],0
-2362,0,3.577913135272733e-8,0.9999456109181803,0,5.435330268826474e-5,S5C,الدّولة السلجوقيّة(1037 م - 1194م),1037,1194,Southwest Asia,islamic,1,bou ali malika,Database of Religious History (DRH) [default],0
-2363,0,1.1426040799484215e-8,2.498473736337274e-29,1.4863219795212797e-13,0.9999999885738106,S5E,"L'ordre Soufi Tunisien ""al-Hasaniyya"" الطريقة الحسنية التونسية",1940,2024,Africa,islamic,1,ali makhlabi,Database of Religious History (DRH) [default],0
-2365,0,2.341519781630017e-9,1.3334748109387933e-30,3.902850772419737e-14,0.999999997658441,S5E,Moriscos,1502,1614,Africa,islamic,1,bethany henderson,Database of Religious History (DRH) [default],0
-2366,0,4.973803123035191e-7,3.048120864132944e-32,1.80531421970272e-13,0.9999995026195073,S5E,Islam in Hausaland,1500,2024,Africa,islamic,1,abdul mumin alawiye,Database of Religious History (DRH) [default],0
-2369,0,4.83342986917341e-7,0,1.0498951108875876e-170,0.9999995166570131,S5E,Le Mouvement Sanussiyya الحركة السنوسيّة,1787,1977,Africa,islamic,1,ali makhlabi,Database of Religious History (DRH) [default],0
-2373,0,3.305450613728602e-5,8.288024958843666e-31,9.980489488291183e-15,0.9999669454938528,S5E,"The London Missionary Society in British Guiana, 1800-1824",1800,1824,South America,christian,1,janet mills,Database of Religious History (DRH) [default],3
-2375,0,3.6061788005784553e-9,0,3.260334618336593e-73,0.9999999963938211,S5E,"Quakers in Barbados, 1655-1780",1655,1780,North America,christian,1,janet mills,Database of Religious History (DRH) [default],2
-2376,0,1.7486008722140561e-7,4.256858066730515e-31,7.189370013211999e-15,0.9999998251399055,S5E,"Baptists in Jamaica, 1780-1832",1780,1832,North America,christian,1,janet mills,Database of Religious History (DRH) [default],2
-2419,0,0.9998606430998356,1.0478934264641381e-32,0,1.3935690016450753e-4,S5B,Ecumenical Patriarchate,330,2024,Southwest Asia,christian,1,theodoros tzanatos,Database of Religious History (DRH) [default],4
-2420,0,0.9944321633806157,5.724899008661177e-33,7.325919231710613e-296,0.0055678366193843,S5B,Evangelistria of Kipseli Arta,1690,2024,Europe,christian,1,theodoros tzanatos,Database of Religious History (DRH) [default],3
-2429,0,0.9809848492247529,3.160527396925676e-145,1.825364502970584e-16,0.019015150775246903,S5B,Vyliza Monastery,1676,2024,Europe,christian,1,theodoros tzanatos,Database of Religious History (DRH) [default],1
-2433,0,0.9999978996335999,7.679276784515038e-260,6.106162236030545e-21,2.100366400205746e-6,S5B,Hellenistic Religion in the Seleucid Empire,-312,-64,Southwest Asia,other,0,eduardo garcía-molina,Database of Religious History (DRH) [default],4
-2445,0,0.003285570842317412,0.9696517666450233,2.9685185592514133e-42,0.027062662512659357,S5C,Priesthoods in Ptolemaic Thebes (Luxor),-400,-30,Africa,other,0,lauren dogaer,Database of Religious History (DRH) [default],6
-2451,0,2.95693054724386e-9,4.457124601005581e-31,2.4274572414130186e-15,0.999999997043067,S5E,Ethiopian Orthodox Tewahedo Church,328,2024,Africa,christian,1,adegbola tolu adefi,Database of Religious History (DRH) [default],0
-2464,0,1.2569341539592134e-9,1.0180075667597729e-32,0.0556263814070927,0.9443736173359731,S5E,Philippine Catholicism,1898,1946,Southeast Asia,christian,1,dezarie aragon,Database of Religious History (DRH) [default],3
-2482,0,2.961147776224646e-7,8.42758450704866e-127,0.9999997038852225,2.7235019154277388e-52,S5D,Kala-Kato (Qur'anists),1980,2000,Africa,islamic,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
-2483,0.9999887124867797,1.1287513203141898e-5,0,0,1.7319679485395528e-14,S5A,Malanda Ma Croix Koma,1964,1971,Africa,christian,1,sandry matondo,Personal Expertise,4
-2490,0,0.9989890198240733,0,2.2161365843540007e-61,0.0010109801759267982,S5B,Wu Zetian's State Buddhism,660,705,Central Eurasia,buddhist,0,weiyu lin,Database of Religious History (DRH) [default],6
-2518,0,6.42749105810697e-7,3.0894702026984583e-29,2.784689680745287e-41,0.9999993572508942,S5E,Mauritius,2019,2025,Africa,islamic,1,nachita rosun,Database of Religious History (DRH) [default],2
-2548,0,0.9999999998596438,0,0,1.403561058153534e-10,S5B,Turkana religious practices,1800,2025,Africa,other,0,mary ngikadelio longor,Database of Religious History (DRH) [default],7
-2567,0,1.2084239444979152e-10,0,0.9899232481335486,0.010076751745609026,S5D,Zahiriyyah [in the Iberian Peninsula],900,1400,Africa,islamic,1,saqib h. khateeb,Database of Religious History (DRH) [default],1
-2614,0,1.0850580769103761e-8,1.2326666580868705e-30,0.9821655366912733,0.017834452458145928,S5D,فيضة (An Overflow of Spiritual Grace),1960,2025,Africa,islamic,1,bilyaminu muhammad,Database of Religious History (DRH) [default],0
+entry_id,S5A,S5B,S5C,S5D,S5E,package,poll,entry_name,year_from,year_to,abrahamic,expert
+174,0,1.86885257366986e-6,4.4661374866169494e-114,3.1871233570775995e-15,0.9999981311474231,S5E,group,Matthew-James-Didache Movement,50,160,1,vojtech kase
+176,0,1.5086773666453393e-8,0.9997604414667096,5e-324,2.39543446516657e-4,S5C,group,Qumran Movement,-150,68,1,jutta jokiranta
+182,0,0.0015783027076501893,0,0,0.9984216972923498,S5E,group,Pauline Christianity,48,56,1,anders petersen
+196,0,4.259190672226719e-7,2.5843328670758145e-32,1.5934247101268435e-14,0.9999995740809169,S5E,group,Pauline Christianity (ca. 45-60 CE),45,60,1,fred tappenden
+211,0,1,1.6478603084737098e-179,0,6.921378333878405e-54,S5B,group,Amarna Religion,-1350,-1320,0,thomas schneider
+224,0.9999998927413234,1.0725867663736672e-7,0,0,8.501972146041556e-26,S5A,group,Old Norse Fornsed,600,1100,0,neil price
+230,0,0.9999999997024054,3.361382034721338e-119,0,2.9759468837601503e-10,S5B,group,Religion in Mesopotamia,-3300,-539,0,karen sonik
+263,0,1.2261232243990153e-8,3.706559630717287e-115,3.62622166627322e-15,0.9999999877387641,S5E,group,Irish Catholicism,2000,2015,1,conn herriott
+308,0,0.0708597137615129,1.2801493470261774e-29,2.2161244958279454e-14,0.9291402862384649,S5E,group,Neo-Assyrian Scholars,-900,-501,0,anne-caroline rendu loisel
+355,0,5.7077363820401185e-6,2.773048499174311e-29,1.649912772868524e-15,0.9999942922636165,S5E,group,Paul the Apostle,50,60,1,robyn walsh
+358,0,4.33811287138514e-6,8.036812070426355e-29,1.3883489706415383e-41,0.9999956618871286,S5E,group,16th-17th c. Gauḍīya Vaiṣṇava Tradition,1500,1699,0,travis chilcott
+361,0.9999991978822758,8.021177241523687e-7,0,0,2.4285992148336983e-25,S5A,group,Classical Greek Religion,-500,-300,0,source: osborne et al.
+381,0,1.874251426226822e-9,0,0.9871766979166845,0.012823300209064106,S5D,group,Sikhism: Guru Nanak to Guru Arjan,1469,1606,0,toby braden johnson
+383,0,0.9958627757046563,0,0.004032721779553401,1.0450251579024956e-4,S5B,group,Varkaris,1200,1700,0,ravi khangai
+390,0,0.9999999999999399,0,0,6.007669341330453e-14,S5B,group,Dasara,1610,2016,0,caleb simmons
+392,0,1.920128663229887e-8,0,0.9947065484597554,0.005293432338957996,S5D,group,Sikhism: Guru Hargobind to Guru Gobind Singh,1606,1708,0,toby braden johnson
+395,0,0.0011898447736300802,1.639489550211285e-29,5.501457480852917e-16,0.9988101552263694,S5E,group,International Society for Krishna Consciousness (ISKCON),1966,2016,0,aleksandar uskokov
+400,0,0.05416121550147081,0,1.0507632537507123e-15,0.9458387844985281,S5E,group,Singaporean Mega-Churches,1980,2015,1,justin lane
+416,0,1.0199829225458586e-4,3.9314233868961214e-145,3.4415182739491322e-15,0.9998980017077419,S5E,group,Edinoverie,1800,1918,1,james white
+420,0,1.1355608328394404e-4,3.2114274985112066e-29,1.2486130669771928e-40,0.999886443916716,S5E,group,Swaminarayan Sampraday,1800,2017,0,bhakti mamtora
+424,0,0.9999975824581318,0,1.5030843347497367e-161,2.4175418682788784e-6,S5B,group,Achaemenid Religion,-550,-330,0,amirardalan emami
+439,0,0.9999999999999873,0,0,1.2707190200388395e-14,S5B,group,Śaiva Magic,800,1500,0,aaron michael ullrey
+441,0,0.9999999999937791,0,0,6.220950100383632e-12,S5B,group,Worshipers of Śītalā,1690,2017,0,jeremy hanes
+442,0,3.041969664843788e-7,1.615967676232149e-115,5.091876633077422e-15,0.9999996958030285,S5E,group,Donatism,311,427,1,heather barkman
+456,0,3.858197507185974e-6,6.603736271558533e-31,1.1938984146815268e-13,0.9999961418023734,S5E,group,The Essenes,-165,75,1,carson bay
+472,0,3.600408396408717e-5,0.9999635953615629,0,4.0055447307918625e-7,S5C,group,Karma Kagyu or Kamtsang Kagyu,1110,2017,0,mriti gyana
+476,0,3.350051996563361e-5,0.9127688281006716,1.1813915457865624e-29,0.08719767137936277,S5C,group,Cham Bani,1000,2015,1,william noseworthy
+483,0,3.1844586070167855e-5,1.7973836488276188e-145,6.2923043723967536e-15,0.9999681554139235,S5E,group,Northern Irish Roman Catholics,2015,2016,1,samuel ward
+484,0,1.8833489940293608e-6,0,4.025083384524201e-14,0.9999981166509656,S5E,group,Northern Irish Protestants,2015,2016,1,samuel ward
+486,0,6.646401322906798e-10,1.347817074148984e-32,6.8148266084188744e-15,0.999999999335353,S5E,group,Church of Jesus Christ of Latter-day Saints (early),1830,1951,1,kevin pepper
+492,0,0.9999999999999946,0,0,5.3829984850265684e-15,S5B,group,Roman Divination,-800,380,0,paul robertson
+520,0,0.00299217901333888,0.9970076198434847,0,2.0114317636206394e-7,S5C,group,Cham Ahiér,1600,2015,0,william noseworthy
+525,0,6.646401322906798e-10,1.347817074148984e-32,6.8148266084188744e-15,0.999999999335353,S5E,group,Church of Jesus Christ of Latter-day Saints (modern),1951,2018,1,kevin pepper
+526,0,3.922222335217141e-7,1.8417354061919277e-61,2.2897567175609322e-14,0.9999996077777437,S5E,group,Hmong Christianity,1900,2018,1,seb rumsby
+534,0,0.559471536585913,0,3.068171331668116e-40,0.4405284634140871,S5B,group,Roman Imperial Cult,-42,518,0,gretel rodríguez
+562,0,2.021057775871177e-8,3.6764204599553297e-31,3.0385131601910005e-15,0.9999999797894191,S5E,group,Medieval Śrīvaiṣṇavism,1017,1445,0,suganya anandakichenin
+563,0,0.9999848204553351,0,1.014358032052105e-308,1.5179544664892427e-5,S5B,group,"Gaddi, a Hindu community of the Western Himalayas",1845,2018,0,stephen christopher
+564,0,8.314885900837283e-6,0,9.456765239093413e-171,0.9999916851140991,S5E,group,Tribal Christianity (and allied castes) in the Himalayas,1950,2018,1,stephen christopher
+567,0,2.3910500642531778e-5,4.1496120724266784e-172,4.876859136231883e-16,0.999976089499357,S5E,group,Gay and Lesbian Vaishnava Association (GALVA-108),2001,2024,0,stephen christopher
+570,0,2.257350818695899e-5,2.1714581509708435e-31,0.8242600774062457,0.17571734908556716,S5D,group,Supreme Master Ching Hai World Society,1986,2018,1,stephen christopher
+592,0,0.001970739577719538,0,3.111223729735195e-15,0.9980292604222774,S5E,group,Veerashaivas,1200,2018,0,sushumna kannan
+624,0,6.749687148346371e-9,1.433433882940311e-30,2.4546574705869206e-14,0.9999999932502882,S5E,group,The Roshaniyya,1550,1640,1,william sherman
+632,0,0.9999999997327607,9.287674450047294e-179,2.5226957331973265e-48,2.672392574182757e-10,S5B,group,Local Religion at Selinous,-650,-409,0,ryan johnson
+633,0,0.2008424277417936,0.7991570146570244,0,5.576011819533802e-7,S5C,group,Mādhva,1238,2018,0,anusha rao
+639,0,5.773403534519287e-5,1.6422321998660187e-124,0.9999422659646549,1.0832968969119232e-49,S5D,group,Chinese Esoteric Buddhism (Tang Tantrism),716,900,0,xing wang
+645,0,5.3426862928612307e-8,6.526782121014109e-32,0.9297547349590302,0.07024521161410682,S5D,group,"Meo Muslim, Mev, Mewati Muslim",1100,2020,1,reena kukreja
+661,0,1.544337528514569e-7,6.867556993818258e-115,2.803673933355744e-15,0.9999998455662444,S5E,group,Congregation of Savigny,1113,1147,1,jacob doss
+676,0,5.554698849903754e-8,6.285720874706877e-31,1.5852676892446137e-15,0.99999994445301,S5E,group,"The Order of the Holy Trinity for the Redemption of Captives, 1198-1500",1198,1500,1,hazel j. hunter blair
+680,0,3.010563680843627e-5,7.296118317148713e-30,5.99803428640397e-40,0.9999698943631916,S5E,group,Gujarati Mata Worshipers,1850,2019,0,darry dinnell
+688,0,4.166439111055527e-11,6.493872319161036e-127,0.9999999999583357,3.300703022013176e-51,S5D,group,Darul Uloom Deoband,1866,2019,1,quinn clark
+690,0,8.924783674506733e-10,1.8904749458100529e-31,1.1577405131985912e-13,0.9999999991074059,S5E,group,Ahl-e-Sunnat wa Jamaat,1880,2019,1,quinn clark
+714,0,0.9999999902227537,8.749070202603353e-178,0,9.777246341214748e-9,S5B,group,Tamil Śaiva Bhakti,550,850,0,will sweetman
+738,0,0.9957430199903057,4.593602530657854e-59,2.436967497721726e-17,0.004256980009694355,S5B,group,Ancient Egyptian,-3000,300,0,bethany simpson
+771,0,4.270338755172674e-8,0,5.374310622981251e-14,0.9999999572965588,S5E,group,Muscular Christianity,1762,2020,1,adam park
+788,0.9999705142406079,2.9485759392041542e-5,0,0,3.6343492081299616e-24,S5A,group,The Late Bronze Age City-State of Ugarit,-1500,-1200,0,shane m. thompson
+839,0,1.7271443121443952e-7,1.3608550264193264e-144,7.299988149341766e-14,0.9999998272854957,S5E,group,19th century German Protestantism,1788,1914,1,ryan fitzgerald
+842,0,1.4991194035803596e-5,4.566191970403613e-145,1.184798485646917e-14,0.9999850088059523,S5E,group,American Evangelicalism,1730,2020,1,andrew gardner
+843,0,2.8429741717078384e-9,8.215264447517703e-32,4.467691501274571e-15,0.9999999971570214,S5E,group,Bnay Qyāmā and Bnāt Qyāmā,300,900,1,jonathan warner
+849,0,9.993440190980292e-146,1.713607433643286e-124,1,2.1743387596857846e-51,S5D,group,"""Gaiwiio Religion,"" ""Longhouse Religion,"" or ""The Way of Handsome Lake"" of the Seneca Tribe",1750,1850,0,james waters
+851,0,3.048801065472817e-9,0,0.9978912296018816,0.0021087673493174345,S5D,group,Sikhism in the United States,1899,2020,0,tejpaul singh bainiwal
+854,0,0.999999999999241,0,0,7.589572108508519e-13,S5B,group,pre-Christian Irish,-400,900,0,ronald hicks
+855,0,9.654903897761701e-10,2.847060757270203e-157,0.9999999990345095,3.144262291720381e-51,S5D,group,Middle-Class Migrant Muslims in the UAE,1900,2020,1,joud alkorani
+857,0,1.3875311902790185e-6,3.231373590211942e-288,1.264937851664086e-13,0.9999986124686833,S5E,group,Wesleyanism,1738,2020,1,tasi perkins
+859,0,0.9999999999981813,0,0,1.818645631537849e-12,S5B,group,Valentinians,135,400,1,chance bonar
+860,0,0.0978672476614509,0,0.9021327523385491,4.4498188320190834e-52,S5D,group,Kimpa Vita,1704,2020,1,sandry matondo
+869,0,8.905626521086701e-6,2.0503697123404307e-29,0.1408230463504889,0.8591680480229901,S5E,group,Sichuan Esoteric Buddhist Cult,855,1279,0,yi liu
+873,0,4.010103201971691e-9,1.1123955574306627e-31,1.0372302575164005e-14,0.9999999959898863,S5E,group,The Branch Davidians,1962,1993,1,joanna smith
+879,0,6.518749087083668e-10,0,2.4351264457983144e-13,0.9999999993478816,S5E,group,Free Methodist Church,1860,2020,1,steven lane
+880,0,9.258486867192247e-9,1.208144328491439e-31,1.2195800893431474e-13,0.9999999907413912,S5E,group,Egyptian Salafism (inluding North Africa and West Asia),1870,2015,1,nareman amin
+883,0,1.3203112795375146e-8,0,1.924273205003542e-14,0.9999999867968682,S5E,group,Catholics in the People's Republic of China (PRC),1949,2020,1,john lindblom
+884,0,2.2196856291565272e-10,5.255129705601638e-32,5.5053455244170536e-14,0.9999999997779764,S5E,group,Sub Saharan Africa Pentecostalism,1907,2022,1,azizou atte-oudeyi
+885,0,1.0946142208384852e-5,3.1423536597012557e-112,2.4446191674417406e-41,0.9999890538577917,S5E,group,Contemporary West African Vodun,1960,2022,0,azizou atte-oudeyi
+886,0,1.7748362045009806e-7,1.0521029584814323e-30,1.96313369021586e-40,0.9999998225163795,S5E,group,Pushtimarg (The Path of Grace) in the UK and Gujarat,1990,2020,0,anishka gheewala lohiya
+888,0,1.999400564796991e-5,3.744699232654376e-60,1.494614659375745e-14,0.9999800059943371,S5E,group,Céli Dé monks,780,900,1,exequiel monge allen
+891,0,4.3979975594903425e-6,2.0889515246069664e-29,8.540772097174902e-41,0.9999956020024405,S5E,group,Peruvian Mormons,1956,2020,1,jason palmer
+892,0,8.17092753358119e-9,1.6155863918556625e-115,5.01026425073065e-15,0.9999999918290675,S5E,group,Charismatic Renewal Movement in Christianity - Second Wave Pentecostalism,1960,2020,1,nathan womack
+894,0,1.0892714418020822e-5,0,5.0613233762613055e-171,0.999989107285582,S5E,group,Universal Fellowship of Metropolitan Community Churches,1968,2020,1,william stell
+896,0,0.9999884749368593,0,0,1.1525063140838443e-5,S5B,group,Sannō Shintō,800,1571,0,emanuela sala
+899,0,4.695508496994882e-7,2.0299278632400257e-157,0.9999995304491502,3.770060574324451e-52,S5D,group,Nahdlatul Ulama (NU),1926,2020,1,verena meyer
+906,0,4.010103201971691e-9,1.1123955574306627e-31,1.0372302575164005e-14,0.9999999959898863,S5E,group,The Church of England,1963,2020,1,jamie franklin
+910,0,6.777420846580814e-5,7.981101414230989e-256,1.8214492267299924e-40,0.9999322257915341,S5E,group,Christian Base Community movement,1968,1998,1,brendan jordan
+914,0,0.027160966679521163,0,3.756771555116175e-170,0.9728390333204789,S5E,group,Tariqa Shadhiliyya,1258,2020,1,john thibdeau
+915,0,1.3056923583249658e-7,0,1.8788923606446602e-14,0.9999998694307455,S5E,group,Protestantism welcoming People with Disabilities,2000,2020,1,kevin vollrath
+919,0,2.8240285919307555e-5,0,1.494338709947298e-39,0.9999717597140807,S5E,group,Catholicism in contemporary Croatia,1995,2020,1,miguel alcalde
+921,0,0.9999897927619551,5.467263868758024e-119,1.3966194514921156e-47,1.0207238044879555e-5,S5B,group,Bhils,1700,2020,1,maharshi vyas
+925,0,0.011239312181408005,3.7687028705921563e-143,2.887638257264846e-14,0.9887606878185632,S5E,group,Rabbinic Judaism (Babylonia),220,650,1,yoni nadiv
+927,0,3.1277144212435307e-6,8.557588518123838e-30,8.142999536295678e-14,0.9999968722854974,S5E,group,Zealots,0,74,1,m. john-patrick o’connor
+931,0,3.104298957893387e-8,0,5.398177681974317e-15,0.999999968957005,S5E,group,The Society of Jesus (Jesuits) in Britain,1580,2020,1,katherine ajibade
+933,0,0.014357726426686274,4.7042596766841195e-144,0.9574732687690743,0.028169004804239433,S5D,group,Marcionites,144,1000,1,chance bonar
+935,0,1.4289297099694108e-7,2.199026655262792e-31,1.3905675175547087e-14,0.9999998571070151,S5E,group,Nigerian Pentecostalism,1910,2020,1,naomi richman
+937,0,0.02078719807041627,2.7791436171688025e-27,7.01395732560244e-41,0.9792128019295837,S5E,group,Vestal Virgins,-800,394,0,juan dopico
+941,0,0.004782194826354232,1.4472954435372565e-173,0.07788781124049776,0.917329993933148,S5E,group,Chan Buddhists in early Qing period,1600,1700,0,nan ouyang
+942,0,2.0321938529616534e-9,4.4909963525561953e-116,2.3825058987985e-15,0.9999999979678036,S5E,group,African Methodist Episcopal Church,1816,2020,1,mélena laudig
+943,0,1.7153071489668583e-8,6.780314442970872e-31,6.799915862621817e-15,0.9999999828469217,S5E,group,Moravian Missionaries in Nunatsiavut,1752,2020,1,emma gilheany
+944,0,1.3424170079655276e-4,1.4699214885506545e-29,2.8956855887894735e-15,0.9998657582992005,S5E,group,Mohyla's Ukrainian Church,1620,1700,1,ievgeniia sakal
+948,0,8.298688573056442e-6,4.103759584410668e-31,7.0882279141488475e-15,0.9999917013114199,S5E,group,Christianity in Ephesus,120,300,1,travis proctor
+950,0,4.1732394159400507e-13,0,0.9999999999995827,8.350177506400455e-52,S5D,group,The Religious Society of Friends,1652,2020,1,andrew taylor
+953,0,3.533283015571297e-8,0,0.9829379409334817,0.01706202373368805,S5D,group,Sachchai,1975,2020,0,amar bk
+958,0,8.380534147554858e-8,3.0573233064944915e-115,4.539038409647676e-15,0.9999999161946539,S5E,group,Society of Jesus,1540,1773,1,thomas santa maria
+961,0,2.98266579498515e-7,1.705892031269879e-145,3.806640880309731e-15,0.9999997017334167,S5E,group,Romanian Orthodox Church,1885,2020,1,giuseppe tateo
+963,0,1.4667747016918486e-6,6.831982274757258e-30,1.7660296432399007e-293,0.9999985332252982,S5E,group,The Knights Templar,1119,1312,1,emma zürcher
+965,0,1.3392463133405034e-9,4.3372228052160215e-31,8.379246159655726e-14,0.9999999986606698,S5E,group,Pachomian Monasticism,323,548,1,tola rodrick
+966,0,1.1776256387133637e-8,1.0347764349394643e-30,0.9764687648251674,0.023531223398576245,S5D,group,"Naqshbandī Order, Naqshbandī Tarīqa, Naqshbandīyyah, Khwājagān,",1318,2020,1,adam tyson
+968,0,4.67075725613226e-8,0,1.0630336124367612e-13,0.999999953292321,S5E,group,"Anabaptist Mennonites in North America, 1683-2021",1683,2021,1,sarah bixler
+970,0,3.913557501645203e-6,2.8703648972660066e-30,8.873518715021919e-16,0.9999960864424975,S5E,group,Cult of Isis (Mysteries of Isis),-323,500,0,juan dopico
+971,0,0.9999999618627934,6.105070045459218e-209,1.3612050490709865e-32,3.8137206619449e-8,S5B,group,Gāṇapatya,500,2020,0,aditya bhattacharjee
+972,0,1.0290395471315667e-6,1.299094821440272e-60,7.718977606713188e-15,0.999998970960445,S5E,group,Nestorian Christianity,431,1500,1,srecko koralija
+973,0,2.4546282534009087e-145,0.9999999999733975,0,2.660253778861076e-11,S5C,group,The Sarna religion of the Oraons of Jharkhand,1845,2019,0,meenakshi munda
+974,0,1.240974325781391e-7,3.279081709455456e-240,0.9999998759025673,3.129516955833795e-50,S5D,group,"Greek Chalcedonian Christians, Nicaea",1204,1261,1,nikolas churik
+975,0,1.3542610008236003e-9,1.9575005641822997e-116,3.291851737083577e-15,0.9999999986457356,S5E,group,Neo-Charismatic Movement - Third Wave Charismatic Movement,1980,2020,1,nathan womack
+976,0,0.011720045173503332,1.4146930313757912e-32,2.780689456085731e-13,0.9882799548262187,S5E,group,Mising Community,1187,2019,0,nimisha thakur
+977,0,3.4786928030088597e-9,4.325066542421599e-157,0.9999999965213072,7.239409365202578e-52,S5D,group,Chishti Sufis,1200,2020,1,hallie swanson
+978,0,2.74543567925021e-7,1.2443628933053634e-30,2.8788617307871003e-40,0.999999725456432,S5E,group,Indonesian Catholicism,1500,2020,1,meghan rose donnelly
+980,0,3.781926788380906e-4,0,0.9909469558618653,0.008674851459296569,S5D,group,Pure Land Buddhist Schools in Early Medieval Japan,1175,1333,0,kentaro ide
+982,0,4.955306942728826e-5,1.3523232277068441e-31,1.2706437869372404e-14,0.99995044693056,S5E,group,The Samaritans (Persian to early Roman periods),-499,100,1,sara boston
+984,0,1.4050513837895799e-7,9.006204273340099e-145,7.139433408180497e-14,0.9999998594947902,S5E,group,Calvinism (Early/Reformation),1520,1565,1,chelsea williams
+987,0,5.285518225923264e-148,1.1656919202870204e-124,1,1.2030355589937982e-51,S5D,group,"Parsis, Zoroastrians of India",1600,2020,0,kerman daruwalla
+988,0,0.0646347640757837,0,3.6913751316400597e-278,0.9353652359242163,S5E,group,Churches of Christ- United States,1832,2020,1,mason lee
+989,0,5.846818390971035e-10,3.313627271039269e-32,0.9355368707872617,0.06446312862805655,S5D,group,Opus Dei,1928,2020,1,margaret freddoso
+993,0,8.110876082409834e-6,0.9992377348296162,0,7.54154294301426e-4,S5C,group,Pontifex Maximus and Pontifices (Pontifical College),-712,380,0,juan dopico
+994,0,2.6723466225315304e-9,4.8486232491856136e-32,1.4331163792441374e-14,0.9999999973276391,S5E,group,"Monastic Communities of Lower Egypt: Nitria, Kellia, Scetis",330,470,1,tola rodrick
+995,0,0.009009158033280132,0,0.9897484640907294,0.0012423778759905022,S5D,group,Tamil Neo-Saivism,1841,2020,0,collin sibley
+1004,1.633377214497713e-42,0.999999999999934,0,0,6.595415235074288e-14,S5B,group,Religion in Roman Ostia,-200,300,0,mark locicero
+1012,0,0.014982239634629644,6.556008153129603e-112,1.0250181815901028e-293,0.9850177603653703,S5E,group,Inhabitants of Medieval Kurgus,550,1500,1,loretta kilroe
+1013,0,0.9957786164951509,0,0,0.004221383504849194,S5B,group,Estado da Índia Renegades in Deccan,1510,1640,1,eduardo nogueira
+1024,0,7.5899144886332065e-149,6.9983380259364635e-127,1,1.1896899840745786e-50,S5D,group,Universal Salvation Ritual,1200,1920,0,jingyu liu
+1028,0,1.7866971224983505e-7,0,0.9999998213302879,4.686997043495313e-52,S5D,group,German Pietists (Hasidei Ashkenaz),1100,1250,1,caroline gruenbaum
+1037,0,0.04318012842187933,0.6895219714391639,6.006383945058226e-42,0.2672979001389566,S5C,group,Third Intermediate Period in Ancient Egypt,-1100,-650,0,john taylor
+1038,0,1.0510331594852652e-11,1.1975559702542108e-127,0.9999999999894896,5.023736118008678e-51,S5D,group,Sino-Muslims in Qing China,1644,1911,1,shaodan zhang
+1041,0,1.1430866128307673e-8,2.955350744572385e-31,9.395282071954067e-15,0.9999999885691245,S5E,group,Korean Catholicism,1600,2021,1,franklin rausch
+1043,0,8.281425767111624e-8,5.619313881109757e-31,0.3783157282906509,0.6216841888950914,S5E,group,Islam in Aceh,1500,2020,1,joshua gedacht
+1044,1,1.0458431044882795e-150,0,0,1.1389490853790213e-77,S5A,group,Han Imperial Cult under Emperor Wu,-141,-87,0,rebecca robinson
+1051,0,0.9999999999996881,8.776651545793276e-180,0,3.118626133515498e-13,S5B,group,Religion at Tell el-Dab'a (ancient Avaris) in Ancient Egypt,-1960,-1550,0,uros matic
+1069,0,6.294063242055652e-4,0.9993660241340476,0,4.5695417467834145e-6,S5C,group,Religion at Deir el-Medina,-1504,-1069,0,iria souto
+1076,0,0.0011369723083173037,6.767621925851383e-86,1.8687589624076655e-14,0.9988630276916639,S5E,group,Inquisitors of Goa's Santo Ofício,1560,1773,1,eduardo nogueira
+1087,0,0.010366765372461261,2.0736141622045353e-31,2.375597561117567e-15,0.9896332346275365,S5E,group,The Bogomils,969,1400,1,ian randall
+1108,0,3.1187903325759193e-7,0.006336363034151237,7.078131529792692e-15,0.9936633250868084,S5E,group,Early Christianity and Monasticism in Egypt,0,600,1,tim vivian
+1127,0,4.010103201971691e-9,1.1123955574306627e-31,1.0372302575164005e-14,0.9999999959898863,S5E,group,Anglican Church of Korea,1890,2021,1,sean kim
+1129,0,0.999999999956578,2.787171586285064e-293,1.5217430162752074e-24,4.342202018749946e-11,S5B,group,Ancient Thessalians,-700,476,0,gino canlas
+1140,0.999806523142362,1.9347685763799563e-4,0,0,1.4622622475158383e-19,S5A,group,Early Medieval Confucianism,220,589,0,keith knapp
+1149,0,2.120125697936965e-6,0.13129145109308957,4.1688563587292724e-43,0.8687064287812125,S5E,group,Christianity in Tang China,618,906,1,dingjian xie
+1172,0,0.9124532582235627,5.6060414880371854e-61,0.02667721621465761,0.06086952556177957,S5B,group,Twofold Mystery (Chongxuan 重玄),500,700,0,friederike assandri
+1178,0,1.857279483877806e-9,0,0.9999999981427206,4.4120935629549546e-52,S5D,group,Modern Mystery School (MMS),1997,2021,0,stephen christopher
+1180,0,0.9501005696693647,5.588903950164571e-59,5.117544468168449e-43,0.049899430330635396,S5B,group,Batak Traditional Religions,1600,2020,0,william noseworthy
+1192,0,6.293856044784117e-4,1.590137911104171e-59,2.5383981105782933e-39,0.9993706143955217,S5E,group,Kaharingan,1945,2021,0,william noseworthy
+1218,0,7.570426142101755e-6,2.1860637100276913e-30,0.4068537276103159,0.593138701963542,S5E,group,Yiguan Dao/I-Kuan Tao 一貫道,1870,2021,0,yong chen
+1229,0,2.7408997536786924e-8,9.17549794512591e-32,1.2983288498254743e-14,0.9999999725909895,S5E,group,Three Self Patriotic Movement (TSPM),1950,2021,1,mark mcleister
+1241,0,3.9674568131516035e-5,7.338381701394683e-30,9.435857556061247e-15,0.9999603254318591,S5E,group,Taiping 太平 Movement,1837,1866,1,p. richard bohr
+1247,0,1.7153071489668583e-8,6.780314442970872e-31,6.799915862621817e-15,0.9999999828469217,S5E,group,Exovedate,1885,1885,1,patrick miller
+1248,0,1.0154242753657006e-4,6.9756573287871654e-31,3.2219770107376065e-40,0.9998984575724634,S5E,group,Religion in the Old Assyrian Period,-1972,-1718,0,trey nation
+1258,0,2.604228010065162e-6,0.003157732937286677,2.3592935544122286e-14,0.9968396628346796,S5E,group,Religion in Judah,-1000,-586,1,kurtis peters
+1259,0,0.01008466306223822,0,0.9899153369377618,6.2860907663712555e-52,S5D,group,"The LuWang School, the School of Lu Xiangshan and Wang Yangming",1200,1900,0,johanna liden
+1293,0,0.9999745020702937,0,0,2.549792970628642e-5,S5B,group,The Zapotec or Ben 'Zaa (The Cloud People),-2000,2022,0,marijke stoll
+1295,0,1.2922849190808969e-8,2.4769516179611168e-31,9.400804158397854e-14,0.9999999870770568,S5E,group,Donatism,311,600,1,jesse hoover
+1300,0,1.1322842528144287e-6,4.881096782744189e-30,1.0870653526317645e-40,0.9999988677157471,S5E,group,"Enlace de Agentes de Pastoral Indígena (EAPI, Network of Indigenous Ministry Agents)",1990,2022,1,eben levey
+1307,0,4.0325672440018986e-8,1.2074759305272804e-31,1.2113436761517167e-13,0.9999999596742063,S5E,group,Southern Baptists,1845,2022,1,nathaniel a. moats
+1308,0.9999999685198953,3.148010477510483e-8,0,0,1.446273425199626e-22,S5A,group,Jews and Jewish-Sympathizers in South Arabia,275,530,1,valentina a. grasso
+1309,0,0.001154188180603814,1.4374930176435743e-85,1.9811947967683525e-43,0.9988458118193961,S5E,group,Circumcellions,315,500,1,chance bonar
+1311,0,7.720711439995242e-9,0,2.5669684766011118e-15,0.999999992279286,S5E,group,Jehovah's Witnesses,1870,2022,1,joanna smith
+1321,0,1.3108464745466236e-6,8.543365133893284e-258,2.4670162600418995e-14,0.9999986891535008,S5E,group,Mourides (Muridiyya),1853,2022,1,tasi perkins
+1322,0,0.9999999999915847,0,0,8.415263717963921e-12,S5B,group,Pagans under the Emperor Julian,361,363,0,jeremy swist
+1333,0,8.997559656056626e-5,5.6437706618827376e-61,1.1483059111558498e-14,0.999910024403428,S5E,group,Cult of Thecla,150,600,1,ryan fitzgerald
+1334,0,1.3542610008236003e-9,1.9575005641822997e-116,3.291851737083577e-15,0.9999999986457356,S5E,group,No-debt Movement in US Evangelicalism,1980,2022,1,nathan womack
+1335,0,8.794025184451311e-7,1.248141013479386e-208,0.9999991205974815,1.2214134659396137e-49,S5D,group,Congregation of the Oratory,1575,1700,1,thomas santa maria
+1341,0,2.768279997440107e-7,3.275848148905991e-30,4.7071804525142816e-14,0.9999997231719532,S5E,group,Muslim Students Association of the United States and Canada,1960,2022,1,sherafgan tareen
+1348,0,5.423316946787545e-6,0,2.311315266656316e-13,0.9999945766828221,S5E,group,Disability-focused Christianity for Palestinians,2012,2022,1,kevin vollrath
+1352,0,0.9999999999929916,1.008870885952741e-149,0,7.008309204336539e-12,S5B,group,Śākadvīpīya Brāhmaṇas,2,21,0,martina palladino
+1357,0,4.643613796489325e-5,0.9999341261954984,0,1.9437666536782457e-5,S5C,group,Encratites,100,400,1,naiara leão
+1371,0,4.166439111055527e-11,6.493872319161036e-127,0.9999999999583357,3.300703022013176e-51,S5D,group,Twelver Shi'ism in post-revolutionary Iran,1979,2022,1,hasan doagoo
+1374,0,3.280855855287413e-8,1.410796256589455e-156,0.9999999671914416,9.379399837487184e-51,S5D,group,The Reformed Church (Early Orthodoxy),1560,1620,1,wesley viner
+1419,0,1.5634169367278626e-4,0.8844125951198647,6.259086672623439e-42,0.11543106318646258,S5C,group,Ancient Egyptian Religion in the Early 18th Dynasty,-1550,-1425,0,lisa sartini
+1426,0,9.89902623831177e-7,1.0120858711758801e-30,4.531234526426563e-15,0.9999990100973717,S5E,group,Early Missionary Christianity in China,1580,1740,1,hui-hung chen
+1466,0,2.10153043474936e-8,4.168138605317058e-31,0.47947659496511574,0.5205233840195799,S5E,group,Islamic modernists,1800,1980,1,julian weideman
+1517,0,1.534178430232528e-7,3.468923295083325e-31,4.680695101346999e-14,0.9999998465821102,S5E,group,Tunisian Women's Associations,1936,1962,1,tatiana hernández-justo
+1522,0,0.002479531978699757,0,1.1439777474616216e-13,0.9975204680211859,S5E,group,Tijaniyya Tariqa الطريقة التجانية,1781,2022,1,ali makhlabi
+1535,0,0.9999989795040803,1.4291479897930444e-247,0,1.0204959197365863e-6,S5B,group,الجمعية الخيرية الإسلامية بمدينة سوق الأربعاء The Islamic Benevolent Society in Souk-el-Arba,1921,1956,1,helmi ghazouani
+1544,0,2.1604786534560494e-7,1.2562645113272614e-30,5.257468386162529e-15,0.9999997839521294,S5E,group,Ukrainian Greek Catholic Church,1596,2022,1,kathryn david
+1555,0,9.063485653729358e-7,0.6025532498014425,9.193628195313483e-43,0.39744584384999204,S5C,group,Al-Ahbash الأحباش,1970,2022,1,ali makhlabi
+1570,0,1.1289699905331537e-10,0,0.9900611210123305,0.009938878874772596,S5D,group,Tamil Muslims,1900,2024,1,harini kumar
+1574,0.9999974425193113,2.557480688737364e-6,0,0,1.892224256094579e-24,S5A,group,Household religion at Ur,-2000,-1800,0,frances pinnock
+1582,0,0.9999599770554667,4.665249603638396e-147,1.0668078627423108e-73,4.0022944533431134e-5,S5B,group,Cult of Bona Dea,-300,500,0,juan dopico
+1607,0,1.5028501471264887e-8,7.326370768714349e-31,7.810886975319585e-14,0.9999999849714205,S5E,group,Zaydism and the state in Yemen,897,1700,1,ekaterina pukhovaia
+1653,0,1.1116209467021029e-4,1.70766006754529e-155,0.9998888379053299,3.7158438253568126e-49,S5D,group,Visigothic Homoian Christianity,341,589,1,cédrik michel
+1654,0,5.753587920185918e-8,0,2.1454312883336987e-12,0.9999999424619753,S5E,group,Le Parti du Mouvement de La Nahda حزب حركة النهضة,1981,2023,1,ali makhlabi
+1677,0,0.18908521960578717,1.3949506513035342e-28,4.132074941030606e-40,0.8109147803942128,S5E,group,Royal Hittite Religion,-1650,-1180,0,tayfun bilgin
+1689,0,6.575366497685212e-9,6.875667324203624e-32,0.9293175806797704,0.07068241274486299,S5D,group,The Isma'ilis in the Ottoman Empire,1516,1919,1,amaan merali
+1697,0,2.5977231979091706e-7,2.24038851800059e-30,3.707384561596763e-40,0.9999997402276802,S5E,group,Stylite Monks,450,1450,1,elizabeth zanghi
+1701,0,4.529998092277753e-4,3.0376756694704005e-59,5.285069115990945e-293,0.9995470001907721,S5E,group,The Premonstratensian Order in the Middle Ages,1120,2023,1,yvonne seale
+1708,0,1.1426040799484215e-8,2.498473736337274e-29,1.4863219795212797e-13,0.9999999885738106,S5E,group,الإباضية  Al-Ibadia,708,2023,1,ltaief zorgui
+1709,0,9.633603132502798e-11,2.6628600376181958e-126,0.999999999903664,2.8295995479089314e-51,S5D,group,Almohads (al-Muwaḥḥidūn),1115,1269,1,daniel watling
+1737,0,7.6366022620792e-6,0.9995300086818816,4.041523346736977e-71,4.623547158564022e-4,S5C,group,الإمامية Al-Imamia,661,2023,1,ltaief zorgui
+1741,0,3.7652332789874873e-6,8.145773927211021e-28,0.08572680817652283,0.9142694265901982,S5E,group,Methodism in Zimbabwe or Methodist Church in Zimbabwe,1891,2023,1,peter masvotore
+1759,0,5.198239998895938e-9,0.9999988681002552,0,1.1267015048803685e-6,S5C,group,الطريقة الشاذلية = Attarika Achadoulia,1195,2023,1,ltaief zorgui
+1774,0,0.008119915940223047,1.859783177886227e-59,1.8753106385247397e-38,0.991880084059777,S5E,group,إباضية جزيرة جربة Ibadis of Jerba,1557,1864,1,helmi ghazouani
+1776,0,1.588374623177784e-4,1.0162623862931557e-29,2.0904759534171504e-40,0.9998411625376822,S5E,group,الطريقة القادرية في البلاد التونسية The Qadiriyya Order in Tunisia,1881,1939,1,helmi ghazouani
+1777,0,7.474329320022844e-6,1.4548191559148976e-30,7.408679013772875e-41,0.9999925256706799,S5E,group,الطريقة التّيجانية بالبلاد التونسية The Tijaniyya Order in Tunisia,1881,1939,1,helmi ghazouani
+1779,0,4.101180585133499e-9,2.4706535162387558e-30,9.033851058578837e-40,0.9999999958988194,S5E,group,المذهب المالكي بالبلاد التونسية The Maliki school in Tunisia,1956,2023,1,helmi ghazouani
+1780,0,1.1518497710550944e-6,3.9402159420756627e-29,9.988654549034254e-26,0.999998848150229,S5E,group,الطريقة الشاذلية في تونس The Shadhiliyya Order in Tunisia,1881,1939,1,helmi ghazouani
+1791,0,1.534424273807563e-8,0.9999998506470296,0,1.3400872762303517e-7,S5C,group,"الطريقة القادرية في بغداد: فترة التأسيس ق12 Attarika Al Qadiria à Bagdad: la période fondatrice, le XIIe siècle",1100,1200,1,ltaief zorgui
+1808,0,6.740315756245251e-6,0,0.9983559195034546,0.001637340180789078,S5D,group,'yan Taru (Women Cadre of the Nana Asma'u),1793,1864,1,jabir musa
+1820,0,2.8429741717078384e-9,8.215264447517703e-32,4.467691501274571e-15,0.9999999971570214,S5E,group,"Cherubim and Seraphim Church Unification, Campus Fellowship",1980,2019,1,oluwasegun aluko
+1829,0,1.94365834648264e-6,3.733393999067276e-61,0.6750497624926475,0.3249482938490061,S5D,group,Cherubim and Seraphim Unification Church of Nigeria (C&SUCN),1986,2019,1,oluwasegun aluko
+1835,0,2.8429741717078384e-9,8.215264447517703e-32,4.467691501274571e-15,0.9999999971570214,S5E,group,"The Cherubim and Seraphim Church of Zion, Ugbonla",1948,2023,1,adegbola tolu adefi
+1869,0,7.003909810730508e-4,8.052329258838181e-172,1.540475510952805e-41,0.999299609018927,S5E,group,IFA RELIGIOUS GROUP IN ILE- IFE,1930,2015,0,olusegun oladosu
+1872,0,1.2648163572696556e-8,2.7167230405373527e-30,1.5914021924332103e-15,0.9999999873518349,S5E,group,"The Holy Apostles Community, Ayetoro",1947,2023,1,adegbola tolu adefi
+1897,0,2.0963243955013673e-9,3.2916759705646406e-31,1.045585587698934e-15,0.9999999979036746,S5E,group,"The Episcopal Church of Cherubim and Seraphim, Zion Pepe",1951,2023,1,adegbola tolu adefi
+1903,0,2.1756729784959237e-8,0.0013712532129533713,0.9269396040025816,0.07168912102773523,S5D,group,The 'Abbāsids,750,1258,1,sara ann knutson
+1904,0,1.2329027003362576e-8,0.9999998169064709,0,1.707645020259385e-7,S5C,group,الطريقة القادرية في تونس القرن  19 و20   =  L'ordre Qadiri en Tunisie aux XIXe et XXe siècles,1800,2000,1,ltaief zorgui
+1908,0,1.40265280540104e-6,1.1857744136695253e-29,0.1336273891769888,0.8663712081702057,S5E,group,"Buddhist Traders in the Chinese Quarter in Hakata, Japan",1100,1300,0,yiwen li
+1928,0,2.097766183227856e-7,6.454925769638394e-28,6.14957746521083e-261,0.9999997902233817,S5E,group,(The gathering of the Messenger of God does not falter)وجمع رسول الله لا يتشعث,1793,1864,1,bilyaminu muhammad
+1940,0,1.2648163572696556e-8,2.7167230405373527e-30,1.5914021924332103e-15,0.9999999873518349,S5E,group,"The Holy Apostles Community, Ori-Oke Iwamimo",1950,2023,1,adegbola tolu adefi
+1943,1,0,0,0,0,S5A,group,Cult of Gauchito Gil,1990,2020,1,ana inés aldazabal
+1958,0,1.7168765588465672e-8,2.1979214869021835e-4,1.4145772813558819e-14,0.9997801906825301,S5E,group,The Apostolic Faith Mission in Zimbabwe,1915,2018,1,terence mupangwa
+1961,0,4.44449166743472e-8,1.3867975986116317e-29,3.89566402959952e-41,0.9999999555550834,S5E,group,"Grace Covenant Centre, Ado-Ekiti",1990,2023,1,adegbola tolu adefi
+1966,0,1.7153071489668583e-8,6.780314442970872e-31,6.799915862621817e-15,0.9999999828469217,S5E,group,Cherubim & Seraphim Movement Church (Worldwide) Ayo Ni O,1972,2023,1,samuel okanlawon
+1972,0,8.17092753358119e-9,1.6155863918556625e-115,5.01026425073065e-15,0.9999999918290675,S5E,group,Shepherding Movement,1970,2000,1,nathan womack
+1974,0,4.44449166743472e-8,1.3867975986116317e-29,3.89566402959952e-41,0.9999999555550834,S5E,group,"Chapel of Grace, Ile-Ife",1989,2023,1,adegbola tolu adefi
+1993,0,0.9999999997308554,4.1176512366655475e-293,2.5021044717754776e-23,2.691445946580865e-10,S5B,group,Ancient Boeotians,-600,400,0,thomas alexander husøy
+1994,0,6.027490236442641e-8,3.4611270786716334e-30,1.6645815530650306e-40,0.9999999397250976,S5E,group,Nigeria Fellowship of Evangelical Students (NIFES),1968,2023,1,adegbola tolu adefi
+2000,0,4.44449166743472e-8,1.3867975986116317e-29,3.89566402959952e-41,0.9999999555550834,S5E,group,"The Community Church of Apostles Nigeria and Oversea (COCANO), Ajegunle",1933,2023,1,adegbola tolu adefi
+2003,0,2.0321938529616534e-9,4.4909963525561953e-116,2.3825058987985e-15,0.9999999979678036,S5E,group,Nigerian Baptist Convention,1914,2023,1,oyeyemi oyekan
+2006,0,4.44449166743472e-8,1.3867975986116317e-29,3.89566402959952e-41,0.9999999555550834,S5E,group,New Life for All Nations Ministries,1972,2023,1,adegbola tolu adefi
+2009,0,0.9999999999797123,3.245993532564889e-293,2.3371144461481323e-50,2.028770869884101e-11,S5B,group,Ancient Arcadians,-800,300,0,thomas alexander husøy
+2011,0,1.1987462143114314e-7,6.633444751070207e-29,4.544257534299826e-41,0.9999998801253785,S5E,group,Scripture Union Nigeria,1885,2023,1,adegbola tolu adefi
+2016,0,2.64971673717402e-8,2.3774345388166934e-30,1.2154604096527321e-39,0.9999999735028325,S5E,group,الدولة الفاطمية Fatimid Dynasty,909,1171,1,helmi ghazouani
+2021,0,6.5757892301630826e-9,1.2509595155022705e-125,0.9999999934242109,4.067315399490853e-50,S5D,group,The United Missionary Church of Africa,1905,2023,1,olusegun olawoyin
+2023,0,5.751374938776054e-10,1.0748471201066963e-30,3.154006246699826e-40,0.9999999994248625,S5E,group,الدولة الزيرية Zirid Dynasty,971,1152,1,helmi ghazouani
+2027,0,2.10153043474936e-8,4.168138605317058e-31,0.47947659496511574,0.5205233840195799,S5E,group,Hizb-ut-Tahrir,1953,2023,1,michele benazzo
+2031,0,2.64971673717402e-8,2.3774345388166934e-30,1.2154604096527321e-39,0.9999999735028325,S5E,group,الدولة الأغلبية The Aghlabid Dynasty,800,909,1,helmi ghazouani
+2051,0,5.676603476796731e-6,9.950514961967682e-30,1.6495583133981547e-15,0.9999943233965217,S5E,group,Tibeto-Vietnamese Đạo Mẫu,2022,2024,0,stephen christopher
+2052,0,6.157170250365114e-10,1.6124719326614832e-31,0.14566279010675792,0.854337209277525,S5E,group,Christ Way Ministries International,1992,2023,1,enoch gbadegesin
+2054,0,5.613239718738805e-8,5.9451581340309786e-30,1.4485049306763032e-40,0.9999999438676029,S5E,group,Christ Apostolic Church,1918,2023,1,michael akande
+2061,0,1.0242531519508207e-4,1.0709476867221436e-171,1.793692175007778e-15,0.9998975746848031,S5E,group,OYA RELIGIOUS GROUP IN OYO,1800,1900,0,olusegun oladosu
+2069,0,1.1426040799484215e-8,2.498473736337274e-29,1.4863219795212797e-13,0.9999999885738106,S5E,group,L'ordre Soufi Qasimite Hadfite الطريقة الصوفية القاسميّة الهادفية,1969,2022,1,barhoumi romdhane
+2070,0,2.8429741717078384e-9,8.215264447517703e-32,4.467691501274571e-15,0.9999999971570214,S5E,group,Overcomers Evangelical Mission International (Ori-Oke Asegun),2003,2018,1,oluwasegun aluko
+2084,0,0.9999998525906029,0,0,1.4740939709646533e-7,S5B,group,MAITATSINE: NIGERIA'S BLOODY RELIGIOUS TERRORIST MOVEMENT,1980,1985,1,jabir musa
+2089,0,1.8937680486073843e-9,3.0272375320882542e-30,9.765456188715272e-14,0.9999999981061344,S5E,group,L'ordre Soufit karkariya en Tunisie الطريقة الكركرية في تونس,1974,2023,1,barhoumi romdhane
+2104,0,9.935659560412906e-7,2.1745401963211753e-27,8.960966468273711e-40,0.9999990064340439,S5E,group,الطريقة التجانية في تونس ق18-ق19 ATARIKA TJENIA FI TOUNES  XVIII-XIXème siècle,1700,1900,1,ltaief zorgui
+2111,0,4.308637624268581e-6,0.9998762845367271,8.94416770372236e-310,1.1940682564875039e-4,S5C,group,Tsinburbura Traditional Religion,700,1463,0,bilyaminu muhammad
+2114,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,group,Tijaniyyah Sufi Movement in North-Western Nigeria,1837,1990,1,bilyaminu muhammad
+2116,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,group,Qadiriyyah Movement in the Sokoto Caliphate.,1804,1923,1,bilyaminu muhammad
+2122,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,group,Jama'at Izalat al-Bid'ah wa Iqamat al-Sunnah (JIBWIS),1978,2008,1,bilyaminu muhammad
+2126,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,group,Nasrul-lahi-li Fathi Society of Nigeria (NASFAT),1984,2023,1,bilyaminu muhammad
+2133,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,group,ANSAR-UD-DEEN SOCIETY OF NIGERIA,1923,2000,1,bilyaminu muhammad
+2138,0,2.718460491276667e-10,6.03762274200204e-126,0.9999999997281539,5.0347520011868385e-51,S5D,group,الجماعة الأحمدية الإسلامية في نيجيريا,1916,2024,1,jabir musa
+2139,0,2.0039754605987445e-10,2.108913904003099e-125,0.9999999997996025,1.860794849236468e-51,S5D,group,Shi'a Group in Nigeria,1980,2020,1,bilyaminu muhammad
+2141,0,7.365031964832222e-10,2.301028276710292e-125,0.9999999992634968,8.698233634712446e-52,S5D,group,(Ahl al-Sunnah Group for Preaching and Jihad)جماعة أهل السنة للدعوة والجهاد,2002,2022,1,bilyaminu muhammad
+2147,0,3.5601984122668355e-10,0,1.8143039954139882e-39,0.99999999964398,S5E,group,الدولة الحفصية Hafsid Dynasty,1229,1574,1,helmi ghazouani
+2148,0,3.809404103119799e-5,1.9065068061913495e-246,9.27350171134464e-99,0.9999619059589687,S5E,group,الدولة الحسينية The Husaynid Dynasty,1705,1957,1,helmi ghazouani
+2149,0,2.3556603132882948e-5,1.4544082687555234e-29,1.1002791630245875e-14,0.9999764433968561,S5E,group,Judaism in Byzantium,330,1453,1,ethan schmidt
+2157,0,1.83615689788891e-7,3.771619958826035e-30,1.6321285536259158e-15,0.9999998163843085,S5E,group,Blue Light Evangelicals in the Late Eighteenth-Century Royal Navy,1775,1815,1,bethany henderson
+2178,0,2.012989186010397e-8,1.3494911733187252e-29,1.3447292929961233e-39,0.9999999798701081,S5E,group,Aladura Christianity in Nigeria,1918,2023,1,oluwasegun aluko
+2180,0,0.0019229180658232804,3.2686799706575447e-143,7.458579823069492e-14,0.9980770819341022,S5E,group,Cao Đài,1921,2024,0,william noseworthy
+2194,0,8.230073794812784e-10,0,9.398660892872174e-15,0.9999999991769833,S5E,group,The Redeemed Christian Church of God,1952,2023,1,olusegun olawoyin
+2209,0,8.217701736626013e-9,1.8932517115878435e-30,1.903756295498877e-15,0.9999999917822964,S5E,group,The Church of Nigeria Anglican Communion,1842,2024,1,peter adelaja oyebanjo
+2210,0,5.728577744532987e-9,2.643640069359701e-30,5.4932999653379846e-14,0.9999999942713673,S5E,group,Living Faith Church Worldwide,1981,2024,1,enoch gbadegesin
+2220,0.9999999829220731,1.7077926890468253e-8,0,0,6.846023495251518e-21,S5A,group,Ansar-ud-deen Society of Nigeria,1923,2023,1,abdul mumin alawiye
+2228,0,2.8429741717078384e-9,8.215264447517703e-32,4.467691501274571e-15,0.9999999971570214,S5E,group,Church of God Mission,1972,2024,1,oyeyemi oyekan
+2232,0,1.9231721987279506e-147,0,1.8750400801720424e-73,1,S5E,group,"Lollards, Lollard, the Lollard movement, Lollardism,  Lollardy, Wycliffites",1350,1500,1,john gallagher
+2233,0,1.669294293455872e-5,1.1279581108699584e-174,0.9293782785445174,0.07060502851254813,S5D,group,The Way of Former Heaven (Xiantiandao 先天道),1734,2024,0,nikolas broy
+2238,0,2.463063943983019e-8,0.9999893271449326,0,1.0648224427959265e-5,S5C,group,XX ــــــــ    ـق  XVIII   الطريقة التجانية في الجزائر :ق,1700,2000,1,ltaief zorgui
+2240,0,1,1.063993666802223e-96,1.7867699900770693e-32,1.5058959168132524e-53,S5B,group,"Inka and non-Inka groups in Cusco, Peru",900,1532,0,julia earle
+2241,0,0.9999999947655326,0,1.661613423478746e-207,5.234467420412776e-9,S5B,group,The Cult of Cybele and Attis,-750,400,0,juan dopico
+2243,0,3.78860504992193e-11,5.5894731981193125e-127,0.9999999999621139,2.872861826909144e-51,S5D,group,Hui People,700,2024,1,jonathan ouellet
+2245,0,5.28402703914374e-9,4.461620019176687e-30,1.176332683439881e-40,0.999999994715973,S5E,group,صقلية الإسلامية Islamic Sicily,652,1240,1,helmi ghazouani
+2246,0,1.7946014010584558e-7,0,3.901157612592691e-40,0.99999982053986,S5E,group,المذهب الحنفي بالبلاد التونسية The Hanafi school in Tunisia,819,1957,1,helmi ghazouani
+2247,0,2.7802142230055037e-9,0,1.8611506509715546e-98,0.9999999972197857,S5E,group,الفتح العربي الإسلامي لشمال إفريقيا The Arab-Islamic Conquest of North Africa,647,712,1,helmi ghazouani
+2248,0,2.2481920523388128e-9,0,5.1844618772846875e-40,0.999999997751808,S5E,group,الدولة المرادية في تونس The Muradid Dynasty in Tunisia,1631,1702,1,helmi ghazouani
+2255,0,1.3392463133405034e-9,4.3372228052160215e-31,8.379246159655726e-14,0.9999999986606698,S5E,group,Dongxiang,1340,2024,1,jonathan ouellet
+2256,0,4.099661627265637e-8,0.9999996942268984,0,2.6477648525207094e-7,S5C,group,الطريقة الرحمانية في الجزائر  ق18-ق20,1700,2000,1,ltaief zorgui
+2264,0,1.3614803733839997e-7,0.9998927963828126,0,1.070674691499933e-4,S5C,group,Puritans,1560,1720,1,bethany henderson
+2271,0,7.196932189539023e-10,0,0.9935488781716967,0.006451121108610107,S5D,group,The Gideons International in Ngeria,1964,2024,1,abimbola adesoji
+2274,0,1.044020100733618e-5,1.5566759111901312e-30,4.505052747234652e-15,0.9999895597989881,S5E,group,Ìjọ Àdìmúlà (An Institutionalised Indigenous Religious Movement in Yorubaland,1920,2023,0,ebenezer elesemoyo
+2278,0,4.099661627265637e-8,0.9999996942268984,0,2.6477648525207094e-7,S5C,group,الطريقة القادرية البودشيشية في المغرب الأقصى,1700,2024,1,ltaief zorgui
+2279,0,2.7204384050568967e-146,5.512276939934602e-29,8.925034669423964e-40,1,S5E,group,The Ndau people of Chimanimani area in Zimbabwe,1890,2024,0,terence mupangwa
+2290,0,4.099661627265637e-8,0.9999996942268984,0,2.6477648525207094e-7,S5C,group,الطريقة القادرية في مصر ق13م-ق21م,1200,2024,1,ltaief zorgui
+2297,0,9.5353051280922e-9,4.282916089474394e-248,3.42834288854725e-74,0.999999990464695,S5E,group,Waldensians (Waldenses),1173,1699,1,bethany henderson
+2299,0,4.5328276958541936e-9,0.9999973378945196,0,2.6575726526989145e-6,S5C,group,الحشاشين  ق11-ق13   =   Assassins   XI-XIII,1100,1300,1,ltaief zorgui
+2308,0,1.1252426989932374e-8,0,1.5712913382811078e-98,0.999999988747573,S5E,group,الفتح العربي الإسلامي للأندلس The Arab-Islamic Conquest of the Iberian Peninsula,711,726,1,helmi ghazouani
+2309,0,1.7849466526475019e-10,0,6.7054892260388995e-40,0.9999999998215053,S5E,group,الدولة الأموية بالأندلس The Umayyad Dynasty in the Iberian Peninsula,756,1031,1,helmi ghazouani
+2312,0,1.4730541602409924e-8,3.077821295617159e-28,1.6201913426780177e-14,0.9999999852694421,S5E,group,The philosophical system of 'Ubuntu' in Southern Africa,-1800,2024,0,peter masvotore
+2313,0,4.010103201971691e-9,1.1123955574306627e-31,1.0372302575164005e-14,0.9999999959898863,S5E,group,Dungan people,600,2024,1,jonathan ouellet
+2322,0,3.9305005244822305e-8,0.9994286213101625,0,5.713393848321447e-4,S5C,group,الدّولة الأمويّة في المشرق  بين662 م و750م (The Umayyad State in the Mashriq from 662 to 750),661,750,1,bou ali malika
+2324,0,3.7740616595366e-7,4.2061791575082866e-100,0.999999622593834,2.9313596565100696e-51,S5D,group,"Justice and Development Party (PJD), Morocco",1970,2024,1,ian vandermeulen
+2327,0,6.243200583046871e-4,2.0281657184392096e-172,3.518318832296219e-14,0.99937567994166,S5E,group,ỌBÀTÁLA RELIGIOUS GROUP AMONG THE YORUBA OF ILÉ-IFẸ̀,1900,2024,0,ebenezer elesemoyo
+2328,0,8.861276029680056e-8,0,9.205154421695214e-14,0.9999999113871475,S5E,group,Church of Almighty God (Quannengshen jiaohui 全能神教會) / Eastern Lightning (Dongfang shandian 東方閃電),1991,2024,1,nikolas broy
+2329,0,4.720442623720068e-6,4.858260834135505e-30,2.7692247172464543e-40,0.9999952795573761,S5E,group,Hòa Hảo,1937,2024,0,nhung lu rots
+2330,0,1.3392463133405034e-9,4.3372228052160215e-31,8.379246159655726e-14,0.9999999986606698,S5E,group,Evangelical Church Winning All,1893,2024,1,oyeyemi oyekan
+2331,0,5.826920118059578e-8,0.9999627838308349,0,3.715789996382039e-5,S5C,group,الدولة العباسيبّة في المشرق  من 750 م الى 1517 م (The Abbasid State in the Mashriq from 750 to 1517),750,1517,1,bou ali malika
+2335,0,1.3392463133405034e-9,4.3372228052160215e-31,8.379246159655726e-14,0.9999999986606698,S5E,group,The Seventh-day Adventist Church in Nigeria,1914,2024,1,olabode omotosho
+2339,0,4.6903473521855694e-4,5.2279228668972854e-173,2.1672995280142297e-15,0.9995309652647792,S5E,group,Yorùbá Traditional Religion,1100,2024,0,oyeyemi oyekan
+2346,0,6.549347304567195e-6,1.2020203388904753e-28,1.5189050534127014e-15,0.9999934506526941,S5E,group,Igbo Traditional Religion,1800,2024,0,eze ekenedirichukwu
+2348,0,0.001341721702829452,0.05118437503,1.1512306372982002e-14,0.9474739032671591,S5E,group,Ancient Israelite Religion (Iron Age),-1200,-500,1,matthew saunders
+2349,0,8.146910875418253e-7,0,9.559221460464533e-42,0.9999991853089125,S5E,group,Methodism (Wesleyanism),1738,2024,1,bethany henderson
+2362,0,3.577913135272733e-8,0.9999456109181803,0,5.435330268826474e-5,S5C,group,الدّولة السلجوقيّة(1037 م - 1194م),1037,1194,1,bou ali malika
+2363,0,1.1426040799484215e-8,2.498473736337274e-29,1.4863219795212797e-13,0.9999999885738106,S5E,group,"L'ordre Soufi Tunisien ""al-Hasaniyya"" الطريقة الحسنية التونسية",1940,2024,1,ali makhlabi
+2365,0,2.341519781630017e-9,1.3334748109387933e-30,3.902850772419737e-14,0.999999997658441,S5E,group,Moriscos,1502,1614,1,bethany henderson
+2366,0,4.973803123035191e-7,3.048120864132944e-32,1.80531421970272e-13,0.9999995026195073,S5E,group,Islam in Hausaland,1500,2024,1,abdul mumin alawiye
+2369,0,4.83342986917341e-7,0,1.0498951108875876e-170,0.9999995166570131,S5E,group,Le Mouvement Sanussiyya الحركة السنوسيّة,1787,1977,1,ali makhlabi
+2373,0,3.305450613728602e-5,8.288024958843666e-31,9.980489488291183e-15,0.9999669454938528,S5E,group,"The London Missionary Society in British Guiana, 1800-1824",1800,1824,1,janet mills
+2375,0,3.6061788005784553e-9,0,3.260334618336593e-73,0.9999999963938211,S5E,group,"Quakers in Barbados, 1655-1780",1655,1780,1,janet mills
+2376,0,1.7486008722140561e-7,4.256858066730515e-31,7.189370013211999e-15,0.9999998251399055,S5E,group,"Baptists in Jamaica, 1780-1832",1780,1832,1,janet mills
+2419,0,0.9998606430998356,1.0478934264641381e-32,0,1.3935690016450753e-4,S5B,group,Ecumenical Patriarchate,330,2024,1,theodoros tzanatos
+2420,0,0.9944321633806157,5.724899008661177e-33,7.325919231710613e-296,0.0055678366193843,S5B,group,Evangelistria of Kipseli Arta,1690,2024,1,theodoros tzanatos
+2429,0,0.9809848492247529,3.160527396925676e-145,1.825364502970584e-16,0.019015150775246903,S5B,group,Vyliza Monastery,1676,2024,1,theodoros tzanatos
+2433,0,0.9999978996335999,7.679276784515038e-260,6.106162236030545e-21,2.100366400205746e-6,S5B,group,Hellenistic Religion in the Seleucid Empire,-312,-64,0,eduardo garcía-molina
+2445,0,0.003285570842317412,0.9696517666450233,2.9685185592514133e-42,0.027062662512659357,S5C,group,Priesthoods in Ptolemaic Thebes (Luxor),-400,-30,0,lauren dogaer
+2451,0,2.95693054724386e-9,4.457124601005581e-31,2.4274572414130186e-15,0.999999997043067,S5E,group,Ethiopian Orthodox Tewahedo Church,328,2024,1,adegbola tolu adefi
+2464,0,1.2569341539592134e-9,1.0180075667597729e-32,0.0556263814070927,0.9443736173359731,S5E,group,Philippine Catholicism,1898,1946,1,dezarie aragon
+2482,0,2.961147776224646e-7,8.42758450704866e-127,0.9999997038852225,2.7235019154277388e-52,S5D,group,Kala-Kato (Qur'anists),1980,2000,1,bilyaminu muhammad
+2483,0.9999887124867797,1.1287513203141898e-5,0,0,1.7319679485395528e-14,S5A,group,Malanda Ma Croix Koma,1964,1971,1,sandry matondo
+2490,0,0.9989890198240733,0,2.2161365843540007e-61,0.0010109801759267982,S5B,group,Wu Zetian's State Buddhism,660,705,0,weiyu lin
+2518,0,6.42749105810697e-7,3.0894702026984583e-29,2.784689680745287e-41,0.9999993572508942,S5E,group,Mauritius,2019,2025,1,nachita rosun
+2548,0,0.9999999998596438,0,0,1.403561058153534e-10,S5B,group,Turkana religious practices,1800,2025,0,mary ngikadelio longor
+2567,0,1.2084239444979152e-10,0,0.9899232481335486,0.010076751745609026,S5D,group,Zahiriyyah [in the Iberian Peninsula],900,1400,1,saqib h. khateeb
+2614,0,1.0850580769103761e-8,1.2326666580868705e-30,0.9821655366912733,0.017834452458145928,S5D,group,فيضة (An Overflow of Spiritual Grace),1960,2025,1,bilyaminu muhammad

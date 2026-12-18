@@ -21,10 +21,11 @@ import matplotlib.pyplot as plt
 
 c = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 BIN_WIDTH, STEP = 500, 100
-X_MIN = -800  # first window centre (before 900 BCE: fewer than 10 groups per window)
+X_MIN = -800  # first window centre (earlier windows have too few groups)
 N_BOOT = 2000
-COLORS = ["#2a78d6", "#1baf7a", "#eb6834", "#8a63d2", "#898781"]
-INK, MUTED, GRID = "#0b0b0b", "#52514e", "#e1e0d9"
+# colours as in temporal/common.R; the first three as package_colors in common.R
+COLORS = ["#0072B2", "#009E73", "#CC3311", "#E69F00", "#52514e"]  # blue, green, red, amber, grey_dark
+INK, MUTED, GRID = "#2b2a28", "#52514e", "#e1e0d9"  # ink, grey_dark, grey_light
 
 q = pd.read_csv(f"data/lca/q_c{c}.csv")
 os.makedirs("fig/lca", exist_ok=True)

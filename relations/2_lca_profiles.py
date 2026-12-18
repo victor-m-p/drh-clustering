@@ -14,7 +14,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 
 C_PLOT = [2, 3, 4, 5]
-INK, MUTED = "#0b0b0b", "#52514e"
+INK, MUTED = "#2b2a28", "#52514e"  # ink, grey_dark (as in temporal/common.R)
 cmap = LinearSegmentedColormap.from_list("blues", ["#f5f9fe", "#cce3fd", "#84b9f3", "#338ced", "#1b64be", "#0e3d7e"])
 
 topics = {

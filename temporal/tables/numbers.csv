@@ -14,13 +14,12 @@ experts_5plus,7,experts who coded 5 or more groups
 experts_5plus_groups,68,... groups they coded
 experts_5plus_groups_pct,25,... percent of the groups
 expert_max_groups,22,most groups coded by one expert
-abrahamic,116,Abrahamic groups in the sample
-abrahamic_pct,42,... percent of the groups
-abrahamic_christian,77,... of them Christian
-abrahamic_tags,75,"DRH tags coded as Abrahamic (Christian, Islamic, Jewish, and the tag 'Abrahamic')"
+abrahamic,120,Abrahamic groups in the sample
+abrahamic_pct,44,... percent of the groups
+abrahamic_tags,76,DRH tags coded as Abrahamic
 western_from_0ce,123,"groups from 0 CE on in Southwest Asia, Europe and Africa"
 western_from_0ce_abrahamic,109,... of them Abrahamic
-abrahamic_before_0ce,6,Abrahamic groups before 0 CE
+abrahamic_before_0ce,10,Abrahamic groups before 0 CE
 groups_before_800bce_europe,2,"groups before 800 BCE, Europe"
 groups_before_800bce_africa,17,"groups before 800 BCE, Africa"
 groups_before_800bce_east_asia,5,"groups before 800 BCE, East Asia"
@@ -43,4 +42,4 @@ fits,108,"models fitted (main, + Abrahamic, + texts, and the grouped questions o
 fits_divergences,0,"divergent transitions, all fits"
 fits_max_rhat,1.006,"largest R-hat, all fits"
 fits_min_ess_bulk,981,"smallest bulk ESS, all fits: texts property crimes"
-fits_min_ess_tail,1082,"smallest tail ESS, all fits: main murder out-group"
+fits_min_ess_tail,1008,"smallest tail ESS, all fits: abrahamic shirking risk"

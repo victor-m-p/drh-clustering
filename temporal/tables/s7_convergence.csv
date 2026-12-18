@@ -1,5 +1,5 @@
 model,fits,max_rhat,min_ess_bulk,min_ess_tail,divergences
-abrahamic,34,1.003,1373,1373,0
+abrahamic,34,1.004,1398,1008,0
 main,34,1.006,1174,1082,0
 main_ungrouped,6,1.003,1571,1504,0
 texts,34,1.005,981,1264,0

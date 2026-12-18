@@ -85,7 +85,7 @@ fig2_data <- estimates |>
 
 dodge <- position_dodge(width = 0.72)
 fig2 <- ggplot(fig2_data, aes(mean, label, colour = model, group = model)) +
-  geom_vline(xintercept = 0, colour = "grey60", linewidth = 0.4) +
+  geom_vline(xintercept = 0, colour = grey_mid, linewidth = 0.4) +
   geom_linerange(aes(xmin = lower, xmax = upper, alpha = sure), position = dodge, linewidth = 0.55) +
   geom_point(aes(fill = if_else(sure, model, NA), alpha = sure), shape = 21, size = 1.7, stroke = 0.7, position = dodge) +
   facet_grid(panel ~ ., scales = "free_y", space = "free_y") +
@@ -143,7 +143,7 @@ main_column <- function(keep, size_scale) {
   points <- keep(binned$main) |> filter(is.na(region))
   groups_grey <- poll_colors[["groups"]]
   ggplot(mapping = aes(year)) +
-    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
+    geom_hline(yintercept = c(0, 1), colour = grey_light, linewidth = 0.25) +
     geom_ribbon(data = line, aes(ymin = lower, ymax = upper), fill = groups_grey, alpha = 0.18) +
     geom_point(data = points, aes(y = share, colour = "groups", size = n), alpha = 0.7) +
     geom_line(data = line, aes(y = mean, colour = "groups"), linewidth = 0.7) +
@@ -164,7 +164,7 @@ kind_column <- function(model, colors, keep, size_scale, x_title = NULL, legend_
   points <- keep(binned[[model]]) |> mutate(kind = factor(kind, levels = names(colors)),
                                             year = year + shift[as.character(kind)])
   ggplot(mapping = aes(year)) +
-    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
+    geom_hline(yintercept = c(0, 1), colour = grey_light, linewidth = 0.25) +
     geom_ribbon(data = lines, aes(ymin = lower, ymax = upper, fill = kind), alpha = 0.18, show.legend = FALSE) +
     geom_point(data = points, aes(y = share, colour = kind, size = n), alpha = 0.7) +
     geom_line(data = lines, aes(y = mean, colour = kind), linewidth = 0.7) +
@@ -226,7 +226,7 @@ points are the observed shares per region in 500-year bins, white points pool th
 monitoring domains, right column: supreme high god features.
 
 ```{r examples_main_setup}
-line_colors <- c(region_colors, "typical region" = "black")
+line_colors <- c(region_colors, "typical region" = ink)
 
 # one column of panels, question labels on the left
 region_column <- function(questions, title, size_scale, y_title = NULL) {
@@ -241,13 +241,13 @@ region_column <- function(questions, title, size_scale, y_title = NULL) {
   pooled <- keep(binned$main) |> filter(is.na(region))
 
   ggplot(mapping = aes(year)) +
-    geom_hline(yintercept = c(0, 1), colour = "grey85", linewidth = 0.25) +
-    geom_ribbon(data = typical, aes(ymin = lower, ymax = upper), fill = "grey60", alpha = 0.3) +
+    geom_hline(yintercept = c(0, 1), colour = grey_light, linewidth = 0.25) +
+    geom_ribbon(data = typical, aes(ymin = lower, ymax = upper), fill = grey_mid, alpha = 0.3) +
     geom_point(data = points, aes(y = share, colour = region, size = n), alpha = 0.65) +
     geom_line(data = lines, aes(y = mean, colour = line), linewidth = 0.35, linetype = "22") +
     geom_line(data = lines, aes(y = solid, colour = line), linewidth = 0.6, na.rm = TRUE) +
     geom_line(data = typical, aes(y = mean, colour = line), linewidth = 0.9) +
-    geom_point(data = pooled, aes(y = share, size = n), shape = 21, fill = "white", colour = "black", stroke = 0.5) +
+    geom_point(data = pooled, aes(y = share, size = n), shape = 21, fill = "white", colour = ink, stroke = 0.5) +
     facet_grid(question ~ ., switch = "y", labeller = label_wrap_gen(width = 14)) +
     scale_colour_manual(values = line_colors, breaks = names(line_colors)) +
     size_scale +

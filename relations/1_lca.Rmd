@@ -6,7 +6,7 @@ output:
     toc_float: true
 ---
 
-Latent class analysis ("packages") with poLCA (Linzer & Lewis 2011) on the relations sample (316 groups on SCCSR.v3, 36
+Latent class analysis ("packages") with poLCA (Linzer & Lewis 2011) on the relations sample (groups, 36
 child questions; `common.R`, from `preprocessing/6_relations_data.py`). It replaces our earlier EM implementation
 (`clustering/`, in the git history): with 2 and 3 packages, poLCA gives exactly the same solution (all groups in the
 same package, P(Yes) within .00001); with 4 and 5 a slightly better optimum.

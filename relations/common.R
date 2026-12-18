@@ -37,7 +37,16 @@ topic_order <- c(
   "permissible to worship other god?", "is monarch fused", "is monarch manifestation", "is kin to elites",
   "other elite loyalty")
 
-package_colors <- c(S3A = "#2a78d6", S3B = "#1baf7a", S3C = "#eb6834")  # as in 3_lca_time.py
+# Colours: the same in all figures of the project (as in temporal/common.R; see there)
+ink <- "#2b2a28"
+grey_dark <- "#52514e"
+grey_mid <- "#a3a29b"
+grey_light <- "#e1e0d9"
+blue <- "#0072B2"
+red <- "#CC3311"
+green <- "#009E73"
+purple <- "#8a63d2"  # Abrahamic
+package_colors <- c(S3A = blue, S3B = green, S3C = red)  # as in 3_lca_time.py
 
 # fitted models ----------------------------------------------------------------------------------------------------
 

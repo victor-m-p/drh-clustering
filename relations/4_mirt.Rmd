@@ -7,7 +7,7 @@ output:
 ---
 
 Exploratory item response models on the relations sample (`common.R`, from `preprocessing/6_relations_data.py`): the
-same 316 groups and 36 questions as the latent class and Ising models. Question: which dimensions do the groups vary
+same groups and 36 questions as the latent class and Ising models. Question: which dimensions do the groups vary
 along, and do they give the same picture as the packages S3A to S3C (`1_lca.Rmd`)?
 
 **Model.** P(Yes) on question i = logistic(a_i . theta + d_i), with theta (the positions of a group) standard normal.
@@ -159,7 +159,7 @@ p <- ggplot(loadings, aes(dimension, question, fill = loading)) +
   geom_tile(color = "white", linewidth = 0.4) +
   geom_text(aes(label = sprintf("%.2f", loading)), size = 2.9) +
   facet_grid(family ~ model, scales = "free", space = "free") +
-  scale_fill_gradient2(low = "#2a78d6", mid = "#f7f7f5", high = "#eb6834", limits = c(-1, 1)) +
+  scale_fill_gradient2(low = blue, mid = "#f7f7f5", high = red, limits = c(-1, 1)) +
   labs(x = "dimension", y = NULL, title = "MIRT loadings, 1 to 3 dimensions") +
   theme(panel.grid = element_blank())
 save_plot(p, "loadings", 8, 9)
@@ -232,7 +232,7 @@ p <- ggplot(groups, aes(A, B, color = package, shape = tradition)) +
   geom_point(data = labelled, size = 2.8, stroke = 1) +
   ggrepel::geom_text_repel(  # force = 0: no automatic placement, only used for the white outline
     data = labelled, aes(label = label), nudge_x = labelled$dx, nudge_y = labelled$dy, hjust = labelled$hjust, force = 0,
-    force_pull = 0, box.padding = 0, point.padding = 0, max.overlaps = Inf, min.segment.length = Inf, color = "grey15",
+    force_pull = 0, box.padding = 0, point.padding = 0, max.overlaps = Inf, min.segment.length = Inf, color = ink,
     size = 3.3, bg.color = "white", bg.r = 0.15, show.legend = FALSE) +
   scale_x_continuous(breaks = -3:1, expand = expansion(mult = c(0.05, 0.12))) +
   scale_color_manual(values = package_colors) +
@@ -276,11 +276,11 @@ year_label <- \(y) case_when(y < 0 ~ paste(-y, "BCE"), y == 0 ~ "0", .default = 
 p <- over_time |>
   filter(dimension %in% names(dimension_names)) |>
   ggplot(aes(centre, mean, color = who, fill = who)) +
-  geom_hline(yintercept = 0, color = "grey70", linewidth = 0.3) +
+  geom_hline(yintercept = 0, color = grey_mid, linewidth = 0.3) +
   geom_ribbon(aes(ymin = low, ymax = high), alpha = 0.13, color = NA) +
   geom_line(aes(linewidth = who)) +
   facet_wrap(~ dimension, ncol = 1, labeller = as_labeller(dimension_names)) +
-  scale_color_manual(values = c(`all groups` = "grey20", Abrahamic = "#7a4fc4", other = "#b5761a"), aesthetics = c("color", "fill")) +
+  scale_color_manual(values = c(`all groups` = grey_mid, Abrahamic = purple, other = grey_dark), aesthetics = c("color", "fill")) +
   scale_linewidth_manual(values = c(`all groups` = 1.1, Abrahamic = 0.8, other = 0.8)) +
   scale_x_continuous(breaks = seq(-500, 1500, 500), labels = year_label) +
   labs(x = "start year (centre of 500-year window)", y = "mean position", color = NULL, fill = NULL, linewidth = NULL,
@@ -300,9 +300,9 @@ background <- map(levels(periods$period), \(l) periods |> filter(period != l) |>
   list_rbind()
 period_means <- periods |> summarise(across(c(A, B), mean), .by = period)
 p <- ggplot(periods, aes(A, B)) +
-  geom_point(data = background, color = "grey88", size = 1.1) +
+  geom_point(data = background, color = grey_light, size = 1.1) +
   geom_point(aes(color = package, shape = tradition), size = 1.9, alpha = 0.85) +
-  geom_point(data = period_means, shape = 4, size = 4.5, stroke = 1.6) +
+  geom_point(data = period_means, shape = 4, size = 4.5, stroke = 1.6, color = ink) +
   facet_wrap(~ period) +
   scale_color_manual(values = package_colors) +
   scale_shape_manual(values = c(Abrahamic = 16, other = 2)) +
@@ -374,7 +374,7 @@ p <- p +
   geom_point(data = labelled, aes(color = package, shape = tradition), size = 3, stroke = 1.1, show.legend = FALSE) +
   ggrepel::geom_text_repel(  # force = 0: no automatic placement, only used for the white outline
     data = labelled, aes(label = label), nudge_x = labelled$dx, nudge_y = labelled$dy, hjust = labelled$hjust, force = 0,
-    force_pull = 0, box.padding = 0, point.padding = 0, max.overlaps = Inf, min.segment.length = Inf, color = "grey10",
+    force_pull = 0, box.padding = 0, point.padding = 0, max.overlaps = Inf, min.segment.length = Inf, color = ink,
     size = 3.4, bg.color = "white", bg.r = 0.15) +
   scale_x_continuous(breaks = -3:1, expand = expansion(mult = c(0.05, 0.22)))
 save_plot(p, "map_3d_AB_time_labelled", 13, 10.5)
@@ -414,7 +414,7 @@ p <- raw_time |>
   geom_line(linewidth = 0.8) +
   geom_point(aes(size = n)) +
   facet_wrap(~ variable, ncol = 2) +
-  scale_color_manual(values = c(Abrahamic = "#7a4fc4", other = "#b5761a")) +
+  scale_color_manual(values = c(Abrahamic = purple, other = grey_dark)) +
   scale_size_area(max_size = 4.5, breaks = c(10, 30, 60)) +
   scale_y_continuous(labels = scales::percent, limits = c(0, 1)) +
   labs(x = "start year", y = NULL, color = NULL, size = "groups", title = "Raw answers by start year, Abrahamic or not") +

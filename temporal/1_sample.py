@@ -11,17 +11,20 @@ Run from inside temporal/ after the preprocessing.
 """
 
 import os
+import sys
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# setup
-regions = ["Southwest Asia", "Europe", "Africa", "East Asia"]
-year_min, year_max = -3000, 1500
-color_abrahamic = "#7d4fc9"
-color_other = "#a3a29b"
-color_band = "#ecebe6"
-color_text = "#52514e"
+sys.path.insert(0, "../preprocessing")
+from constants import regions, year_min, year_max  # the sample's regions (in this order) and time window
+
+# colours as in common.R
+color_abrahamic = "#8a63d2"  # purple
+color_other = "#52514e"      # grey_dark
+color_grid = "#e1e0d9"       # grey_light
+color_band = "#ecebe6"       # grey_band
+color_text = "#52514e"       # grey_dark
 fig_dir = "fig/paper"
 os.makedirs(fig_dir, exist_ok=True)
 
@@ -29,7 +32,7 @@ os.makedirs(fig_dir, exist_ok=True)
 d = pd.read_csv("../data/preprocessed/regression_data.csv")
 entries = d[["entry_id", "poll", "region", "year_from", "abrahamic"]].drop_duplicates().sort_values("entry_id")
 assert entries["entry_id"].is_unique
-print(entries["poll"].value_counts())  # 275 groups, 235 texts
+print(entries["poll"].value_counts())
 
 # plot: one panel per region, groups above texts
 rng = np.random.default_rng(1)
@@ -50,7 +53,7 @@ for ax, region in zip(axes, regions):
     ax.set_yticks(list(rows.values()), [labels[p] for p in rows])
     ax.set_ylim(-0.5, 1.5)
     ax.tick_params(axis="y", length=0)
-    ax.grid(axis="x", color="#e1e0d9", lw=0.6, zorder=1)
+    ax.grid(axis="x", color=color_grid, lw=0.6, zorder=1)
     ax.set_axisbelow(True)
     for side in ["top", "right", "left"]:
         ax.spines[side].set_visible(False)

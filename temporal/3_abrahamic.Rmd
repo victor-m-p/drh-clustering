@@ -117,7 +117,7 @@ estimates <- map_dfr(fits, summarise_fit, term = "abrahamic", .id = "question")
 write_csv(estimates, "results/abrahamic_estimates.csv")
 
 main_estimates <- read_csv("results/main_estimates.csv", show_col_types = FALSE)
-model_colors_here <- c("main model" = "#a3a29b", "+ Abrahamic" = model_colors[["+ Abrahamic"]])
+model_colors_here <- c("main model" = grey_mid, "+ Abrahamic" = model_colors[["+ Abrahamic"]])
 slopes <- bind_rows(
   main_estimates |> mutate(model = "main model"),
   estimates |> mutate(model = "+ Abrahamic")
@@ -136,8 +136,8 @@ p_effect <- estimates |>
   filter(parameter == "abrahamic") |>
   mutate(question = factor(question, levels = rev(all_questions)), panel = question_panel(question)) |>
   ggplot(aes(mean, question)) +
-  geom_vline(xintercept = 0, colour = "grey60") +
-  geom_vline(xintercept = c(-2, 2), colour = "grey80", linetype = "22") +
+  geom_vline(xintercept = 0, colour = grey_mid) +
+  geom_vline(xintercept = c(-2, 2), colour = grey_light, linetype = "22") +
   geom_pointrange(aes(xmin = lower, xmax = upper), size = 0.15, colour = abrahamic_colors[["Abrahamic"]]) +
   facet_grid(panel ~ ., scales = "free_y", space = "free_y") +
   labs(x = "Abrahamic vs. other groups (log-odds)", y = NULL) +

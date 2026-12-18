@@ -40,9 +40,8 @@ answers.loc[answers["question_id"].isin(shg_questions), "family"] = "shg"
 answers["poll"] = answers["poll_name"].str.contains("Group").map({True: "group", False: "text"})
 answers = answers[["entry_id", "poll", "poll_name", "question_id", "question_short", "family", "answer_value"]]
 
-# Conflicting answers: the entry answers the question both "Yes" and "No". Left out for now (31 in SCCSR.v3, 3 of them
-# in the temporal models). NOTE: they could be modelled instead (e.g. weighted 0.5 each); uncomment the write below to
-# list them.
+# Conflicting answers: the entry answers the question both "Yes" and "No". Left out for now (the log gives their
+# number). NOTE: they could be modelled instead (e.g. weighted 0.5 each); uncomment the write below to list them.
 n_answers = answers.groupby(["entry_id", "question_id"])["answer_value"].transform("size")
 conflicting = answers[n_answers > 1].drop(columns="answer_value").drop_duplicates()
 answers = answers[n_answers == 1]

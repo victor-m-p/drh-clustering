@@ -113,7 +113,7 @@ estimates <- map_dfr(fits, summarise_fit, term = "text", .id = "question")
 write_csv(estimates, "results/texts_estimates.csv")
 
 main_estimates <- read_csv("results/main_estimates.csv", show_col_types = FALSE)
-model_colors_here <- c("main model (groups)" = "#a3a29b", "groups and texts" = model_colors[["+ texts"]])
+model_colors_here <- c("main model (groups)" = grey_mid, "groups and texts" = model_colors[["+ texts"]])
 slopes <- bind_rows(
   main_estimates |> mutate(model = "main model (groups)"),
   estimates |> mutate(model = "groups and texts")
@@ -132,8 +132,8 @@ p_effect <- estimates |>
   filter(parameter == "text") |>
   mutate(question = factor(question, levels = rev(all_questions)), panel = question_panel(question)) |>
   ggplot(aes(mean, question)) +
-  geom_vline(xintercept = 0, colour = "grey60") +
-  geom_vline(xintercept = c(-2, 2), colour = "grey80", linetype = "22") +
+  geom_vline(xintercept = 0, colour = grey_mid) +
+  geom_vline(xintercept = c(-2, 2), colour = grey_light, linetype = "22") +
   geom_pointrange(aes(xmin = lower, xmax = upper), size = 0.15, colour = poll_colors[["texts"]]) +
   facet_grid(panel ~ ., scales = "free_y", space = "free_y") +
   labs(x = "Texts vs. groups (log-odds)", y = NULL) +
@@ -192,7 +192,7 @@ p_region
 A check of the assumption that groups and texts share the trend and differ in level only.
 
 - **Lines:** the typical region (average of the region intercepts and of the slopes), averaged over experts as in
-  `2_main.Rmd`, for groups (grey) and texts (blue), each over the years where these entries have data for the
+  `2_main.Rmd`, for groups (grey) and texts (red), each over the years where these entries have data for the
   question; bands: 95% intervals.
 - **Points:** observed share "Yes" in 500-year bins of start year, all four regions pooled, sized by the number of
   entries.
