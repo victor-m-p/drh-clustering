@@ -174,7 +174,7 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 1335,group,Congregation of the Oratory,1575,1700,1,thomas santa maria
 1341,group,Muslim Students Association of the United States and Canada,1960,2022,1,sherafgan tareen
 1348,group,Disability-focused Christianity for Palestinians,2012,2022,1,kevin vollrath
-1352,group,Śākadvīpīya Brāhmaṇas,2,21,0,martina palladino
+1352,group,Śākadvīpīya Brāhmaṇas,100,2022,0,martina palladino
 1357,group,Encratites,100,400,1,naiara leão
 1367,text,Targums,70,601,1,srecko koralija
 1371,group,Twelver Shi'ism in post-revolutionary Iran,1979,2022,1,hasan doagoo
@@ -190,7 +190,7 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 1508,text,Zaytuna Magazine/ المجلة الزيتونية,1936,1955,1,julian weideman
 1513,text,Imrā’atu-nā fī l-šarīʻa wa-l-muŷtamaʻ / امرأتنا في الشريعة والمجتمع,1927,1930,1,tatiana hernández-justo
 1517,group,Tunisian Women's Associations,1936,1962,1,tatiana hernández-justo
-1522,group,Tijaniyya Tariqa الطريقة التجانية,1781,2022,1,ali makhlabi
+1522,group,Tijaniyya Order/ الطريقة التيجانية,1781,2022,1,ali makhlabi
 1523,text,Tafsīr al-taḥrīr wa al-tanwīr,1936,2022,1,tatiana hernández-justo
 1534,text,Shorter Sukhāvatīvyūha Sūtra,100,2022,0,guanxiong qi
 1535,group,الجمعية الخيرية الإسلامية بمدينة سوق الأربعاء The Islamic Benevolent Society in Souk-el-Arba,1921,1956,1,helmi ghazouani
@@ -207,12 +207,12 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 1582,group,Cult of Bona Dea,-300,500,0,juan dopico
 1584,text,Tafattuq al-aḥkām,1890,1956,1,tatiana hernández-justo
 1588,text,In the Shade of the Qur'an في ظلال القرآن,1951,2023,1,ali makhlabi
-1589,text,Peshitta,2,21,1,srecko koralija
+1589,text,Peshitta,100,2024,1,srecko koralija
 1595,text,The Five Yi Yin Texts,-335,-275,0,boqun zhou
 1607,group,Zaydism and the state in Yemen,897,1700,1,ekaterina pukhovaia
 1618,text,Diya'u al-Ta'aweel fee Ma'ani al-Tanzeel (The Bright interpretation of the meanings of the Qur'an),1766,1828,1,jabir musa
 1628,text,Bad' al-Khalq wa Qasas al-Anbiya' of Kisa'i كتاب بدء الخلق وقصص الأنبياء للكسائي,1100,2023,1,ali makhlabi
-1650,text,"كتاب"" المقدّمة ""لابن  خلدون livre  Mou qaddîma d'Abd Al Rahman Ibn Khaldoun",1332,1406,1,bou ali malika
+1650,text,"كتاب"" المقدّمة ""لابن  خلدون livre  Mou qaddîma d'Abd Al Rahman Ibn Khaldoun",1332,1406,1,malika bou ali
 1652,text,Le Livre de al-'Ibana 'an 'Usul al-Diyana de al-Ash'ari كتاب الإبانة عن أصول الديانة للأشعري,874,936,1,ali makhlabi
 1653,group,Visigothic Homoian Christianity,341,589,1,cédrik michel
 1654,group,Le Parti du Mouvement de La Nahda حزب حركة النهضة,1981,2023,1,ali makhlabi
@@ -226,7 +226,7 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 1701,group,The Premonstratensian Order in the Middle Ages,1120,2023,1,yvonne seale
 1708,group,الإباضية  Al-Ibadia,708,2023,1,ltaief zorgui
 1709,group,Almohads (al-Muwaḥḥidūn),1115,1269,1,daniel watling
-1735,text,كتاب الملل والنحل لعبد الكريم ابو الفتح الشهرستاني,1127,2023,1,bou ali malika
+1735,text,كتاب الملل والنحل لعبد الكريم ابو الفتح الشهرستاني,1127,2023,1,malika bou ali
 1736,text,Ihya'u Sunnah wa Ikhmadul Bid'ah,1754,1817,1,jabir musa
 1737,group,الإمامية Al-Imamia,661,2023,1,ltaief zorgui
 1741,group,Methodism in Zimbabwe or Methodist Church in Zimbabwe,1891,2023,1,peter masvotore
@@ -244,7 +244,7 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 1808,group,'yan Taru (Women Cadre of the Nana Asma'u),1793,1864,1,jabir musa
 1810,text,Shang Oracle Bone Inscriptions,-1200,-1046,0,henry jacobs
 1811,text,كتاب قصيدة المرثية (Kitab Qasidat al-Marsiyyah).,1793,1864,1,bilyaminu muhammad
-1818,text,(Urjuzat al-Wildan) أرجوزة الولدان,1403,1445,1,bilyaminu muhammad
+1818,text,(Urjuzat al-Wildan) أرجوزة الولدان,1150,2023,1,bilyaminu muhammad
 1820,group,"Cherubim and Seraphim Church Unification, Campus Fellowship",1980,2019,1,oluwasegun aluko
 1829,group,Cherubim and Seraphim Unification Church of Nigeria (C&SUCN),1986,2019,1,oluwasegun aluko
 1835,group,"The Cherubim and Seraphim Church of Zion, Ugbonla",1948,2023,1,adegbola tolu adefi
@@ -298,25 +298,24 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 2055,text,An Akkadian Tamitu-Query,-1800,-600,0,alan lenzi
 2059,text,(The Garden of Knowers)بستان العارفين,1804,1903,1,bilyaminu muhammad
 2061,group,OYA RELIGIOUS GROUP IN OYO,1800,1900,0,olusegun oladosu
-2064,text,Sha'rawi interpretation of the Coran تفسير محمّد متولّي الشعراوي,1911,1998,1,barhoumi romdhane
-2069,group,L'ordre Soufi Qasimite Hadfite الطريقة الصوفية القاسميّة الهادفية,1969,2022,1,barhoumi romdhane
+2064,text,Sha'rawi interpretation of the Coran تفسير محمّد متولّي الشعراوي,1911,1998,1,romdhane barhoumi
+2069,group,L'ordre Soufi Qasimite Hadfite الطريقة الصوفية القاسميّة الهادفية,1969,2022,1,romdhane barhoumi
 2070,group,Overcomers Evangelical Mission International (Ori-Oke Asegun),2003,2018,1,oluwasegun aluko
 2071,text,"Songs of the Sage (4Q510, 4Q511)",-30,30,1,joseph angel
-2075,text,Tafsir  Al-Jami' li Ahkam Al Coran par Al-Qurtubi تفسير الجامع لأحكام القرآن للقرطبي,1214,1273,1,bou ali malika
-2078,text,"L'Interprétation du Coran ""Clés de l'Invisible"" تفسير ""مفاتيح الغيب""",1149,1208,1,barhoumi romdhane
+2075,text,Tafsir  Al-Jami' li Ahkam Al Coran par Al-Qurtubi تفسير الجامع لأحكام القرآن للقرطبي,1214,1273,1,malika bou ali
+2078,text,"L'Interprétation du Coran ""Clés de l'Invisible"" تفسير ""مفاتيح الغيب""",1149,1208,1,romdhane barhoumi
 2079,text,(Jewels of meanings and fulfillment of wishes)جواهر المعاني و بلوغ الأماني,1804,1903,1,bilyaminu muhammad
 2080,text,Daily Communal Petitions (Tefillah/Amidah),50,1000,1,ruth langer
 2081,text,Ben Sira 36:1–22,-200,100,1,benjamin wright
 2082,text,(The spears of the Merciful Party on the Throat of the Servants of the Merciful.) رماح حزب الرحيم على نحور حزب الرحيم,1804,1903,1,bilyaminu muhammad
 2083,text,(The spirit of Morality)روح الأدب,1900,1975,1,bilyaminu muhammad
 2084,group,MAITATSINE: NIGERIA'S BLOODY RELIGIOUS TERRORIST MOVEMENT,1980,1985,1,jabir musa
-2087,text,"Al-Tabari’s interpretation of the Qur’an تفسير الطبري""جامع البيان في تأويل آي القرآن """,839,923,1,bou ali malika
-2089,group,L'ordre Soufit karkariya en Tunisie الطريقة الكركرية في تونس,1974,2023,1,barhoumi romdhane
-2092,text,Interpretation of Imam Ibn Arafaتفسير الامام ابن عرفة الورغمّي,1316,1401,1,bou ali malika
+2087,text,"Al-Tabari’s interpretation of the Qur’an تفسير الطبري""جامع البيان في تأويل آي القرآن """,839,923,1,malika bou ali
+2089,group,L'ordre Soufit karkariya en Tunisie الطريقة الكركرية في تونس,1974,2023,1,romdhane barhoumi
+2092,text,Interpretation of Imam Ibn Arafaتفسير الامام ابن عرفة الورغمّي,1316,1401,1,malika bou ali
 2104,group,الطريقة التجانية في تونس ق18-ق19 ATARIKA TJENIA FI TOUNES  XVIII-XIXème siècle,1700,1900,1,ltaief zorgui
 2111,group,Tsinburbura Traditional Religion,700,1463,0,bilyaminu muhammad
-2114,group,Tijaniyyah Sufi Movement in North-Western Nigeria,1837,1990,1,bilyaminu muhammad
-2116,group,Qadiriyyah Movement in the Sokoto Caliphate.,1804,1923,1,bilyaminu muhammad
+2114,group,Tijaniyyah Sufi Movement in North-Western Nigeria,1937,1978,1,bilyaminu muhammad
 2118,text,Samaritan Hymn by Amram Dare,200,1800,1,laura lieber
 2122,group,Jama'at Izalat al-Bid'ah wa Iqamat al-Sunnah (JIBWIS),1978,2008,1,bilyaminu muhammad
 2124,text,إراءة عرائس شموس فلك الحقائق العرفانية بأصابع حق ماهية التربية بالطريقة التجانية,1934,2024,1,ltaief zorgui
@@ -344,7 +343,7 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 2231,text,جواهر المعاني وبلوغ الأماني,1798,2024,1,ltaief zorgui
 2232,group,"Lollards, Lollard, the Lollard movement, Lollardism,  Lollardy, Wycliffites",1350,1500,1,john gallagher
 2233,group,The Way of Former Heaven (Xiantiandao 先天道),1734,2024,0,nikolas broy
-2236,text,الرّسالة المفصّلة لأحوال المتعلّمين وأحكام المعلّمين والمتعلّمين لأبي الحسن  علي القابسي,935,1012,1,bou ali malika
+2236,text,الرّسالة المفصّلة لأحوال المتعلّمين وأحكام المعلّمين والمتعلّمين لأبي الحسن  علي القابسي,935,1012,1,malika bou ali
 2238,group,XX ــــــــ    ـق  XVIII   الطريقة التجانية في الجزائر :ق,1700,2000,1,ltaief zorgui
 2240,group,"Inka and non-Inka groups in Cusco, Peru",900,1532,0,julia earle
 2241,group,The Cult of Cybele and Attis,-750,400,0,juan dopico
@@ -356,10 +355,10 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 2255,group,Dongxiang,1340,2024,1,jonathan ouellet
 2256,group,الطريقة الرحمانية في الجزائر  ق18-ق20,1700,2000,1,ltaief zorgui
 2262,text,Le Commencement et la Fin البداية والنهاية de Ibn Kathir لابن كثير,1301,1373,1,ali makhlabi
-2264,group,Puritans,1560,1720,1,bethany henderson
+2264,group,Puritanism,1560,1720,1,bethany henderson
 2265,text,القرآن الكريم Le Noble Coran,610,2024,1,ali makhlabi
 2271,group,The Gideons International in Ngeria,1964,2024,1,abimbola adesoji
-2272,text,Abou Hamid Al-Ghazali:   Le livre d'Al-Jam Al-Awam sur la science de la théologie الجام العوام عن علم الكلام,1058,1111,1,bou ali malika
+2272,text,Abou Hamid Al-Ghazali:   Le livre d'Al-Jam Al-Awam sur la science de la théologie الجام العوام عن علم الكلام,1058,1111,1,malika bou ali
 2274,group,Ìjọ Àdìmúlà (An Institutionalised Indigenous Religious Movement in Yorubaland,1920,2023,0,ebenezer elesemoyo
 2278,group,الطريقة القادرية البودشيشية في المغرب الأقصى,1700,2024,1,ltaief zorgui
 2279,group,The Ndau people of Chimanimani area in Zimbabwe,1890,2024,0,terence mupangwa
@@ -370,15 +369,15 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 2299,group,الحشاشين  ق11-ق13   =   Assassins   XI-XIII,1100,1300,1,ltaief zorgui
 2308,group,الفتح العربي الإسلامي للأندلس The Arab-Islamic Conquest of the Iberian Peninsula,711,726,1,helmi ghazouani
 2309,group,الدولة الأموية بالأندلس The Umayyad Dynasty in the Iberian Peninsula,756,1031,1,helmi ghazouani
-2312,group,The philosophical system of 'Ubuntu' in Southern Africa,-1800,2024,0,peter masvotore
+2312,group,The philosophical system of 'Ubuntu' in Southern Africa,1800,2024,0,peter masvotore
 2313,group,Dungan people,600,2024,1,jonathan ouellet
-2322,group,الدّولة الأمويّة في المشرق  بين662 م و750م (The Umayyad State in the Mashriq from 662 to 750),661,750,1,bou ali malika
+2322,group,الدّولة الأمويّة في المشرق  بين662 م و750م (The Umayyad State in the Mashriq from 662 to 750),661,750,1,malika bou ali
 2324,group,"Justice and Development Party (PJD), Morocco",1970,2024,1,ian vandermeulen
 2327,group,ỌBÀTÁLA RELIGIOUS GROUP AMONG THE YORUBA OF ILÉ-IFẸ̀,1900,2024,0,ebenezer elesemoyo
 2328,group,Church of Almighty God (Quannengshen jiaohui 全能神教會) / Eastern Lightning (Dongfang shandian 東方閃電),1991,2024,1,nikolas broy
 2329,group,Hòa Hảo,1937,2024,0,nhung lu rots
 2330,group,Evangelical Church Winning All,1893,2024,1,oyeyemi oyekan
-2331,group,الدولة العباسيبّة في المشرق  من 750 م الى 1517 م (The Abbasid State in the Mashriq from 750 to 1517),750,1517,1,bou ali malika
+2331,group,الدولة العباسيبّة في المشرق  من 750 م الى 1517 م (The Abbasid State in the Mashriq from 750 to 1517),750,1517,1,malika bou ali
 2335,group,The Seventh-day Adventist Church in Nigeria,1914,2024,1,olabode omotosho
 2339,group,Yorùbá Traditional Religion,1100,2024,0,oyeyemi oyekan
 2346,group,Igbo Traditional Religion,1800,2024,0,eze ekenedirichukwu
@@ -386,7 +385,7 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 2349,group,Methodism (Wesleyanism),1738,2024,1,bethany henderson
 2350,text,L'ordre de L'Islam de Taqi al-Din al-Nabhani نظام الإسلام لتقي الدين النبهاني,1958,2024,1,ali makhlabi
 2356,text,"Popol Vuh, El libro de la estera, El libro del consejo",1500,1600,0,nelda issa marengo camacho
-2362,group,الدّولة السلجوقيّة(1037 م - 1194م),1037,1194,1,bou ali malika
+2362,group,الدّولة السلجوقيّة(1037 م - 1194م),1037,1194,1,malika bou ali
 2363,group,"L'ordre Soufi Tunisien ""al-Hasaniyya"" الطريقة الحسنية التونسية",1940,2024,1,ali makhlabi
 2365,group,Moriscos,1502,1614,1,bethany henderson
 2366,group,Islam in Hausaland,1500,2024,1,abdul mumin alawiye
@@ -402,11 +401,18 @@ entry_id,poll,entry_name,year_from,year_to,abrahamic,expert
 2445,group,Priesthoods in Ptolemaic Thebes (Luxor),-400,-30,0,lauren dogaer
 2451,group,Ethiopian Orthodox Tewahedo Church,328,2024,1,adegbola tolu adefi
 2464,group,Philippine Catholicism,1898,1946,1,dezarie aragon
-2482,group,Kala-Kato (Qur'anists),1980,2000,1,bilyaminu muhammad
-2483,group,Malanda Ma Croix Koma,1964,1971,1,sandry matondo
+2482,group,Kala-Kato (Qur'anists),1980,2026,1,bilyaminu muhammad
 2488,text,Zhuangzi 莊子,-350,-221,0,davide andrea zappulli
 2490,group,Wu Zetian's State Buddhism,660,705,0,weiyu lin
 2518,group,Mauritius,2019,2025,1,nachita rosun
 2548,group,Turkana religious practices,1800,2025,0,mary ngikadelio longor
 2567,group,Zahiriyyah [in the Iberian Peninsula],900,1400,1,saqib h. khateeb
 2614,group,فيضة (An Overflow of Spiritual Grace),1960,2025,1,bilyaminu muhammad
+2688,group,Anastenaria,1900,2000,1,dimitris xygalatas
+2750,group,Caddo,800,2026,0,ryan hechler
+2858,group,Kingsway International Christian Center,1992,2026,1,peter adelaja oyebanjo
+2893,group,Ifa Religious Group in Ibadan,1992,2026,0,abimbola christianah ayegboyin
+2896,group,Iyamopo Goddess of Igbeti,1800,2026,0,olusegun olawoyin
+2902,group,Agemo Traditional Religious Group,1700,2026,0,peter adelaja oyebanjo
+2905,group,Orisa Popo Religious Group,1601,2025,0,ebenezer elesemoyo
+2906,group,State Shinto,1868,1945,0,kaitlyn ugoretz

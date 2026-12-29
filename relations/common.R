@@ -26,7 +26,7 @@ read_relations_data <- function(polls) {
   list(answers = answers, entries = entries, questions = questions)
 }
 
-# questions in topic order (as in the package profiles, 2_lca_profiles.py)
+# questions in topic order (rows of the package profiles in 1_lca.Rmd and the MIRT loadings)
 topic_order <- c(
   "murder coreligionists", "murder other religions", "murder other polities", "non-lethal fighting",
   "prosocial norm adherence", "lying", "honouring oaths", "property crimes", "economic fairness", "gossiping",

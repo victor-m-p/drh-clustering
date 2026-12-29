@@ -164,30 +164,10 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 182,group,Religious Group (v5),3247,causal efficacy the world,shg,1
 182,group,Religious Group (v5),3283,possesses hunger,shg,0
 182,group,Religious Group (v5),3296,communicates with living,shg,1
-184,group,Religious Group (v5),2861,murder other religions,monitoring,1
-184,group,Religious Group (v5),2883,murder coreligionists,monitoring,1
-184,group,Religious Group (v5),2890,supernatural monitoring present,parent,1
 184,group,Religious Group (v5),2893,supernatural beings present,parent,1
-184,group,Religious Group (v5),2898,ritual observance,monitoring,1
-184,group,Religious Group (v5),2902,non-lethal fighting,monitoring,1
-184,group,Religious Group (v5),2911,lying,monitoring,1
-184,group,Religious Group (v5),2917,laziness,monitoring,1
 184,group,Religious Group (v5),2919,supreme high god present,parent,1
-184,group,Religious Group (v5),2921,property crimes,monitoring,1
-184,group,Religious Group (v5),2923,shirking risk,monitoring,1
-184,group,Religious Group (v5),2928,prosocial norm adherence,monitoring,1
-184,group,Religious Group (v5),2930,performance of rituals,monitoring,1
-184,group,Religious Group (v5),2939,personal hygiene,monitoring,0
 184,group,Religious Group (v5),2941,is anthropomorphic,shg,1
-184,group,Religious Group (v5),2942,gossiping,monitoring,1
-184,group,Religious Group (v5),2962,sorcery,monitoring,1
-184,group,Religious Group (v5),2970,taboos,monitoring,1
-184,group,Religious Group (v5),2972,murder other polities,monitoring,1
-184,group,Religious Group (v5),2974,disrespecting elders,monitoring,1
-184,group,Religious Group (v5),2978,sex,monitoring,1
-184,group,Religious Group (v5),2982,conversion non-religionists,monitoring,1
 184,group,Religious Group (v5),2984,is unquestionably good,shg,1
-184,group,Religious Group (v5),2985,economic fairness,monitoring,1
 184,group,Religious Group (v5),3233,knowledge this world,shg,1
 185,group,Religious Group (v5),2861,murder other religions,monitoring,1
 185,group,Religious Group (v5),2883,murder coreligionists,monitoring,1
@@ -429,6 +409,23 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 209,group,Religious Group (v5),2893,supernatural beings present,parent,1
 209,group,Religious Group (v5),2919,supreme high god present,parent,1
 209,group,Religious Group (v5),2928,prosocial norm adherence,monitoring,1
+210,group,Religious Group (v5),2861,murder other religions,monitoring,1
+210,group,Religious Group (v5),2883,murder coreligionists,monitoring,1
+210,group,Religious Group (v5),2887,honouring oaths,monitoring,1
+210,group,Religious Group (v5),2890,supernatural monitoring present,parent,1
+210,group,Religious Group (v5),2893,supernatural beings present,parent,1
+210,group,Religious Group (v5),2898,ritual observance,monitoring,1
+210,group,Religious Group (v5),2911,lying,monitoring,1
+210,group,Religious Group (v5),2919,supreme high god present,parent,1
+210,group,Religious Group (v5),2921,property crimes,monitoring,1
+210,group,Religious Group (v5),2930,performance of rituals,monitoring,1
+210,group,Religious Group (v5),2939,personal hygiene,monitoring,0
+210,group,Religious Group (v5),2941,is anthropomorphic,shg,1
+210,group,Religious Group (v5),2948,is sky deity,shg,1
+210,group,Religious Group (v5),2970,taboos,monitoring,0
+210,group,Religious Group (v5),2972,murder other polities,monitoring,1
+210,group,Religious Group (v5),2974,disrespecting elders,monitoring,1
+210,group,Religious Group (v5),2982,conversion non-religionists,monitoring,1
 211,group,Religious Group (v5),2861,murder other religions,monitoring,0
 211,group,Religious Group (v5),2883,murder coreligionists,monitoring,1
 211,group,Religious Group (v5),2887,honouring oaths,monitoring,1
@@ -896,35 +893,23 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 337,group,Religious Group (v5),2893,supernatural beings present,parent,1
 338,group,Religious Group (v5),2893,supernatural beings present,parent,1
 338,group,Religious Group (v5),2919,supreme high god present,parent,0
-342,group,Religious Group (v5),2861,murder other religions,monitoring,1
-342,group,Religious Group (v5),2883,murder coreligionists,monitoring,1
-342,group,Religious Group (v5),2887,honouring oaths,monitoring,1
-342,group,Religious Group (v5),2890,supernatural monitoring present,parent,1
-342,group,Religious Group (v5),2893,supernatural beings present,parent,1
-342,group,Religious Group (v5),2898,ritual observance,monitoring,1
-342,group,Religious Group (v5),2911,lying,monitoring,1
-342,group,Religious Group (v5),2919,supreme high god present,parent,1
-342,group,Religious Group (v5),2921,property crimes,monitoring,1
-342,group,Religious Group (v5),2930,performance of rituals,monitoring,1
-342,group,Religious Group (v5),2939,personal hygiene,monitoring,0
-342,group,Religious Group (v5),2941,is anthropomorphic,shg,1
-342,group,Religious Group (v5),2948,is sky deity,shg,1
-342,group,Religious Group (v5),2970,taboos,monitoring,0
-342,group,Religious Group (v5),2972,murder other polities,monitoring,1
-342,group,Religious Group (v5),2974,disrespecting elders,monitoring,1
-342,group,Religious Group (v5),2982,conversion non-religionists,monitoring,1
 354,group,Religious Group (v5),2887,honouring oaths,monitoring,1
 354,group,Religious Group (v5),2890,supernatural monitoring present,parent,1
 354,group,Religious Group (v5),2893,supernatural beings present,parent,1
 354,group,Religious Group (v5),2898,ritual observance,monitoring,1
+354,group,Religious Group (v5),2911,lying,monitoring,1
 354,group,Religious Group (v5),2919,supreme high god present,parent,1
+354,group,Religious Group (v5),2921,property crimes,monitoring,1
 354,group,Religious Group (v5),2928,prosocial norm adherence,monitoring,1
 354,group,Religious Group (v5),2930,performance of rituals,monitoring,1
+354,group,Religious Group (v5),2939,personal hygiene,monitoring,1
 354,group,Religious Group (v5),2941,is anthropomorphic,shg,1
 354,group,Religious Group (v5),2948,is sky deity,shg,1
 354,group,Religious Group (v5),2962,sorcery,monitoring,1
 354,group,Religious Group (v5),2970,taboos,monitoring,1
+354,group,Religious Group (v5),2974,disrespecting elders,monitoring,1
 354,group,Religious Group (v5),2982,conversion non-religionists,monitoring,0
+354,group,Religious Group (v5),2985,economic fairness,monitoring,1
 354,group,Religious Group (v5),3192,positive emotion,shg,1
 354,group,Religious Group (v5),3218,permissible to worship other god?,shg,1
 354,group,Religious Group (v5),3229,negative emotion,shg,1
@@ -9897,8 +9882,6 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 1290,text,Religious Text (v1.0),2982,conversion non-religionists,monitoring,0
 1290,text,Religious Text (v1.0),2985,economic fairness,monitoring,1
 1290,text,Religious Text (v1.0),2939,personal hygiene,monitoring,0
-1291,group,Religious Group (v6),2893,supernatural beings present,parent,1
-1291,group,Religious Group (v6),2919,supreme high god present,parent,1
 1293,group,Religious Group (v6),2893,supernatural beings present,parent,1
 1293,group,Religious Group (v6),2919,supreme high god present,parent,1
 1293,group,Religious Group (v6),2941,is anthropomorphic,shg,0
@@ -18181,7 +18164,7 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 2111,group,Religious Group (v6),2941,is anthropomorphic,shg,0
 2111,group,Religious Group (v6),2948,is sky deity,shg,1
 2111,group,Religious Group (v6),2944,is chthonic,shg,1
-2111,group,Religious Group (v6),2958,is monarch fused,shg,0
+2111,group,Religious Group (v6),2958,is monarch fused,shg,1
 2111,group,Religious Group (v6),3328,is monarch manifestation,shg,0
 2111,group,Religious Group (v6),2910,is kin to elites,shg,0
 2111,group,Religious Group (v6),2899,other elite loyalty,shg,0
@@ -18192,7 +18175,7 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 2111,group,Religious Group (v6),3192,positive emotion,shg,1
 2111,group,Religious Group (v6),3229,negative emotion,shg,0
 2111,group,Religious Group (v6),3283,possesses hunger,shg,0
-2111,group,Religious Group (v6),3218,permissible to worship other god?,shg,1
+2111,group,Religious Group (v6),3218,permissible to worship other god?,shg,0
 2111,group,Religious Group (v6),3296,communicates with living,shg,1
 2111,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
 2111,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
@@ -18270,45 +18253,6 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 2114,group,Religious Group (v6),2982,conversion non-religionists,monitoring,1
 2114,group,Religious Group (v6),2985,economic fairness,monitoring,1
 2114,group,Religious Group (v6),2939,personal hygiene,monitoring,1
-2116,group,Religious Group (v6),2893,supernatural beings present,parent,1
-2116,group,Religious Group (v6),2919,supreme high god present,parent,1
-2116,group,Religious Group (v6),2941,is anthropomorphic,shg,0
-2116,group,Religious Group (v6),2948,is sky deity,shg,1
-2116,group,Religious Group (v6),2944,is chthonic,shg,1
-2116,group,Religious Group (v6),2958,is monarch fused,shg,0
-2116,group,Religious Group (v6),3328,is monarch manifestation,shg,0
-2116,group,Religious Group (v6),2910,is kin to elites,shg,0
-2116,group,Religious Group (v6),2899,other elite loyalty,shg,0
-2116,group,Religious Group (v6),2984,is unquestionably good,shg,1
-2116,group,Religious Group (v6),3233,knowledge this world,shg,1
-2116,group,Religious Group (v6),3247,causal efficacy the world,shg,1
-2116,group,Religious Group (v6),3288,indirect causal efficacy the world,shg,1
-2116,group,Religious Group (v6),3192,positive emotion,shg,0
-2116,group,Religious Group (v6),3229,negative emotion,shg,0
-2116,group,Religious Group (v6),3283,possesses hunger,shg,0
-2116,group,Religious Group (v6),3218,permissible to worship other god?,shg,0
-2116,group,Religious Group (v6),3296,communicates with living,shg,1
-2116,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
-2116,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
-2116,group,Religious Group (v6),2970,taboos,monitoring,1
-2116,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
-2116,group,Religious Group (v6),2861,murder other religions,monitoring,1
-2116,group,Religious Group (v6),2972,murder other polities,monitoring,1
-2116,group,Religious Group (v6),2978,sex,monitoring,1
-2116,group,Religious Group (v6),2911,lying,monitoring,1
-2116,group,Religious Group (v6),2887,honouring oaths,monitoring,1
-2116,group,Religious Group (v6),2917,laziness,monitoring,1
-2116,group,Religious Group (v6),2962,sorcery,monitoring,1
-2116,group,Religious Group (v6),2902,non-lethal fighting,monitoring,1
-2116,group,Religious Group (v6),2923,shirking risk,monitoring,1
-2116,group,Religious Group (v6),2974,disrespecting elders,monitoring,1
-2116,group,Religious Group (v6),2942,gossiping,monitoring,1
-2116,group,Religious Group (v6),2921,property crimes,monitoring,1
-2116,group,Religious Group (v6),2898,ritual observance,monitoring,1
-2116,group,Religious Group (v6),2930,performance of rituals,monitoring,1
-2116,group,Religious Group (v6),2982,conversion non-religionists,monitoring,1
-2116,group,Religious Group (v6),2985,economic fairness,monitoring,1
-2116,group,Religious Group (v6),2939,personal hygiene,monitoring,1
 2118,text,Religious Text (v1.0),2893,supernatural beings present,parent,1
 2118,text,Religious Text (v1.0),2919,supreme high god present,parent,1
 2118,text,Religious Text (v1.0),2941,is anthropomorphic,shg,0
@@ -18709,7 +18653,7 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 2141,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
 2141,group,Religious Group (v6),2861,murder other religions,monitoring,1
 2141,group,Religious Group (v6),2972,murder other polities,monitoring,1
-2141,group,Religious Group (v6),2978,sex,monitoring,0
+2141,group,Religious Group (v6),2978,sex,monitoring,1
 2141,group,Religious Group (v6),2911,lying,monitoring,1
 2141,group,Religious Group (v6),2887,honouring oaths,monitoring,1
 2141,group,Religious Group (v6),2917,laziness,monitoring,1
@@ -22319,8 +22263,8 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 2482,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
 2482,group,Religious Group (v6),2861,murder other religions,monitoring,1
 2482,group,Religious Group (v6),2972,murder other polities,monitoring,1
-2482,group,Religious Group (v6),2978,sex,monitoring,0
-2482,group,Religious Group (v6),2911,lying,monitoring,0
+2482,group,Religious Group (v6),2978,sex,monitoring,1
+2482,group,Religious Group (v6),2911,lying,monitoring,1
 2482,group,Religious Group (v6),2887,honouring oaths,monitoring,1
 2482,group,Religious Group (v6),2917,laziness,monitoring,0
 2482,group,Religious Group (v6),2962,sorcery,monitoring,1
@@ -22334,106 +22278,6 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 2482,group,Religious Group (v6),2982,conversion non-religionists,monitoring,1
 2482,group,Religious Group (v6),2985,economic fairness,monitoring,1
 2482,group,Religious Group (v6),2939,personal hygiene,monitoring,1
-2483,group,Religious Group (v6),2893,supernatural beings present,parent,1
-2483,group,Religious Group (v6),2919,supreme high god present,parent,1
-2483,group,Religious Group (v6),2941,is anthropomorphic,shg,0
-2483,group,Religious Group (v6),2948,is sky deity,shg,0
-2483,group,Religious Group (v6),2944,is chthonic,shg,0
-2483,group,Religious Group (v6),2958,is monarch fused,shg,0
-2483,group,Religious Group (v6),3328,is monarch manifestation,shg,0
-2483,group,Religious Group (v6),2910,is kin to elites,shg,0
-2483,group,Religious Group (v6),2899,other elite loyalty,shg,0
-2483,group,Religious Group (v6),2984,is unquestionably good,shg,1
-2483,group,Religious Group (v6),3233,knowledge this world,shg,1
-2483,group,Religious Group (v6),3247,causal efficacy the world,shg,1
-2483,group,Religious Group (v6),3192,positive emotion,shg,1
-2483,group,Religious Group (v6),3218,permissible to worship other god?,shg,1
-2483,group,Religious Group (v6),3296,communicates with living,shg,1
-2483,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
-2483,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,0
-2483,group,Religious Group (v6),2970,taboos,monitoring,0
-2483,group,Religious Group (v6),2883,murder coreligionists,monitoring,0
-2483,group,Religious Group (v6),2972,murder other polities,monitoring,0
-2483,group,Religious Group (v6),2978,sex,monitoring,0
-2483,group,Religious Group (v6),2911,lying,monitoring,1
-2483,group,Religious Group (v6),2887,honouring oaths,monitoring,0
-2483,group,Religious Group (v6),2917,laziness,monitoring,0
-2483,group,Religious Group (v6),2962,sorcery,monitoring,1
-2483,group,Religious Group (v6),2902,non-lethal fighting,monitoring,0
-2483,group,Religious Group (v6),2923,shirking risk,monitoring,0
-2483,group,Religious Group (v6),2974,disrespecting elders,monitoring,0
-2483,group,Religious Group (v6),2942,gossiping,monitoring,1
-2483,group,Religious Group (v6),2921,property crimes,monitoring,0
-2483,group,Religious Group (v6),2898,ritual observance,monitoring,1
-2483,group,Religious Group (v6),2930,performance of rituals,monitoring,1
-2483,group,Religious Group (v6),2982,conversion non-religionists,monitoring,0
-2483,group,Religious Group (v6),2985,economic fairness,monitoring,0
-2483,group,Religious Group (v6),2939,personal hygiene,monitoring,0
-2484,group,Religious Group (v6),2893,supernatural beings present,parent,1
-2484,group,Religious Group (v6),2919,supreme high god present,parent,1
-2484,group,Religious Group (v6),2941,is anthropomorphic,shg,0
-2484,group,Religious Group (v6),2948,is sky deity,shg,0
-2484,group,Religious Group (v6),2944,is chthonic,shg,0
-2484,group,Religious Group (v6),2958,is monarch fused,shg,0
-2484,group,Religious Group (v6),3328,is monarch manifestation,shg,0
-2484,group,Religious Group (v6),2910,is kin to elites,shg,0
-2484,group,Religious Group (v6),2984,is unquestionably good,shg,1
-2484,group,Religious Group (v6),3233,knowledge this world,shg,1
-2484,group,Religious Group (v6),3192,positive emotion,shg,1
-2484,group,Religious Group (v6),3218,permissible to worship other god?,shg,1
-2484,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
-2484,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,0
-2484,group,Religious Group (v6),2970,taboos,monitoring,0
-2484,group,Religious Group (v6),2883,murder coreligionists,monitoring,0
-2484,group,Religious Group (v6),2861,murder other religions,monitoring,0
-2484,group,Religious Group (v6),2887,honouring oaths,monitoring,0
-2484,group,Religious Group (v6),2917,laziness,monitoring,0
-2484,group,Religious Group (v6),2902,non-lethal fighting,monitoring,0
-2484,group,Religious Group (v6),2923,shirking risk,monitoring,0
-2484,group,Religious Group (v6),2921,property crimes,monitoring,0
-2484,group,Religious Group (v6),2898,ritual observance,monitoring,1
-2484,group,Religious Group (v6),2985,economic fairness,monitoring,0
-2485,group,Religious Group (v6),2893,supernatural beings present,parent,1
-2485,group,Religious Group (v6),2919,supreme high god present,parent,1
-2485,group,Religious Group (v6),2941,is anthropomorphic,shg,0
-2485,group,Religious Group (v6),2948,is sky deity,shg,0
-2485,group,Religious Group (v6),2944,is chthonic,shg,0
-2485,group,Religious Group (v6),2958,is monarch fused,shg,0
-2485,group,Religious Group (v6),3328,is monarch manifestation,shg,0
-2485,group,Religious Group (v6),2910,is kin to elites,shg,0
-2485,group,Religious Group (v6),2899,other elite loyalty,shg,0
-2485,group,Religious Group (v6),2984,is unquestionably good,shg,1
-2485,group,Religious Group (v6),3233,knowledge this world,shg,1
-2485,group,Religious Group (v6),3192,positive emotion,shg,1
-2485,group,Religious Group (v6),3218,permissible to worship other god?,shg,1
-2485,group,Religious Group (v6),3296,communicates with living,shg,1
-2485,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
-2485,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,0
-2485,group,Religious Group (v6),2970,taboos,monitoring,0
-2485,group,Religious Group (v6),2883,murder coreligionists,monitoring,0
-2485,group,Religious Group (v6),2861,murder other religions,monitoring,0
-2485,group,Religious Group (v6),2972,murder other polities,monitoring,0
-2485,group,Religious Group (v6),2978,sex,monitoring,0
-2485,group,Religious Group (v6),2917,laziness,monitoring,0
-2485,group,Religious Group (v6),2902,non-lethal fighting,monitoring,0
-2485,group,Religious Group (v6),2923,shirking risk,monitoring,0
-2485,group,Religious Group (v6),2942,gossiping,monitoring,0
-2485,group,Religious Group (v6),2930,performance of rituals,monitoring,1
-2485,group,Religious Group (v6),2939,personal hygiene,monitoring,0
-2486,group,Religious Group (v6),2893,supernatural beings present,parent,1
-2486,group,Religious Group (v6),2919,supreme high god present,parent,1
-2486,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
-2486,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,0
-2486,group,Religious Group (v6),2970,taboos,monitoring,0
-2486,group,Religious Group (v6),2883,murder coreligionists,monitoring,0
-2486,group,Religious Group (v6),2917,laziness,monitoring,0
-2486,group,Religious Group (v6),2902,non-lethal fighting,monitoring,0
-2486,group,Religious Group (v6),2923,shirking risk,monitoring,0
-2486,group,Religious Group (v6),2942,gossiping,monitoring,0
-2486,group,Religious Group (v6),2898,ritual observance,monitoring,1
-2486,group,Religious Group (v6),2930,performance of rituals,monitoring,1
-2486,group,Religious Group (v6),2985,economic fairness,monitoring,0
-2486,group,Religious Group (v6),2939,personal hygiene,monitoring,0
 2487,group,Religious Group (v6),2893,supernatural beings present,parent,1
 2487,group,Religious Group (v6),2919,supreme high god present,parent,1
 2487,group,Religious Group (v6),2941,is anthropomorphic,shg,0
@@ -22611,6 +22455,7 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 2503,text,Religious Text (v1.0),3218,permissible to worship other god?,shg,1
 2503,text,Religious Text (v1.0),3296,communicates with living,shg,1
 2503,text,Religious Text (v1.0),2890,supernatural monitoring present,parent,0
+2506,group,Religious Group (v6),2893,supernatural beings present,parent,1
 2508,group,Religious Group (v6),2893,supernatural beings present,parent,1
 2509,group,Religious Group (v6),2893,supernatural beings present,parent,1
 2509,group,Religious Group (v6),2919,supreme high god present,parent,1
@@ -22854,6 +22699,8 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 2590,group,Religious Group (v6),2982,conversion non-religionists,monitoring,0
 2590,group,Religious Group (v6),2985,economic fairness,monitoring,0
 2590,group,Religious Group (v6),2939,personal hygiene,monitoring,1
+2591,group,Religious Group (v6),2893,supernatural beings present,parent,0
+2591,group,Religious Group (v6),2890,supernatural monitoring present,parent,0
 2614,group,Religious Group (v6),2893,supernatural beings present,parent,1
 2614,group,Religious Group (v6),2919,supreme high god present,parent,1
 2614,group,Religious Group (v6),2941,is anthropomorphic,shg,0
@@ -22878,7 +22725,7 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 2614,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
 2614,group,Religious Group (v6),2861,murder other religions,monitoring,1
 2614,group,Religious Group (v6),2972,murder other polities,monitoring,1
-2614,group,Religious Group (v6),2978,sex,monitoring,0
+2614,group,Religious Group (v6),2978,sex,monitoring,1
 2614,group,Religious Group (v6),2911,lying,monitoring,1
 2614,group,Religious Group (v6),2887,honouring oaths,monitoring,1
 2614,group,Religious Group (v6),2917,laziness,monitoring,1
@@ -22893,3 +22740,395 @@ entry_id,poll,poll_name,question_id,question_short,family,answer_value
 2614,group,Religious Group (v6),2982,conversion non-religionists,monitoring,1
 2614,group,Religious Group (v6),2985,economic fairness,monitoring,1
 2614,group,Religious Group (v6),2939,personal hygiene,monitoring,1
+2688,group,Religious Group (v6),2893,supernatural beings present,parent,1
+2688,group,Religious Group (v6),2919,supreme high god present,parent,1
+2688,group,Religious Group (v6),2941,is anthropomorphic,shg,1
+2688,group,Religious Group (v6),2948,is sky deity,shg,1
+2688,group,Religious Group (v6),2944,is chthonic,shg,0
+2688,group,Religious Group (v6),2958,is monarch fused,shg,0
+2688,group,Religious Group (v6),3328,is monarch manifestation,shg,0
+2688,group,Religious Group (v6),2910,is kin to elites,shg,0
+2688,group,Religious Group (v6),2899,other elite loyalty,shg,0
+2688,group,Religious Group (v6),2984,is unquestionably good,shg,1
+2688,group,Religious Group (v6),3233,knowledge this world,shg,1
+2688,group,Religious Group (v6),3247,causal efficacy the world,shg,1
+2688,group,Religious Group (v6),3288,indirect causal efficacy the world,shg,1
+2688,group,Religious Group (v6),3192,positive emotion,shg,1
+2688,group,Religious Group (v6),3229,negative emotion,shg,1
+2688,group,Religious Group (v6),3283,possesses hunger,shg,0
+2688,group,Religious Group (v6),3218,permissible to worship other god?,shg,0
+2688,group,Religious Group (v6),3296,communicates with living,shg,1
+2688,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
+2688,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
+2688,group,Religious Group (v6),2970,taboos,monitoring,1
+2688,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
+2688,group,Religious Group (v6),2861,murder other religions,monitoring,1
+2688,group,Religious Group (v6),2972,murder other polities,monitoring,1
+2688,group,Religious Group (v6),2978,sex,monitoring,1
+2688,group,Religious Group (v6),2911,lying,monitoring,1
+2688,group,Religious Group (v6),2887,honouring oaths,monitoring,1
+2688,group,Religious Group (v6),2917,laziness,monitoring,1
+2688,group,Religious Group (v6),2962,sorcery,monitoring,1
+2688,group,Religious Group (v6),2902,non-lethal fighting,monitoring,1
+2688,group,Religious Group (v6),2923,shirking risk,monitoring,1
+2688,group,Religious Group (v6),2974,disrespecting elders,monitoring,1
+2688,group,Religious Group (v6),2942,gossiping,monitoring,1
+2688,group,Religious Group (v6),2921,property crimes,monitoring,1
+2688,group,Religious Group (v6),2898,ritual observance,monitoring,1
+2688,group,Religious Group (v6),2930,performance of rituals,monitoring,1
+2688,group,Religious Group (v6),2982,conversion non-religionists,monitoring,1
+2688,group,Religious Group (v6),2985,economic fairness,monitoring,1
+2688,group,Religious Group (v6),2939,personal hygiene,monitoring,0
+2733,group,Religious Group (v6),2893,supernatural beings present,parent,1
+2733,group,Religious Group (v6),2919,supreme high god present,parent,0
+2733,group,Religious Group (v6),2890,supernatural monitoring present,parent,0
+2748,group,Religious Group (v6),2893,supernatural beings present,parent,1
+2748,group,Religious Group (v6),2919,supreme high god present,parent,0
+2748,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
+2748,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
+2748,group,Religious Group (v6),2970,taboos,monitoring,1
+2748,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
+2748,group,Religious Group (v6),2861,murder other religions,monitoring,1
+2748,group,Religious Group (v6),2972,murder other polities,monitoring,1
+2748,group,Religious Group (v6),2978,sex,monitoring,0
+2748,group,Religious Group (v6),2911,lying,monitoring,1
+2748,group,Religious Group (v6),2887,honouring oaths,monitoring,1
+2748,group,Religious Group (v6),2917,laziness,monitoring,1
+2748,group,Religious Group (v6),2962,sorcery,monitoring,1
+2748,group,Religious Group (v6),2902,non-lethal fighting,monitoring,0
+2748,group,Religious Group (v6),2923,shirking risk,monitoring,1
+2748,group,Religious Group (v6),2974,disrespecting elders,monitoring,1
+2748,group,Religious Group (v6),2942,gossiping,monitoring,1
+2748,group,Religious Group (v6),2921,property crimes,monitoring,1
+2748,group,Religious Group (v6),2898,ritual observance,monitoring,1
+2748,group,Religious Group (v6),2930,performance of rituals,monitoring,1
+2748,group,Religious Group (v6),2982,conversion non-religionists,monitoring,0
+2748,group,Religious Group (v6),2985,economic fairness,monitoring,1
+2748,group,Religious Group (v6),2939,personal hygiene,monitoring,1
+2750,group,Religious Group (v6),2893,supernatural beings present,parent,1
+2750,group,Religious Group (v6),2919,supreme high god present,parent,1
+2750,group,Religious Group (v6),2941,is anthropomorphic,shg,1
+2750,group,Religious Group (v6),2948,is sky deity,shg,1
+2750,group,Religious Group (v6),2944,is chthonic,shg,0
+2750,group,Religious Group (v6),2958,is monarch fused,shg,0
+2750,group,Religious Group (v6),3328,is monarch manifestation,shg,0
+2750,group,Religious Group (v6),2910,is kin to elites,shg,0
+2750,group,Religious Group (v6),2899,other elite loyalty,shg,1
+2750,group,Religious Group (v6),2984,is unquestionably good,shg,1
+2750,group,Religious Group (v6),3247,causal efficacy the world,shg,1
+2750,group,Religious Group (v6),3288,indirect causal efficacy the world,shg,1
+2750,group,Religious Group (v6),3192,positive emotion,shg,1
+2750,group,Religious Group (v6),3229,negative emotion,shg,1
+2750,group,Religious Group (v6),3283,possesses hunger,shg,0
+2750,group,Religious Group (v6),3218,permissible to worship other god?,shg,0
+2750,group,Religious Group (v6),3296,communicates with living,shg,1
+2750,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
+2750,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
+2750,group,Religious Group (v6),2970,taboos,monitoring,1
+2750,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
+2750,group,Religious Group (v6),2861,murder other religions,monitoring,1
+2750,group,Religious Group (v6),2972,murder other polities,monitoring,1
+2750,group,Religious Group (v6),2978,sex,monitoring,0
+2750,group,Religious Group (v6),2911,lying,monitoring,1
+2750,group,Religious Group (v6),2887,honouring oaths,monitoring,1
+2750,group,Religious Group (v6),2917,laziness,monitoring,1
+2750,group,Religious Group (v6),2962,sorcery,monitoring,1
+2750,group,Religious Group (v6),2902,non-lethal fighting,monitoring,1
+2750,group,Religious Group (v6),2923,shirking risk,monitoring,1
+2750,group,Religious Group (v6),2974,disrespecting elders,monitoring,1
+2750,group,Religious Group (v6),2942,gossiping,monitoring,1
+2750,group,Religious Group (v6),2921,property crimes,monitoring,1
+2750,group,Religious Group (v6),2898,ritual observance,monitoring,1
+2750,group,Religious Group (v6),2930,performance of rituals,monitoring,1
+2750,group,Religious Group (v6),2982,conversion non-religionists,monitoring,0
+2750,group,Religious Group (v6),2985,economic fairness,monitoring,0
+2750,group,Religious Group (v6),2939,personal hygiene,monitoring,1
+2858,group,Religious Group (v6),2893,supernatural beings present,parent,1
+2858,group,Religious Group (v6),2919,supreme high god present,parent,1
+2858,group,Religious Group (v6),2948,is sky deity,shg,1
+2858,group,Religious Group (v6),2944,is chthonic,shg,0
+2858,group,Religious Group (v6),2958,is monarch fused,shg,0
+2858,group,Religious Group (v6),2899,other elite loyalty,shg,0
+2858,group,Religious Group (v6),2984,is unquestionably good,shg,1
+2858,group,Religious Group (v6),3233,knowledge this world,shg,1
+2858,group,Religious Group (v6),3247,causal efficacy the world,shg,1
+2858,group,Religious Group (v6),3288,indirect causal efficacy the world,shg,1
+2858,group,Religious Group (v6),3192,positive emotion,shg,1
+2858,group,Religious Group (v6),3283,possesses hunger,shg,0
+2858,group,Religious Group (v6),3218,permissible to worship other god?,shg,0
+2858,group,Religious Group (v6),3296,communicates with living,shg,1
+2858,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
+2858,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
+2858,group,Religious Group (v6),2970,taboos,monitoring,0
+2858,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
+2858,group,Religious Group (v6),2861,murder other religions,monitoring,1
+2858,group,Religious Group (v6),2972,murder other polities,monitoring,1
+2858,group,Religious Group (v6),2978,sex,monitoring,1
+2858,group,Religious Group (v6),2911,lying,monitoring,1
+2858,group,Religious Group (v6),2887,honouring oaths,monitoring,1
+2858,group,Religious Group (v6),2917,laziness,monitoring,1
+2858,group,Religious Group (v6),2962,sorcery,monitoring,1
+2858,group,Religious Group (v6),2902,non-lethal fighting,monitoring,1
+2858,group,Religious Group (v6),2923,shirking risk,monitoring,1
+2858,group,Religious Group (v6),2974,disrespecting elders,monitoring,1
+2858,group,Religious Group (v6),2942,gossiping,monitoring,1
+2858,group,Religious Group (v6),2921,property crimes,monitoring,1
+2858,group,Religious Group (v6),2898,ritual observance,monitoring,1
+2858,group,Religious Group (v6),2930,performance of rituals,monitoring,1
+2858,group,Religious Group (v6),2982,conversion non-religionists,monitoring,1
+2858,group,Religious Group (v6),2985,economic fairness,monitoring,1
+2858,group,Religious Group (v6),2939,personal hygiene,monitoring,1
+2893,group,Religious Group (v6),2893,supernatural beings present,parent,1
+2893,group,Religious Group (v6),2919,supreme high god present,parent,1
+2893,group,Religious Group (v6),2941,is anthropomorphic,shg,0
+2893,group,Religious Group (v6),2948,is sky deity,shg,1
+2893,group,Religious Group (v6),2944,is chthonic,shg,0
+2893,group,Religious Group (v6),2958,is monarch fused,shg,0
+2893,group,Religious Group (v6),3328,is monarch manifestation,shg,0
+2893,group,Religious Group (v6),2910,is kin to elites,shg,0
+2893,group,Religious Group (v6),2899,other elite loyalty,shg,0
+2893,group,Religious Group (v6),2984,is unquestionably good,shg,1
+2893,group,Religious Group (v6),3233,knowledge this world,shg,1
+2893,group,Religious Group (v6),3247,causal efficacy the world,shg,1
+2893,group,Religious Group (v6),3288,indirect causal efficacy the world,shg,1
+2893,group,Religious Group (v6),3192,positive emotion,shg,1
+2893,group,Religious Group (v6),3229,negative emotion,shg,1
+2893,group,Religious Group (v6),3283,possesses hunger,shg,0
+2893,group,Religious Group (v6),3218,permissible to worship other god?,shg,1
+2893,group,Religious Group (v6),3296,communicates with living,shg,1
+2893,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
+2893,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
+2893,group,Religious Group (v6),2970,taboos,monitoring,1
+2893,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
+2893,group,Religious Group (v6),2861,murder other religions,monitoring,1
+2893,group,Religious Group (v6),2972,murder other polities,monitoring,1
+2893,group,Religious Group (v6),2978,sex,monitoring,1
+2893,group,Religious Group (v6),2911,lying,monitoring,1
+2893,group,Religious Group (v6),2887,honouring oaths,monitoring,1
+2893,group,Religious Group (v6),2917,laziness,monitoring,1
+2893,group,Religious Group (v6),2962,sorcery,monitoring,1
+2893,group,Religious Group (v6),2902,non-lethal fighting,monitoring,1
+2893,group,Religious Group (v6),2923,shirking risk,monitoring,1
+2893,group,Religious Group (v6),2974,disrespecting elders,monitoring,1
+2893,group,Religious Group (v6),2942,gossiping,monitoring,1
+2893,group,Religious Group (v6),2921,property crimes,monitoring,1
+2893,group,Religious Group (v6),2898,ritual observance,monitoring,1
+2893,group,Religious Group (v6),2930,performance of rituals,monitoring,1
+2893,group,Religious Group (v6),2982,conversion non-religionists,monitoring,0
+2893,group,Religious Group (v6),2985,economic fairness,monitoring,1
+2893,group,Religious Group (v6),2939,personal hygiene,monitoring,1
+2896,group,Religious Group (v6),2893,supernatural beings present,parent,1
+2896,group,Religious Group (v6),2919,supreme high god present,parent,1
+2896,group,Religious Group (v6),2941,is anthropomorphic,shg,1
+2896,group,Religious Group (v6),2948,is sky deity,shg,0
+2896,group,Religious Group (v6),2944,is chthonic,shg,0
+2896,group,Religious Group (v6),2958,is monarch fused,shg,0
+2896,group,Religious Group (v6),3328,is monarch manifestation,shg,1
+2896,group,Religious Group (v6),2910,is kin to elites,shg,0
+2896,group,Religious Group (v6),2899,other elite loyalty,shg,0
+2896,group,Religious Group (v6),2984,is unquestionably good,shg,1
+2896,group,Religious Group (v6),3233,knowledge this world,shg,1
+2896,group,Religious Group (v6),3247,causal efficacy the world,shg,1
+2896,group,Religious Group (v6),3288,indirect causal efficacy the world,shg,1
+2896,group,Religious Group (v6),3229,negative emotion,shg,0
+2896,group,Religious Group (v6),3283,possesses hunger,shg,0
+2896,group,Religious Group (v6),3218,permissible to worship other god?,shg,1
+2896,group,Religious Group (v6),3296,communicates with living,shg,1
+2896,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
+2896,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
+2896,group,Religious Group (v6),2970,taboos,monitoring,1
+2896,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
+2896,group,Religious Group (v6),2861,murder other religions,monitoring,1
+2896,group,Religious Group (v6),2972,murder other polities,monitoring,1
+2896,group,Religious Group (v6),2978,sex,monitoring,1
+2896,group,Religious Group (v6),2911,lying,monitoring,1
+2896,group,Religious Group (v6),2887,honouring oaths,monitoring,1
+2896,group,Religious Group (v6),2917,laziness,monitoring,1
+2896,group,Religious Group (v6),2962,sorcery,monitoring,1
+2896,group,Religious Group (v6),2902,non-lethal fighting,monitoring,0
+2896,group,Religious Group (v6),2974,disrespecting elders,monitoring,1
+2896,group,Religious Group (v6),2942,gossiping,monitoring,0
+2896,group,Religious Group (v6),2921,property crimes,monitoring,1
+2896,group,Religious Group (v6),2898,ritual observance,monitoring,1
+2896,group,Religious Group (v6),2930,performance of rituals,monitoring,1
+2896,group,Religious Group (v6),2982,conversion non-religionists,monitoring,0
+2896,group,Religious Group (v6),2985,economic fairness,monitoring,1
+2902,group,Religious Group (v6),2893,supernatural beings present,parent,1
+2902,group,Religious Group (v6),2919,supreme high god present,parent,1
+2902,group,Religious Group (v6),2941,is anthropomorphic,shg,0
+2902,group,Religious Group (v6),2948,is sky deity,shg,1
+2902,group,Religious Group (v6),2944,is chthonic,shg,0
+2902,group,Religious Group (v6),2958,is monarch fused,shg,0
+2902,group,Religious Group (v6),3328,is monarch manifestation,shg,1
+2902,group,Religious Group (v6),2910,is kin to elites,shg,0
+2902,group,Religious Group (v6),2899,other elite loyalty,shg,0
+2902,group,Religious Group (v6),2984,is unquestionably good,shg,1
+2902,group,Religious Group (v6),3233,knowledge this world,shg,1
+2902,group,Religious Group (v6),3247,causal efficacy the world,shg,1
+2902,group,Religious Group (v6),3288,indirect causal efficacy the world,shg,1
+2902,group,Religious Group (v6),3192,positive emotion,shg,1
+2902,group,Religious Group (v6),3229,negative emotion,shg,1
+2902,group,Religious Group (v6),3283,possesses hunger,shg,1
+2902,group,Religious Group (v6),3218,permissible to worship other god?,shg,1
+2902,group,Religious Group (v6),3296,communicates with living,shg,1
+2902,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
+2902,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
+2902,group,Religious Group (v6),2970,taboos,monitoring,1
+2902,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
+2902,group,Religious Group (v6),2861,murder other religions,monitoring,1
+2902,group,Religious Group (v6),2972,murder other polities,monitoring,1
+2902,group,Religious Group (v6),2978,sex,monitoring,1
+2902,group,Religious Group (v6),2911,lying,monitoring,1
+2902,group,Religious Group (v6),2887,honouring oaths,monitoring,1
+2902,group,Religious Group (v6),2917,laziness,monitoring,1
+2902,group,Religious Group (v6),2962,sorcery,monitoring,1
+2902,group,Religious Group (v6),2902,non-lethal fighting,monitoring,1
+2902,group,Religious Group (v6),2923,shirking risk,monitoring,1
+2902,group,Religious Group (v6),2974,disrespecting elders,monitoring,1
+2902,group,Religious Group (v6),2942,gossiping,monitoring,1
+2902,group,Religious Group (v6),2921,property crimes,monitoring,1
+2902,group,Religious Group (v6),2898,ritual observance,monitoring,1
+2902,group,Religious Group (v6),2930,performance of rituals,monitoring,1
+2902,group,Religious Group (v6),2982,conversion non-religionists,monitoring,1
+2902,group,Religious Group (v6),2985,economic fairness,monitoring,1
+2902,group,Religious Group (v6),2939,personal hygiene,monitoring,1
+2905,group,Religious Group (v6),2893,supernatural beings present,parent,1
+2905,group,Religious Group (v6),2919,supreme high god present,parent,1
+2905,group,Religious Group (v6),2941,is anthropomorphic,shg,1
+2905,group,Religious Group (v6),2948,is sky deity,shg,1
+2905,group,Religious Group (v6),2944,is chthonic,shg,0
+2905,group,Religious Group (v6),2958,is monarch fused,shg,1
+2905,group,Religious Group (v6),3328,is monarch manifestation,shg,1
+2905,group,Religious Group (v6),2910,is kin to elites,shg,0
+2905,group,Religious Group (v6),2899,other elite loyalty,shg,0
+2905,group,Religious Group (v6),2984,is unquestionably good,shg,1
+2905,group,Religious Group (v6),3233,knowledge this world,shg,1
+2905,group,Religious Group (v6),3247,causal efficacy the world,shg,1
+2905,group,Religious Group (v6),3288,indirect causal efficacy the world,shg,0
+2905,group,Religious Group (v6),3192,positive emotion,shg,1
+2905,group,Religious Group (v6),3229,negative emotion,shg,1
+2905,group,Religious Group (v6),3283,possesses hunger,shg,0
+2905,group,Religious Group (v6),3218,permissible to worship other god?,shg,0
+2905,group,Religious Group (v6),3296,communicates with living,shg,1
+2905,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
+2905,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
+2905,group,Religious Group (v6),2970,taboos,monitoring,1
+2905,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
+2905,group,Religious Group (v6),2861,murder other religions,monitoring,1
+2905,group,Religious Group (v6),2972,murder other polities,monitoring,1
+2905,group,Religious Group (v6),2978,sex,monitoring,1
+2905,group,Religious Group (v6),2911,lying,monitoring,1
+2905,group,Religious Group (v6),2887,honouring oaths,monitoring,1
+2905,group,Religious Group (v6),2917,laziness,monitoring,1
+2905,group,Religious Group (v6),2962,sorcery,monitoring,1
+2905,group,Religious Group (v6),2902,non-lethal fighting,monitoring,1
+2905,group,Religious Group (v6),2923,shirking risk,monitoring,1
+2905,group,Religious Group (v6),2974,disrespecting elders,monitoring,1
+2905,group,Religious Group (v6),2942,gossiping,monitoring,1
+2905,group,Religious Group (v6),2921,property crimes,monitoring,1
+2905,group,Religious Group (v6),2898,ritual observance,monitoring,1
+2905,group,Religious Group (v6),2930,performance of rituals,monitoring,1
+2905,group,Religious Group (v6),2982,conversion non-religionists,monitoring,0
+2905,group,Religious Group (v6),2985,economic fairness,monitoring,1
+2905,group,Religious Group (v6),2939,personal hygiene,monitoring,1
+2906,group,Religious Group (v6),2893,supernatural beings present,parent,1
+2906,group,Religious Group (v6),2919,supreme high god present,parent,1
+2906,group,Religious Group (v6),2941,is anthropomorphic,shg,1
+2906,group,Religious Group (v6),2948,is sky deity,shg,1
+2906,group,Religious Group (v6),2944,is chthonic,shg,0
+2906,group,Religious Group (v6),2958,is monarch fused,shg,0
+2906,group,Religious Group (v6),3328,is monarch manifestation,shg,0
+2906,group,Religious Group (v6),2910,is kin to elites,shg,1
+2906,group,Religious Group (v6),2899,other elite loyalty,shg,0
+2906,group,Religious Group (v6),2984,is unquestionably good,shg,1
+2906,group,Religious Group (v6),3233,knowledge this world,shg,1
+2906,group,Religious Group (v6),3247,causal efficacy the world,shg,1
+2906,group,Religious Group (v6),3288,indirect causal efficacy the world,shg,1
+2906,group,Religious Group (v6),3192,positive emotion,shg,1
+2906,group,Religious Group (v6),3229,negative emotion,shg,1
+2906,group,Religious Group (v6),3283,possesses hunger,shg,1
+2906,group,Religious Group (v6),3218,permissible to worship other god?,shg,1
+2906,group,Religious Group (v6),3296,communicates with living,shg,1
+2906,group,Religious Group (v6),2890,supernatural monitoring present,parent,1
+2906,group,Religious Group (v6),2928,prosocial norm adherence,monitoring,1
+2906,group,Religious Group (v6),2970,taboos,monitoring,1
+2906,group,Religious Group (v6),2883,murder coreligionists,monitoring,1
+2906,group,Religious Group (v6),2861,murder other religions,monitoring,1
+2906,group,Religious Group (v6),2972,murder other polities,monitoring,0
+2906,group,Religious Group (v6),2978,sex,monitoring,0
+2906,group,Religious Group (v6),2911,lying,monitoring,1
+2906,group,Religious Group (v6),2887,honouring oaths,monitoring,1
+2906,group,Religious Group (v6),2917,laziness,monitoring,0
+2906,group,Religious Group (v6),2962,sorcery,monitoring,0
+2906,group,Religious Group (v6),2902,non-lethal fighting,monitoring,0
+2906,group,Religious Group (v6),2923,shirking risk,monitoring,0
+2906,group,Religious Group (v6),2974,disrespecting elders,monitoring,1
+2906,group,Religious Group (v6),2942,gossiping,monitoring,0
+2906,group,Religious Group (v6),2921,property crimes,monitoring,1
+2906,group,Religious Group (v6),2898,ritual observance,monitoring,1
+2906,group,Religious Group (v6),2930,performance of rituals,monitoring,1
+2906,group,Religious Group (v6),2982,conversion non-religionists,monitoring,1
+2906,group,Religious Group (v6),2985,economic fairness,monitoring,0
+2906,group,Religious Group (v6),2939,personal hygiene,monitoring,0
+2907,text,Religious Text (v1.0),2893,supernatural beings present,parent,1
+2907,text,Religious Text (v1.0),2919,supreme high god present,parent,0
+2907,text,Religious Text (v1.0),2890,supernatural monitoring present,parent,1
+2907,text,Religious Text (v1.0),2928,prosocial norm adherence,monitoring,0
+2907,text,Religious Text (v1.0),2970,taboos,monitoring,1
+2907,text,Religious Text (v1.0),2883,murder coreligionists,monitoring,0
+2907,text,Religious Text (v1.0),2861,murder other religions,monitoring,0
+2907,text,Religious Text (v1.0),2972,murder other polities,monitoring,0
+2907,text,Religious Text (v1.0),2978,sex,monitoring,1
+2907,text,Religious Text (v1.0),2911,lying,monitoring,0
+2907,text,Religious Text (v1.0),2887,honouring oaths,monitoring,0
+2907,text,Religious Text (v1.0),2917,laziness,monitoring,0
+2907,text,Religious Text (v1.0),2962,sorcery,monitoring,0
+2907,text,Religious Text (v1.0),2902,non-lethal fighting,monitoring,0
+2907,text,Religious Text (v1.0),2923,shirking risk,monitoring,0
+2907,text,Religious Text (v1.0),2974,disrespecting elders,monitoring,0
+2907,text,Religious Text (v1.0),2942,gossiping,monitoring,0
+2907,text,Religious Text (v1.0),2921,property crimes,monitoring,0
+2907,text,Religious Text (v1.0),2898,ritual observance,monitoring,1
+2907,text,Religious Text (v1.0),2930,performance of rituals,monitoring,1
+2907,text,Religious Text (v1.0),2982,conversion non-religionists,monitoring,0
+2907,text,Religious Text (v1.0),2985,economic fairness,monitoring,0
+2907,text,Religious Text (v1.0),2939,personal hygiene,monitoring,1
+2935,text,Religious Text (v1.0),2893,supernatural beings present,parent,1
+2935,text,Religious Text (v1.0),2919,supreme high god present,parent,1
+2935,text,Religious Text (v1.0),2941,is anthropomorphic,shg,1
+2935,text,Religious Text (v1.0),2948,is sky deity,shg,1
+2935,text,Religious Text (v1.0),2944,is chthonic,shg,0
+2935,text,Religious Text (v1.0),2958,is monarch fused,shg,0
+2935,text,Religious Text (v1.0),3328,is monarch manifestation,shg,0
+2935,text,Religious Text (v1.0),2910,is kin to elites,shg,0
+2935,text,Religious Text (v1.0),2899,other elite loyalty,shg,1
+2935,text,Religious Text (v1.0),3247,causal efficacy the world,shg,1
+2935,text,Religious Text (v1.0),3192,positive emotion,shg,1
+2935,text,Religious Text (v1.0),3229,negative emotion,shg,1
+2935,text,Religious Text (v1.0),3283,possesses hunger,shg,0
+2935,text,Religious Text (v1.0),3218,permissible to worship other god?,shg,1
+2935,text,Religious Text (v1.0),3296,communicates with living,shg,1
+2935,text,Religious Text (v1.0),2890,supernatural monitoring present,parent,0
+2954,text,Religious Text (v1.0),2893,supernatural beings present,parent,1
+2954,text,Religious Text (v1.0),2919,supreme high god present,parent,0
+2954,text,Religious Text (v1.0),2890,supernatural monitoring present,parent,1
+2954,text,Religious Text (v1.0),2928,prosocial norm adherence,monitoring,1
+2954,text,Religious Text (v1.0),2970,taboos,monitoring,1
+2954,text,Religious Text (v1.0),2883,murder coreligionists,monitoring,1
+2954,text,Religious Text (v1.0),2861,murder other religions,monitoring,1
+2954,text,Religious Text (v1.0),2972,murder other polities,monitoring,1
+2954,text,Religious Text (v1.0),2978,sex,monitoring,1
+2954,text,Religious Text (v1.0),2911,lying,monitoring,1
+2954,text,Religious Text (v1.0),2887,honouring oaths,monitoring,1
+2954,text,Religious Text (v1.0),2917,laziness,monitoring,0
+2954,text,Religious Text (v1.0),2962,sorcery,monitoring,0
+2954,text,Religious Text (v1.0),2902,non-lethal fighting,monitoring,0
+2954,text,Religious Text (v1.0),2923,shirking risk,monitoring,0
+2954,text,Religious Text (v1.0),2974,disrespecting elders,monitoring,1
+2954,text,Religious Text (v1.0),2942,gossiping,monitoring,0
+2954,text,Religious Text (v1.0),2921,property crimes,monitoring,1
+2954,text,Religious Text (v1.0),2898,ritual observance,monitoring,1
+2954,text,Religious Text (v1.0),2930,performance of rituals,monitoring,1
+2954,text,Religious Text (v1.0),2982,conversion non-religionists,monitoring,0
+2954,text,Religious Text (v1.0),2985,economic fairness,monitoring,0
+2954,text,Religious Text (v1.0),2939,personal hygiene,monitoring,1

@@ -15,46 +15,46 @@ Abrahamic,before 0,positive emotion,5,1
 Abrahamic,before 0,negative emotion,5,1
 Abrahamic,before 0,"good and exclusive god, broad monitoring",5,0.8
 Abrahamic,before 0,"the same, and no emotions",5,0
-other,before 0,share of monitoring questions Yes,32,0.636763252871999
-other,before 0,unquestionably good,31,0.45161290322580644
-other,before 0,human-like,32,0.90625
-other,before 0,positive emotion,32,0.9375
-other,before 0,negative emotion,32,0.90625
-other,before 0,"good and exclusive god, broad monitoring",32,0.03125
-other,before 0,"the same, and no emotions",32,0
-other,600-1199,share of monitoring questions Yes,14,0.7301295518207283
-other,600-1199,unquestionably good,14,0.8571428571428571
-other,600-1199,other gods permitted,14,0.8571428571428571
-other,600-1199,human-like,14,0.8571428571428572
-other,600-1199,positive emotion,14,0.8571428571428571
-other,600-1199,negative emotion,14,0.42857142857142855
-other,600-1199,"good and exclusive god, broad monitoring",14,0.07142857142857144
-other,600-1199,"the same, and no emotions",14,0
-other,before 0,other gods permitted,31,0.9354838709677419
-Abrahamic,1800+,share of monitoring questions Yes,107,0.9176389411314616
+other,before 0,share of monitoring questions Yes,31,0.6250459384485151
+other,before 0,unquestionably good,30,0.43333333333333335
+other,before 0,human-like,31,0.9354838709677419
+other,before 0,positive emotion,31,0.9354838709677419
+other,before 0,negative emotion,31,0.9032258064516129
+other,before 0,"good and exclusive god, broad monitoring",31,0
+other,before 0,"the same, and no emotions",31,0
+other,600-1199,share of monitoring questions Yes,15,0.7381209150326797
+other,600-1199,unquestionably good,15,0.8666666666666667
+other,600-1199,other gods permitted,15,0.7333333333333333
+other,600-1199,human-like,15,0.8666666666666667
+other,600-1199,positive emotion,15,0.8666666666666667
+other,600-1199,negative emotion,15,0.4666666666666667
+other,600-1199,"good and exclusive god, broad monitoring",15,0.06666666666666668
+other,600-1199,"the same, and no emotions",15,0
+other,before 0,other gods permitted,30,0.9666666666666667
+Abrahamic,1800+,share of monitoring questions Yes,107,0.9254598953862575
 Abrahamic,1800+,unquestionably good,105,1
-Abrahamic,1800+,other gods permitted,106,0.06603773584905659
-Abrahamic,1800+,human-like,107,0.5514018691588785
-Abrahamic,1800+,positive emotion,102,0.8431372549019608
-Abrahamic,1800+,negative emotion,100,0.7600000000000001
-Abrahamic,1800+,"good and exclusive god, broad monitoring",105,0.7238095238095237
+Abrahamic,1800+,other gods permitted,106,0.05660377358490567
+Abrahamic,1800+,human-like,106,0.5660377358490566
+Abrahamic,1800+,positive emotion,102,0.8529411764705883
+Abrahamic,1800+,negative emotion,100,0.7700000000000001
+Abrahamic,1800+,"good and exclusive god, broad monitoring",105,0.7428571428571429
 Abrahamic,1800+,"the same, and no emotions",104,0.125
-other,1200-1799,share of monitoring questions Yes,16,0.7941737533407425
-other,1200-1799,unquestionably good,16,0.6875
-other,1200-1799,other gods permitted,16,0.9375
-other,1200-1799,human-like,16,0.5625
-other,1200-1799,positive emotion,16,0.75
-other,1200-1799,negative emotion,15,0.4666666666666667
-other,1200-1799,"good and exclusive god, broad monitoring",16,0.0625
-other,1200-1799,"the same, and no emotions",16,0.0625
-other,1800+,share of monitoring questions Yes,24,0.8699955567022131
-other,1800+,unquestionably good,24,0.9583333333333334
-other,1800+,other gods permitted,24,0.9166666666666666
-other,1800+,human-like,24,0.75
-other,1800+,positive emotion,24,0.9583333333333334
-other,1800+,negative emotion,23,0.782608695652174
-other,1800+,"good and exclusive god, broad monitoring",24,0
-other,1800+,"the same, and no emotions",24,0
+other,1200-1799,share of monitoring questions Yes,18,0.8142655585251044
+other,1200-1799,unquestionably good,18,0.7222222222222222
+other,1200-1799,other gods permitted,18,0.8888888888888888
+other,1200-1799,human-like,18,0.5555555555555556
+other,1200-1799,positive emotion,18,0.7777777777777778
+other,1200-1799,negative emotion,17,0.5294117647058824
+other,1200-1799,"good and exclusive god, broad monitoring",18,0.11111111111111106
+other,1200-1799,"the same, and no emotions",18,0.05555555555555554
+other,1800+,share of monitoring questions Yes,28,0.8647580962209445
+other,1800+,unquestionably good,28,0.9642857142857143
+other,1800+,other gods permitted,28,0.8928571428571429
+other,1800+,human-like,28,0.7142857142857143
+other,1800+,positive emotion,27,0.9629629629629629
+other,1800+,negative emotion,27,0.7777777777777778
+other,1800+,"good and exclusive god, broad monitoring",28,0.03571428571428572
+other,1800+,"the same, and no emotions",28,0
 Abrahamic,600-1199,share of monitoring questions Yes,33,0.929665071770335
 Abrahamic,600-1199,unquestionably good,33,1
 Abrahamic,600-1199,other gods permitted,32,0.21875

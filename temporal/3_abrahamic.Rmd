@@ -79,7 +79,9 @@ answers |>
 # Model and fit
 
 ```{r fit, message = FALSE, results = "hide"}
-formula <- answer_value ~ 0 + region + region:time + abrahamic + (1 | expert)
+# region shares as in 2_main.Rmd
+formula <- answer_value ~ 0 + regionSouthwestAsia + regionEurope + regionAfrica + regionEastAsia +
+  (regionSouthwestAsia + regionEurope + regionAfrica + regionEastAsia):time + abrahamic + (1 | expert)
 
 priors <- c(
   prior(normal(0, 1.5), class = b, coef = regionSouthwestAsia),
@@ -156,7 +158,7 @@ ggsave("fig/abrahamic/slopes_average.jpg", p_average, width = 8, height = 11, dp
 p_average
 ```
 
-Per question: mean [95% interval] and P(> 0) of the average slope in both models, the change in its mean, the
+Per question: mean [95% interval] and PP of the average slope in both models, the change in its mean, the
 Abrahamic coefficient, and the expert SD (posterior mean) in both models. The Abrahamic term may take over part of the
 differences between experts, since most experts code only Abrahamic or only other groups.
 
@@ -167,16 +169,16 @@ here <- estimates |> filter(region == "average" | parameter %in% c("expert SD", 
 
 tibble(question = all_questions) |>
   left_join(main |> filter(parameter == "slope") |>
-              transmute(question, slope_main = interval(mean, lower, upper), p_main = round(p_positive, 3),
+              transmute(question, slope_main = interval(mean, lower, upper), pp_main = round(pp, 2),
                         mean_main = mean), by = "question") |>
   left_join(here |> filter(parameter == "slope") |>
-              transmute(question, slope_abrahamic = interval(mean, lower, upper), p_abrahamic = round(p_positive, 3),
+              transmute(question, slope_abrahamic = interval(mean, lower, upper), pp_abrahamic = round(pp, 2),
                         mean_abrahamic = mean), by = "question") |>
   left_join(here |> filter(parameter == "abrahamic") |>
               transmute(question, abrahamic_effect = interval(mean, lower, upper)), by = "question") |>
   left_join(main |> filter(parameter == "expert SD") |> transmute(question, sd_main = round(mean, 2)), by = "question") |>
   left_join(here |> filter(parameter == "expert SD") |> transmute(question, sd_abrahamic = round(mean, 2)), by = "question") |>
-  mutate(change = round(mean_abrahamic - mean_main, 2), .after = p_abrahamic) |>
+  mutate(change = round(mean_abrahamic - mean_main, 2), .after = pp_abrahamic) |>
   select(-mean_main, -mean_abrahamic) |>
   print(n = Inf, width = Inf)
 ```

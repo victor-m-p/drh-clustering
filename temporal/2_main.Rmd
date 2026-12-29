@@ -6,8 +6,8 @@ output:
     toc_float: true
 ---
 
-Religious groups in Southwest Asia, Europe, Africa and East Asia, with a start year from 3000 BCE to 1500 CE, without
-eHRAF and Pulotu entries. One model per question (34 questions):
+Religious groups with more than half of their land in Southwest Asia, Europe, Africa and East Asia, with a start year
+from 3000 BCE to 1500 CE, without eHRAF and Pulotu entries. One model per question (34 questions):
 
 ```
 answer_value ~ 0 + region + region:time + (1 | expert)
@@ -16,6 +16,10 @@ answer_value ~ 0 + region + region:time + (1 | expert)
 - **Region intercepts and slopes** (fixed effects): each region has its own level and its own trend. `time` is the
   start year in thousands of years, so a slope is the change in log-odds per 1,000 years and an intercept is the
   log-odds at 0 CE.
+- **Region shares**: `region` is not a single label but the entry's shares of land in the four regions, rescaled to
+  sum to 1 (`preprocessing/5_regression_data.py`; in the formula below, one column per region). An entry split 60/40
+  between two regions gets 60% of one region's intercept and slope and 40% of the other's; an entry wholly in one
+  region (most of them) is coded as with a region factor. Counts and figures by region use the largest of the four.
 - **Expert intercept** `(1 | expert)`: entries by the same expert are not treated as independent. The region
   coefficients then describe a typical expert.
 - **Grouped questions**: two sets of child questions are modelled as one question each
@@ -90,7 +94,9 @@ Priors (on the log-odds scale):
 - expert SD half-normal(0, 1).
 
 ```{r fit, message = FALSE, results = "hide"}
-formula <- answer_value ~ 0 + region + region:time + (1 | expert)
+# the region shares (see the top), named as brms names a region factor's coefficients: regionSouthwestAsia, ...
+formula <- answer_value ~ 0 + regionSouthwestAsia + regionEurope + regionAfrica + regionEastAsia +
+  (regionSouthwestAsia + regionEurope + regionAfrica + regionEastAsia):time + (1 | expert)
 
 priors <- c(
   prior(normal(0, 1.5), class = b, coef = regionSouthwestAsia),
@@ -106,6 +112,7 @@ fits <- map(set_names(all_questions), function(q) {
   fit_question(formula, priors, data = filter(answers, question == q), file = paste0("fits/main/", q))
 })
 ```
+
 
 # Diagnostics
 
@@ -127,16 +134,18 @@ diagnostics |> filter(max_rhat > 1.01 | min_ess_bulk < 400 | min_ess_tail < 400 
 # Estimates
 
 The region slopes, their average (the trend of a typical region), and the expert SD, with posterior mean, 95%
-interval and the probability that the value is positive (`p_positive`).
+interval and PP, the posterior probability that the value has the sign of its mean (credible: PP > 0.975, the same
+as the 95% interval excluding 0).
 
 ```{r estimates}
 estimates <- map_dfr(fits, summarise_fit, .id = "question")
 write_csv(estimates, "results/main_estimates.csv")
 ```
 
+
 ## Slopes table
 
-Mean [95% interval] of the average slope and of each region's slope, P(average slope > 0), and the expert SD.
+Mean [95% interval] of the average slope and of each region's slope, PP of the average slope, and the expert SD.
 
 ```{r slopes_table}
 interval <- function(mean, lower, upper) sprintf("%.2f [%.2f, %.2f]", mean, lower, upper)
@@ -149,7 +158,7 @@ slopes_table <- estimates |>
 
 p_average <- estimates |>
   filter(parameter == "slope", region == "average") |>
-  select(question, p_positive)
+  transmute(question, pp = round(pp, 2))
 
 expert_sd <- estimates |>
   filter(parameter == "expert SD") |>
@@ -158,7 +167,7 @@ expert_sd <- estimates |>
 slopes_table |>
   left_join(p_average, by = "question") |>
   left_join(expert_sd, by = "question") |>
-  relocate(p_positive, .after = average) |>
+  relocate(pp, .after = average) |>
   print(n = Inf, width = Inf)
 ```
 
@@ -212,6 +221,36 @@ ggsave("fig/main/slopes.jpg", p_slopes, width = 7.5, height = 10.5, dpi = 300)
 p_slopes
 ```
 
+## Slopes per region, side by side
+
+The same estimates with one column per estimate: the average (black) first, then each region.
+
+```{r slopes_columns, fig.width = 7.5, fig.height = 9}
+columns <- c(average = "average of\nregions", setNames(regions, regions))  # region -> column title
+slopes_columns <- slopes |> mutate(column = factor(columns[as.character(region)], levels = columns))
+
+p_columns <- ggplot(slopes_columns, aes(mean, question, colour = region)) +
+  geom_blank() +  # sets up the question axis before the bands are drawn
+  geom_rect(data = bands, aes(xmin = -Inf, xmax = Inf, ymin = position - 0.5, ymax = position + 0.5),
+            inherit.aes = FALSE, fill = grey_band) +
+  geom_vline(xintercept = 0, colour = grey_mid, linewidth = 0.4) +
+  geom_linerange(aes(xmin = lower, xmax = upper, alpha = sure), linewidth = 0.6) +
+  geom_point(aes(fill = if_else(sure, region, NA), alpha = sure), shape = 21, stroke = 0.6, size = 1.7) +
+  facet_grid(panel ~ column, scales = "free_y", space = "free_y") +
+  scale_colour_manual(values = slope_colors, guide = "none") +
+  scale_fill_manual(values = slope_colors, na.value = "white", guide = "none") +
+  scale_alpha_manual(values = c(`TRUE` = 1, `FALSE` = 0.4), guide = "none") +
+  scale_x_continuous(breaks = seq(-2, 2, 2)) +
+  labs(x = "Time slope (log-odds per 1,000 years)", y = NULL) +
+  theme_bw(base_size = 10) +
+  theme(axis.text.y = element_text(size = 9, colour = ink), axis.text.x = element_text(size = 8),
+        panel.grid.major.y = element_blank(), panel.grid.minor = element_blank(),
+        strip.text.x = element_text(size = 9), strip.text.y = element_text(angle = 0, size = 9),
+        panel.spacing.x = unit(5, "pt"), panel.spacing.y = unit(4, "pt"))
+ggsave("fig/main/slopes_columns.jpg", p_columns, width = 7.5, height = 9, dpi = 300)
+p_columns
+```
+
 ## Expert SD
 
 Posterior mean and 95% interval per question. Dashed: median and 97.5% quantile of the half-normal(0, 1) prior; a
@@ -240,9 +279,10 @@ the observed shares.
 - **Typical region** (black line, grey band: 95% interval): the average of the four region intercepts and of the four
   slopes, per posterior draw.
 - **Regions** (coloured lines): posterior mean per region, drawn over the region's data for the question (first to
-  last start year); dashed where fewer than 10 of the region's entries start within 250 years.
-- **Points**: observed share "Yes" per region in 500-year bins of start year, sized by the number of entries
-  (shifted slightly so the regions do not overlap). White points: all four regions pooled.
+  last start year); dashed where fewer than 5 of the region's entries start within 250 years on either side (a
+  500-year window).
+- **Points**: observed share "Yes" of all four regions pooled, in 500-year bins of start year, sized by the number of
+  entries. (The shares per region are in `results/main_binned.csv` but not drawn: too noisy.)
 
 ```{r curves}
 typical_curves <- imap_dfr(fits, function(fit, q) {
@@ -297,15 +337,12 @@ curves_plot <- function(questions) {
   keep <- function(x) filter(x, question %in% questions) |> mutate(question = factor(question, levels = questions))
   typical <- keep(curves) |> filter(line == "typical region")
   lines <- keep(curves) |> filter(line != "typical region") |>
-    mutate(solid = if_else(entries_nearby >= 10, mean, NA))  # the solid part of each line
-  shift <- setNames(c(-75, -25, 25, 75), regions)  # so the regions' points do not overlap
-  points <- keep(binned) |> filter(!is.na(region)) |> mutate(year = year + shift[as.character(region)])
+    mutate(solid = if_else(entries_nearby >= 5, mean, NA))  # the solid part of each line
   pooled <- keep(binned) |> filter(is.na(region))
 
   ggplot(mapping = aes(year)) +
     geom_hline(yintercept = c(0, 1), colour = grey_light, linewidth = 0.25) +
     geom_ribbon(data = typical, aes(ymin = lower, ymax = upper), fill = grey_mid, alpha = 0.3) +
-    geom_point(data = points, aes(y = share, colour = region, size = n), alpha = 0.65) +
     geom_line(data = lines, aes(y = mean, colour = line), linewidth = 0.3, linetype = "22") +
     geom_line(data = lines, aes(y = solid, colour = line), linewidth = 0.5, na.rm = TRUE) +
     geom_line(data = typical, aes(y = mean, colour = line), linewidth = 0.8) +

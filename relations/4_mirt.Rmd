@@ -1,5 +1,5 @@
 ---
-title: "MIRT: 1, 2 and 3 dimensions"
+title: "MIRT: 1 to 5 dimensions"
 output:
   html_document:
     toc: true
@@ -23,8 +23,11 @@ make each question load mainly on one dimension.
 **Checks.** The 2D and 3D fits are repeated with (1) a tighter and a looser prior, (2) the near-constant questions left
 out, (3) random starting values.
 
+**Number of dimensions.** 1 to 5 dimensions are fitted and compared by BIC; the dimensions are described up to 3D (the best
+BIC). From 4 dimensions on, the fits use quasi-Monte Carlo integration instead of a grid (`fit_mirt()`).
+
 Run from inside `relations/`, after `1_lca.Rmd`. Fits are saved in `fits/mirt/` and refitted when the input changes (3D
-takes 1 to 2 minutes each).
+takes 1 to 2 minutes each, 4D and 5D several minutes).
 
 ```{r setup, message = FALSE}
 source("common.R")  # data, question order, package colours, fit cache (loads tidyverse)
@@ -66,7 +69,8 @@ near_constant
 # Fits
 
 ```{r fit-functions}
-# 2PL with D exploratory dimensions and a normal(0, sd) prior on every slope
+# 2PL with D exploratory dimensions and a normal(0, sd) prior on every slope. Up to 3 dimensions the integral over the
+# latent space is a grid; from 4 on a grid fine enough has too many points, so quasi-Monte Carlo (5000 points)
 fit_mirt <- function(x, D, sd = prior_sd, random_start = FALSE, seed = 1) {
   pars <- mirt(x, D, itemtype = "2PL", pars = "values")
   slope <- grepl("^a[0-9]", pars$name) & pars$est
@@ -77,7 +81,24 @@ fit_mirt <- function(x, D, sd = prior_sd, random_start = FALSE, seed = 1) {
     set.seed(seed)
     pars$value[slope] <- rnorm(sum(slope), 0, 1)
   }
-  mirt(x, D, itemtype = "2PL", pars = pars, quadpts = c(61, 31, 15)[D], verbose = FALSE, technical = list(NCYCLES = 5000))
+  if (D <= 3) {
+    return(mirt(x, D, itemtype = "2PL", pars = pars, quadpts = c(61, 31, 15)[D], verbose = FALSE,
+                technical = list(NCYCLES = 5000)))
+  }
+  set.seed(seed)
+  mirt(x, D, itemtype = "2PL", pars = pars, method = "QMCEM", quadpts = 5000, verbose = FALSE,
+       technical = list(NCYCLES = 5000))
+}
+
+# log-likelihood of a fit; from 4 dimensions on recomputed with 15000 quasi-Monte Carlo points (parameters fixed), as
+# the 5000 used in fitting are less precise (the 3D grid is precise: checked against 15000 points, within 1)
+log_lik <- function(f) {
+  D <- extract.mirt(f, "nfact")
+  if (D <= 3) return(extract.mirt(f, "logLik"))
+  values <- mod2values(f)
+  values$est <- FALSE
+  set.seed(1)
+  extract.mirt(mirt(x, D, itemtype = "2PL", pars = values, method = "QMCEM", quadpts = 15000, verbose = FALSE), "logLik")
 }
 
 
@@ -88,19 +109,20 @@ max_slope <- function(f) {
 ```
 
 ```{r fit}
-fits <- map(1:3, \(D) cached(fit_dir, paste0("main_", D, "D"), fit_mirt(x, D))) |> set_names(paste0(1:3, "D"))
+fits <- map(1:5, \(D) cached(fit_dir, paste0("main_", D, "D"), fit_mirt(x, D))) |> set_names(paste0(1:5, "D"))
 ```
 
 Fit, next to the latent class model with about the same number of parameters (same data, so the log-likelihoods are
-comparable; the latent class model is maximum likelihood, the MIRT fits are held back by the prior):
+comparable; the latent class model is maximum likelihood, the MIRT fits are held back by the prior). The dimensions are
+only described up to 3D below (the best BIC).
 
 ```{r fit-table}
 lca <- read_csv("data/lca/selection.csv", show_col_types = FALSE)
 bind_rows(
   imap(fits, \(f, m) tibble(model = paste("MIRT", m), parameters = extract.mirt(f, "nest"),
-                            logLik = extract.mirt(f, "logLik"), converged = extract.mirt(f, "converged"),
+                            logLik = log_lik(f), converged = extract.mirt(f, "converged"),
                             max_slope = max_slope(f))) |> list_rbind(),
-  lca |> filter(c %in% 2:4) |> transmute(model = paste("LCA,", c, "packages"), parameters = k, logLik = logL)
+  lca |> filter(c %in% 2:6) |> transmute(model = paste("LCA,", c, "packages"), parameters = k, logLik = logL)
 ) |>
   mutate(BIC = log(nrow(x)) * parameters - 2 * logLik) |>
   arrange(parameters) |>
@@ -133,7 +155,7 @@ arrange_dims <- function(sol, order, sign, names) {
 # main solutions: each dimension is identified by a marker question, which gets a positive loading
 markers <- list(`1D` = c(A = "gossiping"), `2D` = c(A = "gossiping", B = "ritual observance"),
                 `3D` = c(A = "gossiping", B = "positive emotion", C = "ritual observance"))
-main <- imap(fits, \(f, m) {
+main <- imap(fits[1:3], \(f, m) {
   sol <- solution(f)
   L <- sol$F[markers[[m]], , drop = FALSE]
   order <- apply(abs(L), 1, which.max)
@@ -165,6 +187,30 @@ p <- ggplot(loadings, aes(dimension, question, fill = loading)) +
 save_plot(p, "loadings", 8, 9)
 ```
 
+The 3D loadings alone, sized for the paper.
+
+```{r loadings-3d, fig.width = 6.5, fig.height = 9}
+dimension_titles <- c(A = "A: broad\nmonitoring, good,\nexclusive god", B = "B: emotional,\nhuman-like,\nruler-linked god",
+                      C = "C: ritual vs.\nmurder\nquestions")
+p <- loadings |>
+  filter(model == "3D") |>
+  mutate(dimension = factor(dimension_titles[dimension], levels = dimension_titles),
+         family = fct_recode(family, Monitoring = "monitoring", `High god` = "high god")) |>
+  ggplot(aes(dimension, question, fill = loading)) +
+  geom_tile(color = "white", linewidth = 0.5) +
+  geom_text(aes(label = sprintf("%.2f", loading)), size = 3.4) +
+  facet_grid(family ~ ., scales = "free_y", space = "free_y") +
+  scale_x_discrete(position = "top") +
+  scale_fill_gradient2(low = blue, mid = "#f7f7f5", high = red, limits = c(-1, 1), name = "Loading") +
+  guides(fill = guide_colourbar(title.position = "top", title.hjust = 0.5, barwidth = unit(6, "cm"))) +
+  labs(x = NULL, y = NULL) +
+  theme_bw(base_size = 12) +
+  theme(panel.grid = element_blank(), axis.ticks = element_blank(), legend.position = "bottom",
+        strip.text.y = element_text(size = 12), axis.text.x.top = element_text(size = 10.5, color = ink))
+ggsave(file.path(fig_dir, "loadings_3d.png"), p, width = 6.5, height = 9, dpi = 300)
+p
+```
+
 # Groups on the map
 
 Positions on the first two dimensions of the 3D solution, coloured by the most likely package (3 packages, `1_lca.Rmd`).
@@ -187,60 +233,68 @@ groups |>
   knitr::kable(digits = 2)
 ```
 
-The same map with some groups labelled. The labels are picked by hand: well-known groups, mostly at the ends of the two
-dimensions, a few in the middle.
+The same map with some groups labelled, sized for the paper. The labels are picked by hand: well-known groups, mostly at
+the ends of the two dimensions, a few in the middle; ggrepel places them.
 
-```{r map-labelled, fig.width = 10, fig.height = 7.5}
-# dx, dy, hjust: where the label goes, relative to the point
+```{r map-labelled, fig.width = 7.5, fig.height = 6.5}
 map_labels <- tribble(
-  ~entry_id, ~label,                             ~dx,  ~dy, ~hjust,
+  ~entry_id, ~label,
   # low A
-  224,  "Old Norse",                            0.08,    0, 0,
-  361,  "Classical Greek religion",                0, -0.13, 0.5,
-  788,  "Ugarit",                                  0,  0.13, 0.5,
-  1044, "Han imperial cult (Emperor Wu)",       0.08,    0, 0,
-  230,  "Mesopotamia",                          0.08,    0, 0,
-  1140, "Early medieval Confucianism",         -0.15, -0.13, 0,
-  859,  "Valentinians",                        -0.10,    0, 1,
-  1943, "Cult of Gauchito Gil",                 0.08,    0, 0,
+  224,  "Old Norse",
+  361,  "Classical Greek",
+  1044, "Han imperial cult",
+  230,  "Mesopotamia",
+  859,  "Valentinians",
+  424,  "Achaemenid",
+  1943, "Cult of Gauchito Gil",
   # high B
-  1037, "Egypt, Third Intermediate Period",     0.08,    0, 0,
-  2433, "Seleucid Empire",                     -0.08,    0, 1,
-  492,  "Roman divination",                    -0.08,    0, 1,
-  937,  "Vestal Virgins",                      -0.08,    0, 1,
-  358,  "Gauḍīya Vaiṣṇava",                     0.08,    0, 0,
-  1677, "Royal Hittite religion",              -0.08,    0, 1,
-  2346, "Igbo",                                 0.08,    0, 0,
-  2349, "Methodism",                            0.02,  0.13, 0.5,
+  492,  "Roman divination",
+  2433, "Seleucid Empire",
+  1037, "Egypt, Third Intermediate Period",
+  937,  "Vestal Virgins",
+  1677, "Royal Hittite",
+  358,  "Gauḍīya Vaiṣṇava",
+  2346, "Igbo",
+  2349, "Methodism",
   # high A
-  2451, "Ethiopian Orthodox",                   0.12,    0, 0,
-  486,  "Latter-day Saints (early)",            0.10,  0.12, 0.5,
+  2451, "Ethiopian Orthodox",
   # low B
-  950,  "Quakers",                             -0.08, -0.16, 0.5,
-  1371, "Twelver Shi'ism",                      0.08, -0.16, 0,
-  977,  "Chishti Sufis",                           0, -0.13, 0.5,
-  987,  "Parsis",                               0.02,  0.13, 0.5,
-  849,  "Handsome Lake (Seneca)",              -0.08,    0, 1,
-  # middle
-  424,  "Achaemenid religion",                 -0.08,  0.08, 1,
-  174,  "Matthew-James-Didache",                0.00, -0.14, 0.5)
+  950,  "Quakers",
+  1371, "Twelver Shi'ism (Iran)",
+  1709, "Almohads",
+  977,  "Chishti Sufis",
+  987,  "Parsis",
+  # middle, and where S3B and S3C overlap
+  182,  "Pauline Christianity",
+  2348, "Ancient Israel (Iron Age)",
+  963,  "Knights Templar",
+  984,  "Calvinism",
+  176,  "Qumran",
+  958,  "Jesuits",
+  1311, "Jehovah's Witnesses",
+  1218, "Yiguan Dao",
+  906,  "Church of England")
 stopifnot(map_labels$entry_id %in% groups$entry_id, !anyDuplicated(map_labels$entry_id))
 
 labelled <- groups |> inner_join(map_labels, by = "entry_id")
 p <- ggplot(groups, aes(A, B, color = package, shape = tradition)) +
-  geom_point(data = \(d) filter(d, !entry_id %in% map_labels$entry_id), size = 1.8, alpha = 0.35) +
-  geom_point(data = labelled, size = 2.8, stroke = 1) +
-  ggrepel::geom_text_repel(  # force = 0: no automatic placement, only used for the white outline
-    data = labelled, aes(label = label), nudge_x = labelled$dx, nudge_y = labelled$dy, hjust = labelled$hjust, force = 0,
-    force_pull = 0, box.padding = 0, point.padding = 0, max.overlaps = Inf, min.segment.length = Inf, color = ink,
-    size = 3.3, bg.color = "white", bg.r = 0.15, show.legend = FALSE) +
-  scale_x_continuous(breaks = -3:1, expand = expansion(mult = c(0.05, 0.12))) +
+  geom_hline(yintercept = 0, color = grey_light, linewidth = 0.4) +
+  geom_vline(xintercept = 0, color = grey_light, linewidth = 0.4) +
+  geom_point(size = 1.8, alpha = 0.45) +
+  geom_point(data = labelled, size = 2.6, stroke = 1) +
+  ggrepel::geom_text_repel(data = labelled, aes(label = label), color = ink, size = 3.6, seed = 1, box.padding = 0.45,
+                           point.padding = 0.25, min.segment.length = 0.2, segment.color = grey_mid, segment.size = 0.3,
+                           max.overlaps = Inf, bg.color = "white", bg.r = 0.12, show.legend = FALSE) +
   scale_color_manual(values = package_colors) +
-  scale_shape_manual(values = c(Abrahamic = 16, other = 2)) +
-  labs(x = "A:  narrow monitoring, other gods permitted   \u2192   broad monitoring, good and exclusive god",
-       y = "B:  god without emotions, not human-like   \u2192   emotional, human-like, ruler-linked god",
-       color = "package", shape = NULL, title = "Groups on dimensions A and B (3D MIRT)")
-save_plot(p, "map_3d_AB_labelled", 10, 7.5)
+  scale_shape_manual(values = c(Abrahamic = 16, other = 2), labels = c(Abrahamic = "Abrahamic", other = "non-Abrahamic")) +
+  labs(x = "A: broad monitoring, good and exclusive god", y = "B: emotional, human-like, ruler-linked god",
+       color = "Package", shape = NULL) +
+  guides(color = guide_legend(order = 1, override.aes = list(size = 3, alpha = 1)),
+         shape = guide_legend(order = 2, override.aes = list(size = 3))) +
+  theme_bw(base_size = 13) +
+  theme(panel.grid.minor = element_blank(), legend.position = "top", legend.box = "horizontal")
+ggsave(file.path(fig_dir, "map_3d_AB_labelled.png"), p, width = 7.5, height = 6.5, dpi = 300)
+p
 ```
 
 # Groups over time

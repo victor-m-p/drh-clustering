@@ -2,6 +2,8 @@
 data/raw/
 data/sccsrv3/*
 !data/sccsrv3/drh_tables.zip
+data/sccsrv4/*
+!data/sccsrv4/drh_tables.zip
 CLAUDE.md
 notes/
 manuscript

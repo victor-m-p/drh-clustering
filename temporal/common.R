@@ -62,7 +62,9 @@ fit_question <- function(formula, priors, data, file) {
       file = file, file_refit = "on_change", refresh = 0, silent = 2)
 }
 
-# brms names coefficients without spaces: b_regionSouthwestAsia (intercept), b_regionSouthwestAsia:time (slope)
+# The region coefficients: b_regionSouthwestAsia (intercept), b_regionSouthwestAsia:time (slope), ... The models use
+# the region shares (columns regionSouthwestAsia, ...; preprocessing/5_regression_data.py), named so that brms gives
+# them the same names as the coefficients of a region factor
 intercept_names <- paste0("b_region", str_remove_all(regions, " "))
 slope_names <- paste0(intercept_names, ":time")
 
@@ -75,8 +77,9 @@ diagnose <- function(fit) {
          divergences = sum(divergent$Value))
 }
 
-# Posterior mean, 95% interval and P(> 0) of: the region slopes (log-odds per 1,000 years) and their average, the
-# expert SD, and optionally one more coefficient (term, e.g. "abrahamic")
+# Posterior mean, 95% interval and PP of: the region slopes (log-odds per 1,000 years) and their average, the expert
+# SD, and optionally one more coefficient (term, e.g. "abrahamic"). PP: the posterior probability that the value has
+# the sign of its mean; PP > 0.975 exactly when the 95% interval excludes 0 ("credible").
 summarise_fit <- function(fit, term = NULL) {
   draws <- as.data.frame(fit)  # one row per posterior draw, one column per parameter
   slopes <- as.matrix(draws[, slope_names])
@@ -93,7 +96,7 @@ summarise_fit <- function(fit, term = NULL) {
     mean = colMeans(values),
     lower = apply(values, 2, quantile, 0.025),
     upper = apply(values, 2, quantile, 0.975),
-    p_positive = colMeans(values > 0)
+    pp = pmax(colMeans(values > 0), colMeans(values < 0))
   )
 }
 

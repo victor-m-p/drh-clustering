@@ -203,17 +203,10 @@ save_examples <- function(questions, file, relabel = NULL) {
 }
 ```
 
-## Supreme high god: unquestionably good, other gods, hunger, sky deity
-
-```{r examples_shg, fig.width = 7.5, fig.height = 6.9}
-save_examples(c("is unquestionably good", "permissible to worship other god?", "possesses hunger", "is sky deity"),
-              "fig/paper/examples_shg.jpg")
-```
-
-## Extensions: robust (conversion, unquestionably good), absorbed (other gods), credible only with texts (murder of out-group), stronger with Abrahamic (negative emotion)
+## Extensions: robust (conversion, unquestionably good), absorbed by Abrahamic (sorcery), credible only with texts (murder of out-group), stronger with Abrahamic (negative emotion)
 
 ```{r examples_extensions, fig.width = 7.5, fig.height = 8.25}
-save_examples(c("conversion non-religionists", "is unquestionably good", "permissible to worship other god?",
+save_examples(c("conversion non-religionists", "is unquestionably good", "sorcery",
                 "murder out-group", "negative emotion"),
               "fig/paper/examples_extensions.jpg", relabel = c("murder out-group" = "murder of out-group"))
 ```
@@ -221,8 +214,8 @@ save_examples(c("conversion non-religionists", "is unquestionably good", "permis
 # Example curves: main model with regions
 
 Selected questions from the main model, drawn as in `fig/main/curves_together_*.jpg`: typical region in black with its
-95% interval; region curves dashed where fewer than 10 of the region's entries start within 250 years; coloured
-points are the observed shares per region in 500-year bins, white points pool the four regions. Left column:
+95% interval; region curves dashed where fewer than 5 of the region's entries start within 250 years on either side
+(a 500-year window); points are the observed shares of all four regions pooled, in 500-year bins. Left column:
 monitoring domains, right column: supreme high god features.
 
 ```{r examples_main_setup}
@@ -235,15 +228,12 @@ region_column <- function(questions, title, size_scale, y_title = NULL) {
       mutate(question = factor(question_labels[question], levels = question_labels[questions]))
   }
   typical <- keep(curves$main) |> filter(line == "typical region")
-  lines <- keep(curves$main) |> filter(line != "typical region") |> mutate(solid = if_else(entries_nearby >= 10, mean, NA))
-  shift <- setNames(c(-75, -25, 25, 75), regions)  # so the regions' points do not overlap
-  points <- keep(binned$main) |> filter(!is.na(region)) |> mutate(year = year + shift[region])
+  lines <- keep(curves$main) |> filter(line != "typical region") |> mutate(solid = if_else(entries_nearby >= 5, mean, NA))
   pooled <- keep(binned$main) |> filter(is.na(region))
 
   ggplot(mapping = aes(year)) +
     geom_hline(yintercept = c(0, 1), colour = grey_light, linewidth = 0.25) +
     geom_ribbon(data = typical, aes(ymin = lower, ymax = upper), fill = grey_mid, alpha = 0.3) +
-    geom_point(data = points, aes(y = share, colour = region, size = n), alpha = 0.65) +
     geom_line(data = lines, aes(y = mean, colour = line), linewidth = 0.35, linetype = "22") +
     geom_line(data = lines, aes(y = solid, colour = line), linewidth = 0.6, na.rm = TRUE) +
     geom_line(data = typical, aes(y = mean, colour = line), linewidth = 0.9) +

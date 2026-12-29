@@ -15,7 +15,8 @@ There are two analyses:
 
 ```
 run_all.sh            runs the pipeline (all of it, or one part)
-data/sccsrv3/         input: the SCCSR.v3 tables (drh_tables.zip; unzipped by run_all.sh)
+data/sccsrv4/         input: pre-release DRH dump of 2026-12-16, not yet the final SCCSR.v4 (drh_tables.zip; unzipped by run_all.sh)
+data/sccsrv3/         the SCCSR.v3 tables (drh_tables.zip); only their tags are read, for the Abrahamic coding
 data/preprocessed/    everything the preprocessing writes; both analyses read from here
 preprocessing/        1_curate_answers.py      answers to the 3 parent and 36 child questions (groups, texts)
                       2_curate_covariates.py   covariates: literacy, social complexity (editorial recode); not used downstream
@@ -33,10 +34,9 @@ temporal/             common.R                 data reader, questions, fitting, 
                       5_figures.Rmd            the paper figures (from results/)
                       6_numbers.Rmd            the numbers in the text and the tables (tables/)
 relations/            common.R                 input, question order and model cache shared by the documents below
-                      1_lca.Rmd                latent class analysis (packages), 1-8 classes
-                      2_lca_profiles.py        package profiles (P(Yes) per question and package)
+                      1_lca.Rmd                latent class analysis (packages), 1-8 classes; package profiles
                       3_lca_time.py            packages by start year
-                      4_mirt.Rmd               item response models, 1-3 dimensions
+                      4_mirt.Rmd               item response models, 1-5 dimensions
                       5_ising.Rmd              Ising network, with and without an Abrahamic node
 ```
 
@@ -64,7 +64,8 @@ several hours (most of it the temporal models and the Ising fits).
 ## Rerunning on a new DRH release
 
 1. Put the new tables (same files as in `drh_tables.zip`) in a new folder, e.g. `data/sccsrv4/`, and set `DATA_DIR`
-   in `preprocessing/constants.py`. Nothing else reads the raw tables.
+   in `preprocessing/constants.py` and the folder in `run_all.sh`. The only other raw tables read are the SCCSR.v3
+   tags (`TAGS_V3_DIR`), which the Abrahamic coding uses for every entry tagged in v3 (see `3_code_traditions.py`).
 2. Run `./run_all.sh`. Models whose data changed are refitted.
 3. Compare with the previous results: `git diff temporal/tables/numbers.csv` shows which numbers in the text change;
    `git diff --stat` on `data/preprocessed/`, `temporal/results/` and the figures shows what else changed. Counts are
@@ -78,8 +79,9 @@ question ids in `constants.py`, and the recode files `literacy_recode.csv` and `
 - Polls: Religious Group (v5, v6) and Religious Text (v1.0). Questions: "A supreme high god is present" and "Is
   supernatural monitoring present", and their 16 and 20 child questions. Child questions are only asked when the
   parent is "Yes"; the models use the answers as given.
-- Temporal sample: start year from 3000 BCE to 1500 CE, world regions Southwest Asia, Europe, Africa and East Asia, no
-  eHRAF or Pulotu entries; entries with both "Yes" and "No" to a question are left out for that question. Two sets of
+- Temporal sample: start year from 3000 BCE to 1500 CE, more than half of the land in the world regions Southwest
+  Asia, Europe, Africa and East Asia (the models code an entry by its shares of land in the four, rescaled to sum to
+  1), no eHRAF or Pulotu entries; entries with both "Yes" and "No" to a question are left out for that question. Two sets of
   child questions are combined ("Yes" if any is "Yes"): murder of out-groups, and elite ties of the high god (also
   fitted one by one, for the SI).
 - Relations sample: groups and texts with both parents "Yes" and at most 9 of the 36 child questions unanswered, any

@@ -26,7 +26,8 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 203,Pre-imperial Chu Religion,Religious Group (v5),-790,-223,79,Constance Cook,Katrinka Reinhart,constance cook,2
 204,Han Confucianism,Religious Group (v5),-206,220,130,Mark Csikszentmihalyi,Matthew Hamm,mark csikszentmihalyi,1
 209,Ancient Egypt,Religious Group (v5),-2000,-30,123,Joseph Manning,Karen Sonik,joseph manning,1
-211,Amarna Religion,Religious Group (v5),-1350,-1320,707,Thomas Schneider,Courtney Fitzsimmons,thomas schneider,1
+210,Jesus Associations and the Synoptic Gospels,Religious Group (v5),50,150,126,Dietmar Neufeld,Robyn Walsh,dietmar neufeld,1
+211,Amarna Religion,Religious Group (v5),-1350,-1320,707,Thomas Schneider,Matthew Hamm,thomas schneider,1
 212,Warring States (China) Religion,Religious Group (v5),-481,-206,31,Armin Selbitschka,Katrinka Reinhart,armin selbitschka,1
 216,Mesopotamia,Religious Group (v5),-3200,-612,164,Beate Pongratz-Leisten,Karen Sonik,beate pongratz-leisten,1
 217,Roman private religion,Religious Group (v5),-202,-44,157,Celia Schultz,Gino Canlas,celia schultz,2
@@ -42,7 +43,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 249,Tyva Republic (Animism-Totemism-Shamanism),Religious Group (v5),1990,2013,16,Benjamin Purzycki,Matthew Hamm,benjamin purzycki,2
 250,"Tiantai Buddhism (Song Dynasty, Liangzhe Circuit)",Religious Group (v5),960,1279,33,Zhongwei Wu,Matthew Hamm,zhongwei wu,1
 255,Talismanic Religion,Religious Group (v5),-200,500,36,Jue Guo,Matthew Hamm,jue guo,1
-256,Etruscan Religion,Religious Group (v5),-10,-1,191,Massimiliano Di Fazio,Gino Canlas,massimiliano di fazio,1
+256,Etruscan Religion,Religious Group (v5),-900,-27,191,Massimiliano Di Fazio,Gino Canlas,massimiliano di fazio,1
 257,Classic Zapotec,Religious Group (v5),250,850,205,Gary Feinman,Chris Carleton,gary feinman,1
 263,Irish Catholicism,Religious Group (v5),2000,2015,207,Conn Herriott,Conn Herriott,conn herriott,2
 284,Yolngu religion,Religious Group (v5),-3500,2015,262,Howard and Frances Morphy,M. Willis Monroe,howard and frances morphy,1
@@ -55,7 +56,6 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 325,Religion at Mawangdui,Religious Group (v5),-193,-168,309,Jesse Chapman,Katrinka Reinhart,jesse chapman,1
 337,Inca,Religious Group (v5),1300,1550,332,Charles Stanish,Chris Carleton,charles stanish,1
 338,Kwakwaka'wakw Indigenous Canadian Religion,Religious Group (v5),1800,1950,26,Chris Carleton,Chris Carleton,chris carleton,4
-342,Jesus Associations and the Synoptic Gospels,Religious Group (v5),50,150,335,Andrew Tobolowsky,Robyn Walsh,andrew tobolowsky,1
 354,Priests and Scholars of Hellenistic Uruk,Religious Group (v5),-330,-125,320,M. Willis Monroe,M. Willis Monroe,m. willis monroe,4
 355,Paul the Apostle,Religious Group (v5),50,60,279,Robyn Walsh,Gretel Rodríguez,robyn walsh,1
 358,16th-17th c. Gauḍīya Vaiṣṇava Tradition,Religious Group (v5),1500,1699,343,Travis Chilcott,Travis Chilcott,travis chilcott,1
@@ -66,7 +66,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 381,Sikhism: Guru Nanak to Guru Arjan,Religious Group (v5),1469,1606,346,Toby Braden Johnson,Travis Chilcott,toby braden johnson,2
 383,Varkaris,Religious Group (v5),1200,1700,354,Ravi Khangai,Travis Chilcott,ravi khangai,1
 386,Kapingamarangi,Religious Group (v5),1877,1877,281,Joseph Watts,John Shaver,joseph watts,1
-387,Ahmadi; Ahmadiyya Muslim Jama'at; Ahmadiya,Religious Group (v5),1889,2016,385,Afzal Upal,Travis Chilcott,afzal upal,1
+387,Ahmadi; Ahmadiyya Muslim Jama'at; Ahmadiya,Religious Group (v5),1889,2016,1852,Muhammad Afzal Upal,Stephen Christopher,muhammad afzal upal,1
 389,Iban traditional religion,Religious Group (v5),1840,1970,338,Oliver Sheehan,John Shaver,oliver sheehan,1
 390,Dasara,Religious Group (v5),1610,2016,373,Caleb Simmons,Travis Chilcott,caleb simmons,1
 392,Sikhism: Guru Hargobind to Guru Gobind Singh,Religious Group (v5),1606,1708,346,Toby Braden Johnson,Travis Chilcott,toby braden johnson,2
@@ -156,7 +156,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 520,Cham Ahiér,Religious Group (v5),1600,2015,520,William Noseworthy,William Noseworthy,william noseworthy,6
 522,Mi'kmaq,Religious Group (v5),1500,2011,437,Michelle Hagman,M. Willis Monroe,michelle hagman,65
 525,Church of Jesus Christ of Latter-day Saints (modern),Religious Group (v5),1951,2018,529,Kevin Pepper,Lauren Griffin,kevin pepper,2
-526,Hmong Christianity,Religious Group (v5),1900,2018,568,Seb Rumsby,William Noseworthy,seb rumsby,1
+526,Hmong Christianity,Religious Group (v5),1900,2018,568,Seb Rumsby,Courtney Fitzsimmons,seb rumsby,1
 529,Aleut,Religious Group (v5),1741,1995,437,Michelle Hagman,M. Willis Monroe,michelle hagman,65
 530,Ingalik,Religious Group (v5),1830,2010,437,Michelle Hagman,M. Willis Monroe,michelle hagman,65
 531,Chukchee,Religious Group (v5),1641,1989,437,Michelle Hagman,M. Willis Monroe,michelle hagman,65
@@ -374,7 +374,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 857,Wesleyanism,Religious Group (v6),1738,2020,750,Tasi Perkins,Courtney Fitzsimmons,tasi perkins,3
 858,"The New Prophecy or ""Montanism""",Religious Group (v6),165,550,753,Camille Leon Angelo,Caroline Arbuckle,camille leon angelo,1
 859,Valentinians,Religious Group (v6),135,400,754,Chance Bonar,Stephen Christopher,chance bonar,3
-860,Kimpa Vita,Religious Group (v6),1704,2020,734,Sandry Matondo,Akshay Sarathi,sandry matondo,5
+860,Kimpa Vita,Religious Group (v6),1704,2020,734,Sandry Matondo,Adegbola Tolu Adefi,sandry matondo,1
 862,Ilm-e-Khshnoom,Religious Group (v6),1907,2020,755,Mariano Errichiello,Rohini Shukla,mariano errichiello,2
 863,Orphism,Religious Group (v6),-550,450,733,Juan Dopico,Robyn Walsh,juan dopico,6
 867,Nyingma Treasure,Religious Group (v6),1200,1500,752,Jue Liang,Stephen Christopher,jue liang,1
@@ -479,16 +479,16 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 993,Pontifex Maximus and Pontifices (Pontifical College),Religious Group (v6),-712,380,733,Juan Dopico,Robyn Walsh,juan dopico,6
 994,"Monastic Communities of Lower Egypt: Nitria, Kellia, Scetis",Religious Group (v6),330,470,818,Tola Rodrick,Stephen Christopher,tola rodrick,2
 995,Tamil Neo-Saivism,Religious Group (v6),1841,2020,822,Collin Sibley,Stephen Christopher,collin sibley,2
-997,Ancient Egypt - Early Dynastic Period,Religious Group (v6),-2950,-2670,707,Caroline Arbuckle,Courtney Fitzsimmons,caroline arbuckle,4
+997,Ancient Egypt - Early Dynastic Period,Religious Group (v6),-2950,-2670,707,Caroline Arbuckle,Matthew Hamm,caroline arbuckle,4
 1004,Religion in Roman Ostia,Religious Group (v6),-200,300,836,Mark Locicero,Caroline Arbuckle,mark locicero,1
 1005,Religion in Elam,Religious Group (v6),-2600,-539,837,Elie Burlet,M. Willis Monroe,elie burlet,1
-1006,Ancient Egypt - Old Kingdom,Religious Group (v6),-2670,-2168,707,Caroline Arbuckle,Courtney Fitzsimmons,caroline arbuckle,4
-1008,Ancient Egypt - First Intermediate Period,Religious Group (v6),-2168,-2010,707,Caroline Arbuckle,Courtney Fitzsimmons,caroline arbuckle,4
+1006,Ancient Egypt - Old Kingdom,Religious Group (v6),-2670,-2168,707,Caroline Arbuckle,Matthew Hamm,caroline arbuckle,4
+1008,Ancient Egypt - First Intermediate Period,Religious Group (v6),-2168,-2010,707,Caroline Arbuckle,Matthew Hamm,caroline arbuckle,4
 1010,Pythagoreanism,Religious Group (v6),-530,200,841,Avi Kapach,Gino Canlas,avi kapach,4
 1011,Kingdom of Edom,Religious Group (v6),-800,-550,842,Andrew Danielson,Andrew Danielson,andrew danielson,1
 1012,Inhabitants of Medieval Kurgus,Religious Group (v6),550,1500,843,Loretta Kilroe,Caroline Arbuckle,loretta kilroe,1
 1013,Estado da Índia Renegades in Deccan,Religious Group (v6),1510,1640,853,Eduardo Nogueira,Travis Chilcott,eduardo nogueira,3
-1015,Ancient Egypt - Predynastic Period - Early Naqada Culture,Religious Group (v6),-4000,-2950,707,Caroline Arbuckle,Courtney Fitzsimmons,caroline arbuckle,4
+1015,Ancient Egypt - Predynastic Period - Early Naqada Culture,Religious Group (v6),-4000,-2950,707,Caroline Arbuckle,Matthew Hamm,caroline arbuckle,4
 1024,Universal Salvation Ritual,Religious Group (v6),1200,1920,873,Jingyu Liu,Michael Naparstek,jingyu liu,1
 1028,German Pietists (Hasidei Ashkenaz),Religious Group (v6),1100,1250,860,Caroline Gruenbaum,Janine Larmon Peterson,caroline gruenbaum,1
 1029,Zigao 子羔,Religious Text (v1.0),-325,-278,708,Sarah Allan,Matthew Hamm,sarah allan,4
@@ -515,7 +515,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1063,"Lunyu 論語, The Analects",Religious Text (v1.0),-500,1911,586,Maddalena Poli,Matthew Hamm,maddalena poli,7
 1067,"*Xing zi ming chu 性自命出, Natural Dispositions Come from Endowment",Religious Text (v1.0),-400,-200,586,Maddalena Poli,Matthew Hamm,maddalena poli,7
 1069,Religion at Deir el-Medina,Religious Group (v6),-1504,-1069,912,Iria Souto,Caroline Arbuckle,iria souto,1
-1071,Digital Shinto Communities,Religious Group (v6),2001,2021,879,Kaitlyn Ugoretz,Matthew Hamm,kaitlyn ugoretz,1
+1071,Digital Shinto Communities,Religious Group (v6),2001,2021,879,Kaitlyn Ugoretz,Matthew Hamm,kaitlyn ugoretz,4
 1074,Chuci zhangju,Religious Text (v1.0),-139,140,878,Heng Du,Matthew Hamm,heng du,1
 1075,Dazhidu lun 大智度論,Religious Text (v1.0),402,406,920,Matthew Orsborn,Matthew Hamm,matthew orsborn,1
 1076,Inquisitors of Goa's Santo Ofício,Religious Group (v6),1560,1773,853,Eduardo Nogueira,Travis Chilcott,eduardo nogueira,3
@@ -577,7 +577,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1207,Female alchemy Tradition,Religious Text (v1.0),1550,2021,896,Elena Valussi,Michael Naparstek,elena valussi,1
 1210,Mende,Religious Group (v6),1920,1950,577,Emily Pitek,M. Willis Monroe,emily pitek,100
 1218,Yiguan Dao/I-Kuan Tao 一貫道,Religious Group (v6),1870,2021,989,Yong Chen,Matthew Hamm,yong chen,1
-1219,Chunqiu fanlu,Religious Text (v1.0),-2,7,1043,Ivana Buljan,Matthew Hamm,ivana buljan,1
+1219,Chunqiu fanlu,Religious Text (v1.0),-206,6,1043,Ivana Buljan,Matthew Hamm,ivana buljan,1
 1220,The Cult of Chinggis Khan (a.k.a. Genghis Khan) in Mongolia,Religious Group (v6),1227,2023,960,Dotno Pount,Matthew Hamm,dotno pount,1
 1223,Toda,Religious Group (v6),1885,1910,577,Emily Pitek,M. Willis Monroe,emily pitek,100
 1224,Duren jing,Religious Text (v1.0),400,500,969,Shuwei Hsieh,Michael Naparstek,shuwei hsieh,1
@@ -619,7 +619,6 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1288,Bailadeiras of Goa,Religious Group (v6),1510,1650,853,Eduardo Nogueira,Travis Chilcott,eduardo nogueira,3
 1289,Buginese Muslims,Religious Group (v6),1500,2004,1084,Vivek Neelakantan,William Noseworthy,vivek neelakantan,3
 1290,4QInstruction,Religious Text (v1.0),-100,50,1091,Anna Shirav Hamernik,Andrew Danielson,anna shirav hamernik,2
-1291,Mañjuśrī Devotionalism,Religious Group (v6),-400,2022,708,David Quinter,Matthew Hamm,david quinter,1
 1293,The Zapotec or Ben 'Zaa (The Cloud People),Religious Group (v6),-2000,2022,1026,Marijke Stoll,Diana Moreiras,marijke stoll,3
 1294,The Autobiography of Adad-guppi,Religious Text (v1.0),-649,-539,1104,Heidi Fessler,Andrew Danielson,heidi fessler,1
 1295,Donatism,Religious Group (v6),311,600,1074,Jesse Hoover,Ian Randall,jesse hoover,1
@@ -656,7 +655,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1347,"The Praise of the Bees, Exultet Hymn",Religious Text (v1.0),500,1500,1112,Sophia Germanidou,Ian Randall,sophia germanidou,3
 1348,Disability-focused Christianity for Palestinians,Religious Group (v6),2012,2022,802,Kevin Vollrath,Stephen Christopher,kevin vollrath,2
 1349,The Dingxiang Wang Cult,Religious Group (v6),1124,1991,1140,Eric Schluessel,Matthew Hamm,eric schluessel,1
-1352,Śākadvīpīya Brāhmaṇas,Religious Group (v6),2,21,1119,Martina Palladino,Travis Chilcott,martina palladino,2
+1352,Śākadvīpīya Brāhmaṇas,Religious Group (v6),100,2022,1119,Martina Palladino,Travis Chilcott,martina palladino,2
 1356,The Lausiac History,Religious Text (v1.0),419,420,1128,Joshua Schachterle,Ian Randall,joshua schachterle,6
 1357,Encratites,Religious Group (v6),100,400,1136,Naiara Leão,Ian Randall,naiara leão,2
 1363,Moche,Religious Group (v6),200,900,1146,Aleksa Alaica,Diana Moreiras,aleksa alaica,1
@@ -682,7 +681,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1405,Asketikon,Religious Text (v1.0),358,364,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
 1406,Barlaam and Ioasaph,Religious Text (v1.0),750,1700,1178,Marina Toumpouri,Ian Randall,marina toumpouri,2
 1409,Formative Olmec,Religious Group (v6),-1500,-400,1106,Diana Moreiras,Diana Moreiras,diana moreiras,1
-1412,Tenrikyo,Religious Group (v6),1838,2022,1190,Timothy Smith,Kaitlyn Ugoretz,timothy smith,1
+1412,Tenrikyo,Religious Group (v6),1838,2022,1866,Timothy Smith,Stephen Christopher,timothy smith,1
 1415,Anomeans,Religious Group (v6),350,398,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
 1417,Taiyi sheng shui 太一生水,Religious Text (v1.0),-400,-300,1195,Francesca Puglia,Matthew Hamm,francesca puglia,14
 1418,Book of Jonah,Religious Text (v1.0),-800,-200,1145,Marian Kelsey,Andrew Danielson,marian kelsey,1
@@ -728,10 +727,10 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1517,Tunisian Women's Associations,Religious Group (v6),1936,1962,1229,Tatiana Hernández-Justo,Julian Weideman,tatiana hernández-justo,6
 1520,Kitāb al-Khilāf fῑ al-Aḥkām by Al-Shaykh al-Ṭūsī,Religious Text (v1.0),995,1066,1239,Mehdi Ali,Julian Weideman,mehdi ali,1
 1521,Order of the Hermits of St Augustine (Augustinian friars),Religious Group (v6),1256,1400,1241,Krisztina Ilko,Janine Larmon Peterson,krisztina ilko,1
-1522,Tijaniyya Tariqa الطريقة التجانية,Religious Group (v6),1781,2022,1225,Ali Makhlabi,Julian Weideman,ali makhlabi,20
+1522,Tijaniyya Order/ الطريقة التيجانية,Religious Group (v6),1781,2022,1225,Ali Makhlabi,Julian Weideman,ali makhlabi,20
 1523,Tafsīr al-taḥrīr wa al-tanwīr,Religious Text (v1.0),1936,2022,1229,Tatiana Hernández-Justo,Julian Weideman,tatiana hernández-justo,6
 1525,Changsha Zidanku Chu bo shu 長沙子彈庫楚帛書 1 (Chu Silk Manuscript),Religious Text (v1.0),-400,-300,1195,Francesca Puglia,Matthew Hamm,francesca puglia,14
-1529,Byzantine Iconoclasts (726-787 CE),Religious Group (v6),720,743,1213,A.L. McMichael,Ian Randall,a.l. mcmichael,1
+1529,Byzantine Iconoclasts (726-787 CE),Religious Group (v6),720,787,1213,A.L. McMichael,Ian Randall,a.l. mcmichael,1
 1534,Shorter Sukhāvatīvyūha Sūtra,Religious Text (v1.0),100,2022,727,Guanxiong Qi,Matthew Hamm,guanxiong qi,3
 1535,الجمعية الخيرية الإسلامية بمدينة سوق الأربعاء The Islamic Benevolent Society in Souk-el-Arba,Religious Group (v6),1921,1956,1244,Helmi Ghazouani,Julian Weideman,helmi ghazouani,18
 1539,Maqāṣid al-šarī῾a al-islāmiyya,Religious Text (v1.0),1947,2022,1229,Tatiana Hernández-Justo,Julian Weideman,tatiana hernández-justo,6
@@ -751,17 +750,17 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1563,Wumen Guan 無門關,Religious Text (v1.0),1228,2022,727,Guanxiong Qi,Matthew Hamm,guanxiong qi,3
 1564,Heng xian 恆先,Religious Text (v1.0),-400,-300,1195,Francesca Puglia,Matthew Hamm,francesca puglia,14
 1570,Tamil Muslims,Religious Group (v6),1900,2024,1248,Harini Kumar,Akshay Sarathi,harini kumar,1
-1573,Al-Risala (The Message) الرسالة,Religious Text (v1.0),767,820,1227,Barhoumi Romdhane,Julian Weideman,barhoumi romdhane,5
+1573,Al-Risala (The Message) الرسالة,Religious Text (v1.0),767,820,1227,Romdhane Barhoumi,Julian Weideman,romdhane barhoumi,5
 1574,Household religion at Ur,Religious Group (v6),-2000,-1800,1258,Frances Pinnock,Andrew Danielson,frances pinnock,1
 1575,L’esprit libéral du Coran,Religious Text (v1.0),1905,1956,1229,Tatiana Hernández-Justo,Julian Weideman,tatiana hernández-justo,6
 1576,Book of Amos,Religious Text (v1.0),-760,-100,1214,Rosanne Liebermann,Andrew Danielson,rosanne liebermann,2
-1579,Kālikā Purāṇa,Religious Text (v1.0),10,12,1259,Liwen Liu,Travis Chilcott,liwen liu,1
+1579,Kālikā Purāṇa,Religious Text (v1.0),900,1200,1259,Liwen Liu,Travis Chilcott,liwen liu,1
 1581,Book of Jeremiah,Religious Text (v1.0),-620,200,1280,Ryan Schroeder,Andrew Danielson,ryan schroeder,2
 1582,Cult of Bona Dea,Religious Group (v6),-300,500,733,Juan Dopico,Robyn Walsh,juan dopico,6
 1584,Tafattuq al-aḥkām,Religious Text (v1.0),1890,1956,1229,Tatiana Hernández-Justo,Julian Weideman,tatiana hernández-justo,6
 1585,Jingde chuandeng lu 景德傳燈錄,Religious Text (v1.0),1004,1004,730,Yi Liu,Matthew Hamm,yi liu,2
 1588,In the Shade of the Qur'an في ظلال القرآن,Religious Text (v1.0),1951,2023,1225,Ali Makhlabi,Julian Weideman,ali makhlabi,20
-1589,Peshitta,Religious Text (v1.0),2,21,770,Srecko Koralija,Robyn Walsh,srecko koralija,3
+1589,Peshitta,Religious Text (v1.0),100,2024,770,Srecko Koralija,Robyn Walsh,srecko koralija,3
 1595,The Five Yi Yin Texts,Religious Text (v1.0),-335,-275,1236,Boqun Zhou,Matthew Hamm,boqun zhou,1
 1602,A Record of Buddhist Monasteries in Luoyang,Religious Text (v1.0),493,547,1161,QZ Lau,Matthew Hamm,qz lau,1
 1605,Seven Readings of the Qur'an (Kitab al-Sab'ah fi al-Qira'at) by Ibn Mujahid,Religious Text (v1.0),900,936,1274,Ian VanderMeulen,Julian Weideman,ian vandermeulen,4
@@ -778,7 +777,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1626,The Cult of Maritime Hera,Religious Group (v6),-800,-400,1131,Kaitlyn Skinner,Gino Canlas,kaitlyn skinner,1
 1627,Mount Putuo 普陀山,Religious Group (v6),1978,2023,978,Courtney Bruntz,Matthew Hamm,courtney bruntz,1
 1628,Bad' al-Khalq wa Qasas al-Anbiya' of Kisa'i كتاب بدء الخلق وقصص الأنبياء للكسائي,Religious Text (v1.0),1100,2023,1225,Ali Makhlabi,Julian Weideman,ali makhlabi,20
-1631,Le livre de 'Ihya' 'ulum ad-Din de Ghazali كتاب إحياء علوم الدين للغزالي,Religious Text (v1.0),1058,1111,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+1631,Le livre de 'Ihya' 'ulum ad-Din de Ghazali كتاب إحياء علوم الدين للغزالي,Religious Text (v1.0),1058,1111,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 1635,The 'Parastaseis Syntomoi Chronikai',Religious Text (v1.0),700,900,1320,Ethan Schmidt,Ian Randall,ethan schmidt,10
 1636,The second phase of the Iconoclastic Controversy,Religious Group (v6),814,823,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
 1639,Hujjat Allāh al-Bāligha,Religious Text (v1.0),1703,1762,1310,Khan Asfandyar Shairani,Julian Weideman,khan asfandyar shairani,1
@@ -786,7 +785,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1644,صحيح مسلم Sahih Muslim,Religious Text (v1.0),875,2023,1308,Ltaief Zorgui,Julian Weideman,ltaief zorgui,16
 1645,A Sogdian Zoroastrian Epitaph,Religious Text (v1.0),494,579,1135,Jenny Rose,Matthew Hamm,jenny rose,2
 1647,Gregory of Nyssa’s oration 40,Religious Text (v1.0),372,395,1337,Zoe Tsiami,Ian Randall,zoe tsiami,2
-1650,"كتاب"" المقدّمة ""لابن  خلدون livre  Mou qaddîma d'Abd Al Rahman Ibn Khaldoun",Religious Text (v1.0),1332,1406,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+1650,"كتاب"" المقدّمة ""لابن  خلدون livre  Mou qaddîma d'Abd Al Rahman Ibn Khaldoun",Religious Text (v1.0),1332,1406,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 1652,Le Livre de al-'Ibana 'an 'Usul al-Diyana de al-Ash'ari كتاب الإبانة عن أصول الديانة للأشعري,Religious Text (v1.0),874,936,1225,Ali Makhlabi,Julian Weideman,ali makhlabi,20
 1653,Visigothic Homoian Christianity,Religious Group (v6),341,589,1339,Cédrik Michel,Ian Randall,cédrik michel,2
 1654,Le Parti du Mouvement de La Nahda حزب حركة النهضة,Religious Group (v6),1981,2023,1225,Ali Makhlabi,Julian Weideman,ali makhlabi,20
@@ -821,11 +820,11 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1708,الإباضية  Al-Ibadia,Religious Group (v6),708,2023,1308,Ltaief Zorgui,Julian Weideman,ltaief zorgui,16
 1709,Almohads (al-Muwaḥḥidūn),Religious Group (v6),1115,1269,1299,Daniel Watling,Julian Weideman,daniel watling,1
 1714,Syncretic Polytheism in Curious Pastimes LARP,Religious Group (v6),2019,2022,1401,Anna Milon,Stephen Christopher,anna milon,1
-1721,Tell Fekheriyeh Inscription,Religious Text (v1.0),-890,750,1380,Morganne Ottobre,Andrew Danielson,morganne ottobre,4
+1721,Tell Fekheriyeh Inscription,Religious Text (v1.0),-890,-750,1380,Morganne Ottobre,Andrew Danielson,morganne ottobre,4
 1723,The holy Niels of Århus (older text),Religious Text (v1.0),1254,1255,1345,Svend Clausen,Ben Raffield,svend clausen,11
 1725,The holy Anders of Slagelse,Religious Text (v1.0),1205,1536,1345,Svend Clausen,Ben Raffield,svend clausen,11
 1734,Cupisnique Culture Religion,Religious Group (v6),-1600,-400,1198,Amedeo Sghinolfi,Diana Moreiras,amedeo sghinolfi,3
-1735,كتاب الملل والنحل لعبد الكريم ابو الفتح الشهرستاني,Religious Text (v1.0),1127,2023,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+1735,كتاب الملل والنحل لعبد الكريم ابو الفتح الشهرستاني,Religious Text (v1.0),1127,2023,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 1736,Ihya'u Sunnah wa Ikhmadul Bid'ah,Religious Text (v1.0),1754,1817,1304,Jabir  Musa,Julian Weideman,jabir musa,16
 1737,الإمامية Al-Imamia,Religious Group (v6),661,2023,1308,Ltaief Zorgui,Julian Weideman,ltaief zorgui,16
 1741,Methodism in Zimbabwe or Methodist Church in Zimbabwe,Religious Group (v6),1891,2023,1436,Peter Masvotore,Adegbola Tolu Adefi,peter masvotore,2
@@ -859,13 +858,13 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1808,'yan Taru (Women Cadre of the Nana Asma'u),Religious Group (v6),1793,1864,1304,Jabir  Musa,Julian Weideman,jabir musa,16
 1809,(The Character Traits of the Chosen One) كتاب أخلاق المصطفى,Religious Text (v1.0),1766,1828,1304,Jabir  Musa,Julian Weideman,jabir musa,16
 1810,Shang Oracle Bone Inscriptions,Religious Text (v1.0),-1200,-1046,1203,Henry Jacobs,Matthew Hamm,henry jacobs,2
-1811,كتاب قصيدة المرثية (Kitab Qasidat al-Marsiyyah).,Religious Text (v1.0),1793,1864,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+1811,كتاب قصيدة المرثية (Kitab Qasidat al-Marsiyyah).,Religious Text (v1.0),1793,1864,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 1812,The Prison Chronicle,Religious Text (v1.0),1297,1302,1345,Svend Clausen,Ben Raffield,svend clausen,11
 1816,The Zhen'gao,Religious Text (v1.0),365,2023,1464,Liying Xu,Matthew Hamm,liying xu,2
-1818,(Urjuzat al-Wildan) أرجوزة الولدان,Religious Text (v1.0),1403,1445,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
-1820,"Cherubim and Seraphim Church Unification, Campus Fellowship",Religious Group (v6),1980,2019,1451,Oluwasegun Aluko,Adegbola Tolu Adefi,oluwasegun aluko,4
-1829,Cherubim and Seraphim Unification Church of Nigeria (C&SUCN),Religious Group (v6),1986,2019,1451,Oluwasegun Aluko,Adegbola Tolu Adefi,oluwasegun aluko,4
-1835,"The Cherubim and Seraphim Church of Zion, Ugbonla",Religious Group (v6),1948,2023,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
+1818,(Urjuzat al-Wildan) أرجوزة الولدان,Religious Text (v1.0),1150,2023,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
+1820,"Cherubim and Seraphim Church Unification, Campus Fellowship",Religious Group (v6),1980,2019,1451,Oluwasegun Aluko,Stephen Christopher,oluwasegun aluko,4
+1829,Cherubim and Seraphim Unification Church of Nigeria (C&SUCN),Religious Group (v6),1986,2019,1451,Oluwasegun Aluko,Stephen Christopher,oluwasegun aluko,4
+1835,"The Cherubim and Seraphim Church of Zion, Ugbonla",Religious Group (v6),1948,2023,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
 1845,Benedictine Order in Denmark,Religious Group (v6),1018,1536,1345,Svend Clausen,Ben Raffield,svend clausen,11
 1846,Yogasūtra of Patañjali,Religious Text (v1.0),-100,300,464,Aaron Michael Ullrey,Courtney Fitzsimmons,aaron michael ullrey,10
 1847,Arthaśāstra,Religious Text (v1.0),-300,200,464,Aaron Michael Ullrey,Courtney Fitzsimmons,aaron michael ullrey,10
@@ -875,78 +874,78 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 1868,Yuan Dao bian,Religious Text (v1.0),1178,1179,1473,Jiangnan Li,Matthew Hamm,jiangnan li,1
 1869,IFA RELIGIOUS GROUP IN ILE- IFE,Religious Group (v6),1930,2015,1460,olusegun oladosu,Adegbola Tolu Adefi,olusegun oladosu,3
 1871,Inana's descent to the nether world,Religious Text (v1.0),-1900,-1600,1468,Isabel Gomes de Almeida,Andrew Danielson,isabel gomes de almeida,5
-1872,"The Holy Apostles Community, Ayetoro",Religious Group (v6),1947,2023,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
+1872,"The Holy Apostles Community, Ayetoro",Religious Group (v6),1947,2023,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
 1875,"Jalal al-Din al-Suyuti, Perfect Guide to Qur'anic Studies (al-Itqan fi 'Ulum al-Qur'an)",Religious Text (v1.0),1440,1505,1274,Ian VanderMeulen,Julian Weideman,ian vandermeulen,4
 1882,The Life of Severus,Religious Text (v1.0),512,518,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
 1883,"""Ammonius, On the Creation of the World"" by Zacharias Scholasticus",Religious Text (v1.0),490,520,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
 1888,Communion By Whitley Strieber,Religious Text (v1.0),1987,1987,464,Aaron Michael Ullrey,Courtney Fitzsimmons,aaron michael ullrey,10
 1896,Passport to Magonia by Jacques Vallee,Religious Text (v1.0),1969,1969,464,Aaron Michael Ullrey,Courtney Fitzsimmons,aaron michael ullrey,10
-1897,"The Episcopal Church of Cherubim and Seraphim, Zion Pepe",Religious Group (v6),1951,2023,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
+1897,"The Episcopal Church of Cherubim and Seraphim, Zion Pepe",Religious Group (v6),1951,2023,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
 1898,Shurpu Incantation Series,Religious Text (v1.0),-1300,-610,1424,Ryan Replogle,Andrew Danielson,ryan replogle,1
 1903,The 'Abbāsids,Religious Group (v6),750,1258,1446,Sara Ann Knutson,Julian Weideman,sara ann knutson,1
 1904,الطريقة القادرية في تونس القرن  19 و20   =  L'ordre Qadiri en Tunisie aux XIXe et XXe siècles,Religious Group (v6),1800,2000,1308,Ltaief Zorgui,Julian Weideman,ltaief zorgui,16
-1905,(A brief introduction to the Islamic jurisprudence on the Maliki school of law)مختصر الأخضري في مذهب الإمام مالك,Religious Text (v1.0),1514,1575,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
-1906,"(Acceptable means of praising the Prophet, may God bless him and grant him peace)الوسائل المتقبلة في مدح النبي صلى الله عليه و سلم",Religious Text (v1.0),1872,1895,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
-1907,A treatise on the rulings of the people of Dhimma (رسالة في أحكام اهل الذمة),Religious Text (v1.0),1425,1505,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+1905,(A brief introduction to the Islamic jurisprudence on the Maliki school of law)مختصر الأخضري في مذهب الإمام مالك,Religious Text (v1.0),1514,1575,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
+1906,"(Acceptable means of praising the Prophet, may God bless him and grant him peace)الوسائل المتقبلة في مدح النبي صلى الله عليه و سلم",Religious Text (v1.0),1872,1895,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
+1907,A treatise on the rulings of the people of Dhimma (رسالة في أحكام اهل الذمة),Religious Text (v1.0),1425,1505,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 1908,"Buddhist Traders in the Chinese Quarter in Hakata, Japan",Religious Group (v6),1100,1300,1479,Yiwen Li,Matthew Hamm,yiwen li,1
 1918,Contemporary Neo-Confucianism 當代新儒家,Religious Group (v6),1950,2023,1471,King Pong Chiu,Matthew Hamm,king pong chiu,4
 1921,Zhouxun 周訓,Religious Text (v1.0),-340,-240,1505,Andrej Fech,Matthew Hamm,andrej fech,1
 1924,The Deuteronomistic History,Religious Text (v1.0),-700,-300,1380,Morganne Ottobre,Andrew Danielson,morganne ottobre,4
-1928,(The gathering of the Messenger of God does not falter)وجمع رسول الله لا يتشعث,Religious Group (v6),1793,1864,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
-1940,"The Holy Apostles Community, Ori-Oke Iwamimo",Religious Group (v6),1950,2023,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
+1928,(The gathering of the Messenger of God does not falter)وجمع رسول الله لا يتشعث,Religious Group (v6),1793,1864,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
+1940,"The Holy Apostles Community, Ori-Oke Iwamimo",Religious Group (v6),1950,2023,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
 1941,Tang Junyi 唐君毅,Religious Text (v1.0),1930,2023,1471,King Pong Chiu,Matthew Hamm,king pong chiu,4
 1943,Cult of Gauchito Gil,Religious Group (v6),1990,2020,1512,Ana Inés Aldazabal,Lauren Griffin,ana inés aldazabal,1
 1944,Cakawi [sic] Cam 1969,Religious Text (v1.0),1968,1970,520,William Noseworthy,William Noseworthy,william noseworthy,6
 1952,Daodejing 道德經,Religious Text (v1.0),-300,2023,1195,Francesca Puglia,Matthew Hamm,francesca puglia,14
 1958,The Apostolic Faith Mission in Zimbabwe,Religious Group (v6),1915,2018,1437,TERENCE MUPANGWA,Adegbola Tolu Adefi,terence mupangwa,2
 1959,Papyrus London 121 (PGM VII),Religious Text (v1.0),250,350,1392,Kirsten Dzwiza,Caroline Arbuckle,kirsten dzwiza,11
-1961,"Grace Covenant Centre, Ado-Ekiti",Religious Group (v6),1990,2023,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
+1961,"Grace Covenant Centre, Ado-Ekiti",Religious Group (v6),1990,2023,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
 1962,Huayan School 華嚴宗,Religious Group (v6),670,845,1471,King Pong Chiu,Matthew Hamm,king pong chiu,4
 1966,Cherubim & Seraphim Movement Church (Worldwide) Ayo Ni O,Religious Group (v6),1972,2023,1509,Samuel Okanlawon,Adegbola Tolu Adefi,samuel okanlawon,1
 1971,The Homeric Hymn to Demeter,Religious Text (v1.0),-600,-550,841,Avi Kapach,Gino Canlas,avi kapach,4
 1972,Shepherding Movement,Religious Group (v6),1970,2000,762,Nathan Womack,Lauren Griffin,nathan womack,4
 1973,The Homeric Hymn to Apollo,Religious Text (v1.0),-655,-522,841,Avi Kapach,Gino Canlas,avi kapach,4
-1974,"Chapel of Grace, Ile-Ife",Religious Group (v6),1989,2023,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
+1974,"Chapel of Grace, Ile-Ife",Religious Group (v6),1989,2023,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
 1976,Who is not assisted by the religious scholar(The Jurist) (Man La Yahdhuruhu al-Faqih) من لا يحضره الفقيه,Religious Text (v1.0),916,991,1225,Ali Makhlabi,Julian Weideman,ali makhlabi,20
 1978,"The Dharmalakshana Buddhist Institute 佛教法相學會, Hong Kong",Religious Group (v6),1965,2023,1471,King Pong Chiu,Matthew Hamm,king pong chiu,4
 1979,The Homeric Hymn to Hermes,Religious Text (v1.0),-550,-500,841,Avi Kapach,Gino Canlas,avi kapach,4
-1981,(Guiding the traveler to the most honorable path in the jurisprudence of Imam Malik.)إرشاد السالك إلى أشرف المسالك في فقه الإمام مالك,Religious Text (v1.0),1246,1332,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+1981,(Guiding the traveler to the most honorable path in the jurisprudence of Imam Malik.)إرشاد السالك إلى أشرف المسالك في فقه الإمام مالك,Religious Text (v1.0),1246,1332,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 1982,Guodian Laozi 郭店老子,Religious Text (v1.0),-350,-300,1195,Francesca Puglia,Matthew Hamm,francesca puglia,14
 1983,Early Byzantine Asceticism,Religious Group (v6),400,600,1383,Phoebe Georgiadi,Ian Randall,phoebe georgiadi,2
 1985,Christianity in Antioch. From the Apostolic Era to the Islamic conquest,Religious Group (v6),34,638,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
-1987,Grand Papyrus Magique (PGM IV),Religious Text (v1.0),4,4,1392,Kirsten Dzwiza,Caroline Arbuckle,kirsten dzwiza,11
+1987,Grand Papyrus Magique (PGM IV),Religious Text (v1.0),300,399,1392,Kirsten Dzwiza,Caroline Arbuckle,kirsten dzwiza,11
 1989,Iron Age Celtic Spain and Portugal (Celtiberia),Religious Group (v6),-600,300,739,Sharon Paice MacLeod,Andrew Danielson,sharon paice macleod,4
-1991,(Laws of Sharia rulings and issues of the branches of jurisprudence.) قوانين الأحكام الشرعية ومسائل الفروع الفقهية,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+1991,(Laws of Sharia rulings and issues of the branches of jurisprudence.) قوانين الأحكام الشرعية ومسائل الفروع الفقهية,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 1992,Kitab tesviyetü't-teveccüh ila'l hak: The Guide for One's Turning toward Truth,Religious Text (v1.0),1556,1557,1520,Sofia Kane,Ian Randall,sofia kane,3
 1993,Ancient Boeotians,Religious Group (v6),-600,400,1272,Thomas Alexander Husøy,Gino Canlas,thomas alexander husøy,2
-1994,Nigeria Fellowship of Evangelical Students (NIFES),Religious Group (v6),1968,2023,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
+1994,Nigeria Fellowship of Evangelical Students (NIFES),Religious Group (v6),1968,2023,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
 1996,Delphic Hymns 1 and 2,Religious Text (v1.0),-138,-128,942,Gino Canlas,Gino Canlas,gino canlas,4
 1997,Hundred and eighty precepts of Lord Lao,Religious Text (v1.0),300,500,1497,Johan Rols,Matthew Hamm,johan rols,1
 1998,The Chinese Christian Scroll Pelliot chinois 3847,Religious Text (v1.0),635,1000,1524,Daniel Sheridan,Matthew Hamm,daniel sheridan,1
-2000,"The Community Church of Apostles Nigeria and Oversea (COCANO), Ajegunle",Religious Group (v6),1933,2023,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
+2000,"The Community Church of Apostles Nigeria and Oversea (COCANO), Ajegunle",Religious Group (v6),1933,2023,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
 2001,The Book of Deuteronomy,Religious Text (v1.0),-700,-500,1380,Morganne Ottobre,Andrew Danielson,morganne ottobre,4
 2002,Mawangdui Laozi 馬王堆老子,Religious Text (v1.0),-221,-194,1195,Francesca Puglia,Matthew Hamm,francesca puglia,14
-2003,Nigerian Baptist Convention,Religious Group (v6),1914,2023,1526,Oyeyemi Oyekan,Adegbola Tolu Adefi,oyeyemi oyekan,4
-2006,New Life for All Nations Ministries,Religious Group (v6),1972,2023,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
-2008,(The beginning of the diligent and the end of the frugal) بداية المجتهد ونهاية المقتصد,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2003,Nigerian Baptist Convention,Religious Group (v6),1914,2023,1526,Oyeyemi Oyekan,Stephen Christopher,oyeyemi oyekan,4
+2006,New Life for All Nations Ministries,Religious Group (v6),1972,2023,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
+2008,(The beginning of the diligent and the end of the frugal) بداية المجتهد ونهاية المقتصد,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2009,Ancient Arcadians,Religious Group (v6),-800,300,1272,Thomas Alexander Husøy,Gino Canlas,thomas alexander husøy,2
 2010,Bektashi Tarika,Religious Group (v6),1240,2023,1520,Sofia Kane,Ian Randall,sofia kane,3
-2011,Scripture Union Nigeria,Religious Group (v6),1885,2023,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
+2011,Scripture Union Nigeria,Religious Group (v6),1885,2023,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
 2012,The Five Theological Orations of Gregory of Nazianzus (The Theologian),Religious Text (v1.0),379,381,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
 2016,الدولة الفاطمية Fatimid Dynasty,Religious Group (v6),909,1171,1244,Helmi Ghazouani,Julian Weideman,helmi ghazouani,18
-2021,The United Missionary Church of Africa,Religious Group (v6),1905,2023,1525,Olusegun Olawoyin,Adegbola Tolu Adefi,olusegun olawoyin,2
+2021,The United Missionary Church of Africa,Religious Group (v6),1905,2023,1525,Olusegun Olawoyin,Adegbola Tolu Adefi,olusegun olawoyin,3
 2023,الدولة الزيرية Zirid Dynasty,Religious Group (v6),971,1152,1244,Helmi Ghazouani,Julian Weideman,helmi ghazouani,18
 2025,"The Satisfaction of Souls and Words of the Wise concerning the scholars and righteous ones buried in Fez, by Muhammad ibn Ja'far al-Kattani",Religious Text (v1.0),1000,1898,1274,Ian VanderMeulen,Julian Weideman,ian vandermeulen,4
 2026,Heshang Gong 河上公 commentary on the Daodejing 道德经,Religious Text (v1.0),200,2023,1195,Francesca Puglia,Matthew Hamm,francesca puglia,14
 2027,Hizb-ut-Tahrir,Religious Group (v6),1953,2023,1516,Michele Benazzo,Julian Weideman,michele benazzo,1
 2028,Bulugh Al- Maram min Adillat Al- Ahkam,Religious Text (v1.0),1372,1449,1463,Muhammad  Jabir,Julian Weideman,muhammad jabir,1
-2029,كتاب تهافت الفلاسفة للغزالي,Religious Text (v1.0),1058,1111,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2029,كتاب تهافت الفلاسفة للغزالي,Religious Text (v1.0),1058,1111,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2031,الدولة الأغلبية The Aghlabid Dynasty,Religious Group (v6),800,909,1244,Helmi Ghazouani,Julian Weideman,helmi ghazouani,18
-2032,(The light of the rulers regarding what is best for them and on them) ضياء الحكام فيما لهم وعليهم من الأحكم,Religious Text (v1.0),1767,1828,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2032,(The light of the rulers regarding what is best for them and on them) ضياء الحكام فيما لهم وعليهم من الأحكم,Religious Text (v1.0),1767,1828,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2034,"The ""Mithras-Liturgy""",Religious Text (v1.0),300,399,1392,Kirsten Dzwiza,Caroline Arbuckle,kirsten dzwiza,11
 2038,"Cathars, Catharism, Albigenses, Albigensians, Cathari, Catharistae, ""Pure Christians""",Religious Group (v6),1000,1300,1422,John Gallagher,Ian Randall,john gallagher,5
 2039,Psalm 109,Religious Text (v1.0),-1000,50,1532,Jennifer Singletary,Andrew Danielson,jennifer singletary,2
-2040,(Condolences to the Al-Azhar community) المقدمة العزية للجماعة الأزهرية,Religious Text (v1.0),1752,1804,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2040,(Condolences to the Al-Azhar community) المقدمة العزية للجماعة الأزهرية,Religious Text (v1.0),1752,1804,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2041,PGM XXXVI (Greek ritual manual),Religious Text (v1.0),300,399,1392,Kirsten Dzwiza,Caroline Arbuckle,kirsten dzwiza,11
 2042,The Eighth Book Of Moses,Religious Text (v1.0),-300,399,1392,Kirsten Dzwiza,Caroline Arbuckle,kirsten dzwiza,11
 2044,P.Mich.inv. 593 (Coptic ritual manual),Religious Text (v1.0),300,699,1392,Kirsten Dzwiza,Caroline Arbuckle,kirsten dzwiza,11
@@ -955,64 +954,63 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 2048,الدولة الرستمية Rustamid Dynasty,Religious Group (v6),777,909,1534,Elhadi Bououchma,Julian Weideman,elhadi bououchma,2
 2051,Tibeto-Vietnamese Đạo Mẫu,Religious Group (v6),2022,2024,576,Stephen Christopher,Matthew Hamm,stephen christopher,6
 2052,Christ Way Ministries International,Religious Group (v6),1992,2023,1533,Enoch Gbadegesin,Adegbola Tolu Adefi,enoch gbadegesin,2
-2053,(Alert the unwary)تنبيه الغافلين,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
-2054,Christ Apostolic Church,Religious Group (v6),1918,2023,1537,Michael Akande,Adegbola Tolu Adefi,michael akande,1
+2053,(Alert the unwary)تنبيه الغافلين,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
+2054,Christ Apostolic Church,Religious Group (v6),1918,2023,1537,Michael Akande,Stephen Christopher,michael akande,1
 2055,An Akkadian Tamitu-Query,Religious Text (v1.0),-1800,-600,1352,Alan Lenzi,Jennifer Singletary,alan lenzi,2
 2057,Paskuwatti’s Ritual to Cure Sexual Dysfunction,Religious Text (v1.0),-1400,-1200,1539,Billie Collins,Jennifer Singletary,billie collins,1
-2059,(The Garden of Knowers)بستان العارفين,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2059,(The Garden of Knowers)بستان العارفين,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2061,OYA RELIGIOUS GROUP IN OYO,Religious Group (v6),1800,1900,1460,olusegun oladosu,Adegbola Tolu Adefi,olusegun oladosu,3
-2064,Sha'rawi interpretation of the Coran تفسير محمّد متولّي الشعراوي,Religious Text (v1.0),1911,1998,1227,Barhoumi Romdhane,Julian Weideman,barhoumi romdhane,5
-2069,L'ordre Soufi Qasimite Hadfite الطريقة الصوفية القاسميّة الهادفية,Religious Group (v6),1969,2022,1227,Barhoumi Romdhane,Julian Weideman,barhoumi romdhane,5
-2070,Overcomers Evangelical Mission International (Ori-Oke Asegun),Religious Group (v6),2003,2018,1451,Oluwasegun Aluko,Adegbola Tolu Adefi,oluwasegun aluko,4
+2064,Sha'rawi interpretation of the Coran تفسير محمّد متولّي الشعراوي,Religious Text (v1.0),1911,1998,1227,Romdhane Barhoumi,Julian Weideman,romdhane barhoumi,5
+2069,L'ordre Soufi Qasimite Hadfite الطريقة الصوفية القاسميّة الهادفية,Religious Group (v6),1969,2022,1227,Romdhane Barhoumi,Julian Weideman,romdhane barhoumi,5
+2070,Overcomers Evangelical Mission International (Ori-Oke Asegun),Religious Group (v6),2003,2018,1451,Oluwasegun Aluko,Stephen Christopher,oluwasegun aluko,4
 2071,"Songs of the Sage (4Q510, 4Q511)",Religious Text (v1.0),-30,30,1539,Joseph Angel,Jennifer Singletary,joseph angel,1
 2072,Unguja Ukuu Amulet Seal,Religious Text (v1.0),700,900,1375,Akshay Sarathi,Julian Weideman,akshay sarathi,2
 2074,"Revolutionary Mahdism and Resistance to Colonial Rule in the Sokoto Caliphate, 1905-1906",Religious Group (v6),1905,1906,1304,Jabir  Musa,Julian Weideman,jabir musa,16
-2075,Tafsir  Al-Jami' li Ahkam Al Coran par Al-Qurtubi تفسير الجامع لأحكام القرآن للقرطبي,Religious Text (v1.0),1214,1273,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2075,Tafsir  Al-Jami' li Ahkam Al Coran par Al-Qurtubi تفسير الجامع لأحكام القرآن للقرطبي,Religious Text (v1.0),1214,1273,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2076,Kizimkazi Dimbani Mosque Inscription,Religious Text (v1.0),1107,2023,1375,Akshay Sarathi,Julian Weideman,akshay sarathi,2
 2077,ضياء السياسات والفتاوى والنوازل مما هو في فروع الدين من المسائل,Religious Text (v1.0),1812,1828,1304,Jabir  Musa,Julian Weideman,jabir musa,16
-2078,"L'Interprétation du Coran ""Clés de l'Invisible"" تفسير ""مفاتيح الغيب""",Religious Text (v1.0),1149,1208,1227,Barhoumi Romdhane,Julian Weideman,barhoumi romdhane,5
-2079,(Jewels of meanings and fulfillment of wishes)جواهر المعاني و بلوغ الأماني,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2078,"L'Interprétation du Coran ""Clés de l'Invisible"" تفسير ""مفاتيح الغيب""",Religious Text (v1.0),1149,1208,1227,Romdhane Barhoumi,Julian Weideman,romdhane barhoumi,5
+2079,(Jewels of meanings and fulfillment of wishes)جواهر المعاني و بلوغ الأماني,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2080,Daily Communal Petitions (Tefillah/Amidah),Religious Text (v1.0),50,1000,1539,Ruth Langer,Jennifer Singletary,ruth langer,1
 2081,Ben Sira 36:1–22,Religious Text (v1.0),-200,100,1539,Benjamin Wright,Jennifer Singletary,benjamin wright,1
-2082,(The spears of the Merciful Party on the Throat of the Servants of the Merciful.) رماح حزب الرحيم على نحور حزب الرحيم,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
-2083,(The spirit of Morality)روح الأدب,Religious Text (v1.0),1900,1975,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2082,(The spears of the Merciful Party on the Throat of the Servants of the Merciful.) رماح حزب الرحيم على نحور حزب الرحيم,Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
+2083,(The spirit of Morality)روح الأدب,Religious Text (v1.0),1900,1975,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2084,MAITATSINE: NIGERIA'S BLOODY RELIGIOUS TERRORIST MOVEMENT,Religious Group (v6),1980,1985,1304,Jabir  Musa,Julian Weideman,jabir musa,16
 2085,الحصن الرصين في علم التصريف,Religious Text (v1.0),1766,1828,1304,Jabir  Musa,Julian Weideman,jabir musa,16
 2086,Mathnawi ma'nawi,Religious Text (v1.0),1462,2023,1540,Sabaheta Gačanin,Julian Weideman,sabaheta gačanin,1
-2087,"Al-Tabari’s interpretation of the Qur’an تفسير الطبري""جامع البيان في تأويل آي القرآن """,Religious Text (v1.0),839,923,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2087,"Al-Tabari’s interpretation of the Qur’an تفسير الطبري""جامع البيان في تأويل آي القرآن """,Religious Text (v1.0),839,923,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2088,مصباح الراوي في علم الحديث,Religious Text (v1.0),1766,1828,1304,Jabir  Musa,Julian Weideman,jabir musa,16
-2089,L'ordre Soufit karkariya en Tunisie الطريقة الكركرية في تونس,Religious Group (v6),1974,2023,1227,Barhoumi Romdhane,Julian Weideman,barhoumi romdhane,5
+2089,L'ordre Soufit karkariya en Tunisie الطريقة الكركرية في تونس,Religious Group (v6),1974,2023,1227,Romdhane Barhoumi,Julian Weideman,romdhane barhoumi,5
 2090,أسهل المدارك شرح إرشاد السالك في فقه إمام الأئمة مالك,Religious Text (v1.0),1892,1976,1304,Jabir  Musa,Julian Weideman,jabir musa,16
-2092,Interpretation of Imam Ibn Arafaتفسير الامام ابن عرفة الورغمّي,Religious Text (v1.0),1316,1401,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2092,Interpretation of Imam Ibn Arafaتفسير الامام ابن عرفة الورغمّي,Religious Text (v1.0),1316,1401,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2093,Papyrus PGM XII / pdm xii (Bilingual Greek-Demotic Ritual Manual),Religious Text (v1.0),300,350,1392,Kirsten Dzwiza,Caroline Arbuckle,kirsten dzwiza,11
 2094,Feathered Serpent's cult,Religious Group (v6),100,1521,1201,Bertrand Lobjois,Diana Moreiras,bertrand lobjois,2
 2097,منظو مة مصباح الراوي في علم الحديث-عبد الله بن فودي,Religious Text (v1.0),1766,1829,1304,Jabir  Musa,Julian Weideman,jabir musa,16
 2100,الدولة الزيانية Zayyanid Dynasty,Religious Group (v6),1235,1554,1534,Elhadi Bououchma,Julian Weideman,elhadi bououchma,2
-2101,"Le livre Fasl al-Maqal d'Ibn Rushd concernant le lien entre la sagesse et la charia""فصل المقال فيما بين الحكمة والشريعة من اتّصال",Religious Text (v1.0),1126,1198,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2101,"Le livre Fasl al-Maqal d'Ibn Rushd concernant le lien entre la sagesse et la charia""فصل المقال فيما بين الحكمة والشريعة من اتّصال",Religious Text (v1.0),1126,1198,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2102,"The Stele of Ieou (PGM V, 96-172)",Religious Text (v1.0),300,399,1392,Kirsten Dzwiza,Caroline Arbuckle,kirsten dzwiza,11
-2103,"(Revising the strong statement, an explanation of the chapter on hadith) تنقيح القول الحثيث شرح لباب الحديث",Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2103,"(Revising the strong statement, an explanation of the chapter on hadith) تنقيح القول الحثيث شرح لباب الحديث",Religious Text (v1.0),1804,1903,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2104,الطريقة التجانية في تونس ق18-ق19 ATARIKA TJENIA FI TOUNES  XVIII-XIXème siècle,Religious Group (v6),1700,1900,1550,ltaief zorgui,Julian Weideman,ltaief zorgui,16
-2111,Tsinburbura Traditional Religion,Religious Group (v6),700,1463,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2111,Tsinburbura Traditional Religion,Religious Group (v6),700,1463,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2112,Mengzi,Religious Text (v1.0),-323,-314,1548,Lok Chui Choo,Matthew Hamm,lok chui choo,1
-2114,Tijaniyyah Sufi Movement in North-Western Nigeria,Religious Group (v6),1837,1990,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
-2116,Qadiriyyah Movement in the Sokoto Caliphate.,Religious Group (v6),1804,1923,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2114,Tijaniyyah Sufi Movement in North-Western Nigeria,Religious Group (v6),1937,1978,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2118,Samaritan Hymn by Amram Dare,Religious Text (v1.0),200,1800,1539,Laura Lieber,Jennifer Singletary,laura lieber,1
 2120,تفسير رد الأذهان إلى معاني القرآن للشيخ أبوبكر غومي,Religious Text (v1.0),1924,1992,1304,Jabir  Musa,Julian Weideman,jabir musa,16
 2121,Believers in the Sanctity of Canute III Magnussøn,Religious Group (v6),1157,1200,1345,Svend Clausen,Ben Raffield,svend clausen,11
-2122,Jama'at Izalat al-Bid'ah wa Iqamat al-Sunnah (JIBWIS),Religious Group (v6),1978,2008,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2122,Jama'at Izalat al-Bid'ah wa Iqamat al-Sunnah (JIBWIS),Religious Group (v6),1978,2008,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2124,إراءة عرائس شموس فلك الحقائق العرفانية بأصابع حق ماهية التربية بالطريقة التجانية,Religious Text (v1.0),1934,2024,1550,ltaief zorgui,Julian Weideman,ltaief zorgui,16
 2125,الإسلام في نيجيريا والشيخ عثمان بن فوديو الفلاتي-أدم عبد الله الالوري,Religious Text (v1.0),1917,1992,1304,Jabir  Musa,Julian Weideman,jabir musa,16
-2126,Nasrul-lahi-li Fathi Society of Nigeria (NASFAT),Religious Group (v6),1984,2023,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2126,Nasrul-lahi-li Fathi Society of Nigeria (NASFAT),Religious Group (v6),1984,2023,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2128,Paulicians,Religious Group (v6),650,1700,1320,Ethan Schmidt,Ian Randall,ethan schmidt,10
-2129,Saint Thecla (acts of Paul and Thecla) and baptism,Religious Text (v1.0),1,2,1337,Zoe Tsiami,Ian Randall,zoe tsiami,2
+2129,Saint Thecla (acts of Paul and Thecla) and baptism,Religious Text (v1.0),1,200,1337,Zoe Tsiami,Ian Randall,zoe tsiami,2
 2130,The Danish Dominican Chronicle,Religious Text (v1.0),1220,1261,1345,Svend Clausen,Ben Raffield,svend clausen,11
 2131,Chimú Empire Religion,Religious Group (v6),900,1470,1198,Amedeo Sghinolfi,Diana Moreiras,amedeo sghinolfi,3
-2133,ANSAR-UD-DEEN SOCIETY OF NIGERIA,Religious Group (v6),1923,2000,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2133,ANSAR-UD-DEEN SOCIETY OF NIGERIA,Religious Group (v6),1923,2000,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2134,"The Paredros of Pnouthis, the Sacred Scribe (PGM I, 42-195)",Religious Text (v1.0),250,425,1392,Kirsten Dzwiza,Caroline Arbuckle,kirsten dzwiza,11
 2138,الجماعة الأحمدية الإسلامية في نيجيريا,Religious Group (v6),1916,2024,1304,Jabir  Musa,Julian Weideman,jabir musa,16
-2139,Shi'a Group in Nigeria,Religious Group (v6),1980,2020,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2139,Shi'a Group in Nigeria,Religious Group (v6),1980,2020,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2140,"St. John Chrysostom, Homilies On the Incomprehensible Nature of God",Religious Text (v1.0),347,407,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
-2141,(Ahl al-Sunnah Group for Preaching and Jihad)جماعة أهل السنة للدعوة والجهاد,Religious Group (v6),2002,2022,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2141,(Ahl al-Sunnah Group for Preaching and Jihad)جماعة أهل السنة للدعوة والجهاد,Religious Group (v6),2002,2022,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2143,City of God,Religious Text (v1.0),410,426,1128,Joshua Schachterle,Ian Randall,joshua schachterle,6
 2146,Maruyamakyō,Religious Group (v6),1870,2024,1557,Avery Morrow,Stephen Christopher,avery morrow,1
 2147,الدولة الحفصية Hafsid Dynasty,Religious Group (v6),1229,1574,1244,Helmi Ghazouani,Julian Weideman,helmi ghazouani,18
@@ -1028,22 +1026,22 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 2170,Liber Pontificalis,Religious Text (v1.0),450,1500,1320,Ethan Schmidt,Ian Randall,ethan schmidt,10
 2173,"Irenaeus of Lyons, ""Against Heresies""",Religious Text (v1.0),130,202,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
 2177,The Covenant Ceremony in the Community Rule (1QS),Religious Text (v1.0),-100,0,1539,Jennifer Singletary,Jennifer Singletary,jennifer singletary,2
-2178,Aladura Christianity in Nigeria,Religious Group (v6),1918,2023,1451,Oluwasegun Aluko,Adegbola Tolu Adefi,oluwasegun aluko,4
+2178,Aladura Christianity in Nigeria,Religious Group (v6),1918,2023,1451,Oluwasegun Aluko,Stephen Christopher,oluwasegun aluko,4
 2180,Cao Đài,Religious Group (v6),1921,2024,520,William Noseworthy,William Noseworthy,william noseworthy,6
 2181,Communal Petitions for Days of the Week: Prayer for Friday (4Q504),Religious Text (v1.0),-150,70,1567,Daniel Falk,Jennifer Singletary,daniel falk,1
 2183,"Gregory of Nyssa ""On the Soul and the Resurrection""",Religious Text (v1.0),335,394,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
 2187,1 Samuel 2:1-10,Religious Text (v1.0),-900,-500,1564,Taylor Gray,Jennifer Singletary,taylor gray,1
 2189,"Epiphanius of Salamis (Cyprus), ""Panarion""",Religious Text (v1.0),374,377,1170,Lampros Alexopoulos,Ian Randall,lampros alexopoulos,26
-2190,Ezra 9,Religious Text (v1.0),-400,350,1561,Rodney Werline,Jennifer Singletary,rodney werline,1
+2190,Ezra 9,Religious Text (v1.0),-400,-350,1561,Rodney Werline,Jennifer Singletary,rodney werline,1
 2191,Two Aramaic Mortuary Stelae from Nerab,Religious Text (v1.0),-700,-700,1564,Samuel Boyd,Jennifer Singletary,samuel boyd,1
-2194,The Redeemed Christian Church of God,Religious Group (v6),1952,2023,1525,Olusegun Olawoyin,Adegbola Tolu Adefi,olusegun olawoyin,2
+2194,The Redeemed Christian Church of God,Religious Group (v6),1952,2023,1525,Olusegun Olawoyin,Adegbola Tolu Adefi,olusegun olawoyin,3
 2196,Balaam Inscription from Tell Deir ‘Allā,Religious Text (v1.0),-850,-750,1379,Matthew Saunders,Andrew Danielson,matthew saunders,4
 2198,Katumuwa Stele from Sam'al,Religious Text (v1.0),-900,-700,1379,Matthew Saunders,Andrew Danielson,matthew saunders,4
 2199,"Prayer for Vengeance against Mariam, Kallinikos, and Others",Religious Text (v1.0),401,500,1577,Korshi Dosoo,Jennifer Singletary,korshi dosoo,1
 2200,The Roman Catholic Mission in Nigeria,Religious Group (v6),1480,2024,1568,Joseph Ajayi,Adegbola Tolu Adefi,joseph ajayi,1
 2203,Huang-Lao Daoism,Religious Group (v6),-476,220,1574,Thomas Michael,Matthew Hamm,thomas michael,2
 2208,The Book of Judith,Religious Text (v1.0),-160,80,1247,Joseph Scales,Andrew Danielson,joseph scales,1
-2209,The Church of Nigeria Anglican Communion,Religious Group (v6),1842,2024,1584,Peter Adelaja Oyebanjo,Adegbola Tolu Adefi,peter adelaja oyebanjo,1
+2209,The Church of Nigeria Anglican Communion,Religious Group (v6),1842,2024,1584,Peter Adelaja Oyebanjo,Adegbola Tolu Adefi,peter adelaja oyebanjo,3
 2210,Living Faith Church Worldwide,Religious Group (v6),1981,2024,1533,Enoch Gbadegesin,Adegbola Tolu Adefi,enoch gbadegesin,2
 2214,Tiwanaku Religion,Religious Group (v6),600,1000,1585,Erik Marsh,Diana Moreiras,erik marsh,2
 2219,Heart Sūtra,Religious Text (v1.0),350,2024,1581,Weiyu Lin,Matthew Hamm,weiyu lin,2
@@ -1051,11 +1049,11 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 2221,A Votive Inscription to Hathor/Baʿalat,Religious Text (v1.0),-1850,-1500,1565,Aren Wilson-Wright,Jennifer Singletary,aren wilson-wright,1
 2224,Graffiti and Inscriptions from Roman Palestine,Religious Text (v1.0),160,500,1591,Karen Stern,Jennifer Singletary,karen stern,1
 2225,"Culdees, Céli Dé, Céili Dé, Céle Dé,  ""Clients of God"", ""Servants of God"", ""Spouses of God"", ""Companions of God"", Kelidei, Kaledei; Céile Dé",Religious Group (v6),700,1100,1422,John Gallagher,Ian Randall,john gallagher,5
-2228,Church of God Mission,Religious Group (v6),1972,2024,1526,Oyeyemi Oyekan,Adegbola Tolu Adefi,oyeyemi oyekan,4
+2228,Church of God Mission,Religious Group (v6),1972,2024,1526,Oyeyemi Oyekan,Stephen Christopher,oyeyemi oyekan,4
 2231,جواهر المعاني وبلوغ الأماني,Religious Text (v1.0),1798,2024,1550,ltaief zorgui,Julian Weideman,ltaief zorgui,16
 2232,"Lollards, Lollard, the Lollard movement, Lollardism,  Lollardy, Wycliffites",Religious Group (v6),1350,1500,1422,John Gallagher,Ian Randall,john gallagher,5
 2233,The Way of Former Heaven (Xiantiandao 先天道),Religious Group (v6),1734,2024,1595,Nikolas Broy,Matthew Hamm,nikolas broy,3
-2236,الرّسالة المفصّلة لأحوال المتعلّمين وأحكام المعلّمين والمتعلّمين لأبي الحسن  علي القابسي,Religious Text (v1.0),935,1012,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2236,الرّسالة المفصّلة لأحوال المتعلّمين وأحكام المعلّمين والمتعلّمين لأبي الحسن  علي القابسي,Religious Text (v1.0),935,1012,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2237,"Order of Preachers, Dominicans, Friars Preachers, Black Friars, Jacobins",Religious Group (v6),1217,2024,1422,John Gallagher,Ian Randall,john gallagher,5
 2238,XX ــــــــ    ـق  XVIII   الطريقة التجانية في الجزائر :ق,Religious Group (v6),1700,2000,1550,ltaief zorgui,Julian Weideman,ltaief zorgui,16
 2239,Chaco Culture,Religious Group (v6),800,1200,1541,Robert Weiner,Diana Moreiras,robert weiner,1
@@ -1069,16 +1067,16 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 2248,الدولة المرادية في تونس The Muradid Dynasty in Tunisia,Religious Group (v6),1631,1702,1244,Helmi Ghazouani,Julian Weideman,helmi ghazouani,18
 2255,Dongxiang,Religious Group (v6),1340,2024,1527,Jonathan Ouellet,Julian Weideman,jonathan ouellet,3
 2256,الطريقة الرحمانية في الجزائر  ق18-ق20,Religious Group (v6),1700,2000,1550,ltaief zorgui,Julian Weideman,ltaief zorgui,16
-2258,"Livre  des Règle  de conduite des maîtres كتاب "" آداب المعلّمين  "" محمد ابن سحنون""",Religious Text (v1.0),817,870,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2258,"Livre  des Règle  de conduite des maîtres كتاب "" آداب المعلّمين  "" محمد ابن سحنون""",Religious Text (v1.0),817,870,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2262,Le Commencement et la Fin البداية والنهاية de Ibn Kathir لابن كثير,Religious Text (v1.0),1301,1373,1225,Ali Makhlabi,Julian Weideman,ali makhlabi,20
-2263,"lettre au disciple Ayyuha-l-walad par Al Ghazâlî رسالة ""ايّها الولد لأبي حامد الغزالي",Religious Text (v1.0),1058,1111,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
-2264,Puritans,Religious Group (v6),1560,1720,1560,Bethany Henderson,M. Willis Monroe,bethany henderson,5
+2263,"lettre au disciple Ayyuha-l-walad par Al Ghazâlî رسالة ""ايّها الولد لأبي حامد الغزالي",Religious Text (v1.0),1058,1111,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
+2264,Puritanism,Religious Group (v6),1560,1720,1560,Bethany Henderson,M. Willis Monroe,bethany henderson,5
 2265,القرآن الكريم Le Noble Coran,Religious Text (v1.0),610,2024,1225,Ali Makhlabi,Julian Weideman,ali makhlabi,20
 2266,Yangsheng Daoism from Laozi to Ge Hong,Religious Group (v6),-571,343,1574,Thomas Michael,Matthew Hamm,thomas michael,2
 2271,The Gideons International in Ngeria,Religious Group (v6),1964,2024,1601,Abimbola Adesoji,Adegbola Tolu Adefi,abimbola adesoji,1
-2272,Abou Hamid Al-Ghazali:   Le livre d'Al-Jam Al-Awam sur la science de la théologie الجام العوام عن علم الكلام,Religious Text (v1.0),1058,1111,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2272,Abou Hamid Al-Ghazali:   Le livre d'Al-Jam Al-Awam sur la science de la théologie الجام العوام عن علم الكلام,Religious Text (v1.0),1058,1111,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2273,Yuan divination schools,Religious Group (v6),1291,1368,1603,Qiao Yang,Matthew Hamm,qiao yang,1
-2274,Ìjọ Àdìmúlà (An Institutionalised Indigenous Religious Movement in Yorubaland,Religious Group (v6),1920,2023,1602,Ebenezer Elesemoyo,Adegbola Tolu Adefi,ebenezer elesemoyo,2
+2274,Ìjọ Àdìmúlà (An Institutionalised Indigenous Religious Movement in Yorubaland,Religious Group (v6),1920,2023,1602,Ebenezer Elesemoyo,Adegbola Tolu Adefi,ebenezer elesemoyo,3
 2276,Western Zhou (1045 BCE - 771 BCE),Religious Group (v6),-1045,-771,917,Dong Wang,Matthew Hamm,dong wang,1
 2277,Western Zhou Bronze Inscriptions (Xi Zhou jinwen 西周金文),Religious Text (v1.0),-1046,-771,1195,Francesca Puglia,Matthew Hamm,francesca puglia,14
 2278,الطريقة القادرية البودشيشية في المغرب الأقصى,Religious Group (v6),1700,2024,1550,ltaief zorgui,Julian Weideman,ltaief zorgui,16
@@ -1089,7 +1087,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 2284,Tarascan Religion,Religious Group (v6),1300,1522,1217,José Luis Punzo Díaz,Diana Moreiras,josé luis punzo díaz,1
 2285,Enki and Ninḫursaĝa,Religious Text (v1.0),-1900,-1600,1468,Isabel Gomes de Almeida,Andrew Danielson,isabel gomes de almeida,5
 2286,Religious Practices of the Valdivians during Ecuador's Early Formative Period,Religious Group (v6),-3500,-1300,1608,Florencio Delgado-Espinoza,Diana Moreiras,florencio delgado-espinoza,1
-2287,Cara,Religious Group (v6),950,1532,1587,Ryan Hechler,Lauren Griffin,ryan hechler,1
+2287,Cara,Religious Group (v6),950,1532,1587,Ryan Hechler,Lauren Griffin,ryan hechler,3
 2290,الطريقة القادرية في مصر ق13م-ق21م,Religious Group (v6),1200,2024,1550,ltaief zorgui,Julian Weideman,ltaief zorgui,16
 2294,Baopuzi neipian 抱朴子內篇,Religious Text (v1.0),220,330,761,Lana Ko,Matthew Hamm,lana ko,2
 2295,Nergal and Ereškigal,Religious Text (v1.0),-1600,-500,1468,Isabel Gomes de Almeida,Andrew Danielson,isabel gomes de almeida,5
@@ -1097,28 +1095,28 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 2297,Waldensians (Waldenses),Religious Group (v6),1173,1699,1560,Bethany Henderson,M. Willis Monroe,bethany henderson,5
 2298,The Baal Cycle,Religious Text (v1.0),-1400,-1350,1280,Ryan Schroeder,Andrew Danielson,ryan schroeder,2
 2299,الحشاشين  ق11-ق13   =   Assassins   XI-XIII,Religious Group (v6),1100,1300,1550,ltaief zorgui,Julian Weideman,ltaief zorgui,16
-2301,Kaloutsiani Mosque,Religious Group (v6),1600,2024,1578,Theodoros Tzanatos,Megan Daniels,theodoros tzanatos,4
+2301,Kaloutsiani Mosque,Religious Group (v6),1600,2024,1578,Theodoros Tzanatos,Saqib H. Khateeb,theodoros tzanatos,4
 2302,Casma-Sechín Culture Religion,Religious Group (v6),-3400,-1800,1586,Yuriko Garcia Ortiz,Diana Moreiras,yuriko garcia ortiz,4
 2308,الفتح العربي الإسلامي للأندلس The Arab-Islamic Conquest of the Iberian Peninsula,Religious Group (v6),711,726,1244,Helmi Ghazouani,Julian Weideman,helmi ghazouani,18
 2309,الدولة الأموية بالأندلس The Umayyad Dynasty in the Iberian Peninsula,Religious Group (v6),756,1031,1244,Helmi Ghazouani,Julian Weideman,helmi ghazouani,18
-2312,The philosophical system of 'Ubuntu' in Southern Africa,Religious Group (v6),-1800,2024,1436,Peter Masvotore,Adegbola Tolu Adefi,peter masvotore,2
+2312,The philosophical system of 'Ubuntu' in Southern Africa,Religious Group (v6),1800,2024,1436,Peter Masvotore,Adegbola Tolu Adefi,peter masvotore,2
 2313,Dungan people,Religious Group (v6),600,2024,1527,Jonathan Ouellet,Julian Weideman,jonathan ouellet,3
 2320,Sanjiejiao (三階教),Religious Group (v6),500,800,1614,Ngoc Tho Nguyen,Matthew Hamm,ngoc tho nguyen,3
 2321,Falungong 法輪功 (Falun Gong) / Falun Dafa 法輪大法,Religious Group (v6),1992,2024,1595,Nikolas Broy,Matthew Hamm,nikolas broy,3
-2322,الدّولة الأمويّة في المشرق  بين662 م و750م (The Umayyad State in the Mashriq from 662 to 750),Religious Group (v6),661,750,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2322,الدّولة الأمويّة في المشرق  بين662 م و750م (The Umayyad State in the Mashriq from 662 to 750),Religious Group (v6),661,750,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2324,"Justice and Development Party (PJD), Morocco",Religious Group (v6),1970,2024,1274,Ian VanderMeulen,Julian Weideman,ian vandermeulen,4
 2325,"Outer alchemy (外丹, waidan)",Religious Group (v6),-200,900,1614,Ngoc Tho Nguyen,Matthew Hamm,ngoc tho nguyen,3
-2327,ỌBÀTÁLA RELIGIOUS GROUP AMONG THE YORUBA OF ILÉ-IFẸ̀,Religious Group (v6),1900,2024,1602,Ebenezer Elesemoyo,Adegbola Tolu Adefi,ebenezer elesemoyo,2
+2327,ỌBÀTÁLA RELIGIOUS GROUP AMONG THE YORUBA OF ILÉ-IFẸ̀,Religious Group (v6),1900,2024,1602,Ebenezer Elesemoyo,Adegbola Tolu Adefi,ebenezer elesemoyo,3
 2328,Church of Almighty God (Quannengshen jiaohui 全能神教會) / Eastern Lightning (Dongfang shandian 東方閃電),Religious Group (v6),1991,2024,1595,Nikolas Broy,Matthew Hamm,nikolas broy,3
 2329,Hòa Hảo,Religious Group (v6),1937,2024,1616,Nhung Lu Rots,William Noseworthy,nhung lu rots,1
-2330,Evangelical Church Winning All,Religious Group (v6),1893,2024,1526,Oyeyemi Oyekan,Adegbola Tolu Adefi,oyeyemi oyekan,4
-2331,الدولة العباسيبّة في المشرق  من 750 م الى 1517 م (The Abbasid State in the Mashriq from 750 to 1517),Religious Group (v6),750,1517,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2330,Evangelical Church Winning All,Religious Group (v6),1893,2024,1526,Oyeyemi Oyekan,Stephen Christopher,oyeyemi oyekan,4
+2331,الدولة العباسيبّة في المشرق  من 750 م الى 1517 م (The Abbasid State in the Mashriq from 750 to 1517),Religious Group (v6),750,1517,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2332,Religion in the Minaean kingdom,Religious Group (v6),-800,50,1609,Irene Rossi,Andrew Danielson,irene rossi,1
 2333,Sōka Gakkai (創価学会),Religious Group (v6),1930,2024,1612,Ralph H. Craig III,Kaitlyn Ugoretz,ralph h. craig iii,1
 2335,The Seventh-day Adventist Church in Nigeria,Religious Group (v6),1914,2024,1618,Olabode Omotosho,Adegbola Tolu Adefi,olabode omotosho,1
 2337,Inca,Religious Group (v6),1350,1533,1619,Darryl Wilkinson,Diana Moreiras,darryl wilkinson,1
-2338,Enūma eliš,Religious Text (v1.0),-1200,550,1468,Isabel Gomes de Almeida,Andrew Danielson,isabel gomes de almeida,5
-2339,Yorùbá Traditional Religion,Religious Group (v6),1100,2024,1526,Oyeyemi Oyekan,Adegbola Tolu Adefi,oyeyemi oyekan,4
+2338,Enūma eliš,Religious Text (v1.0),-1200,-550,1468,Isabel Gomes de Almeida,Andrew Danielson,isabel gomes de almeida,5
+2339,Yorùbá Traditional Religion,Religious Group (v6),1100,2024,1526,Oyeyemi Oyekan,Stephen Christopher,oyeyemi oyekan,4
 2341,The Totonacapan Culture-Religion,Religious Group (v6),600,1521,1221,Israel Elizalde Mendez,Diana Moreiras,israel elizalde mendez,1
 2342,Ugaritic Ba'lu Cycle,Religious Text (v1.0),-1350,-1200,1379,Matthew Saunders,Andrew Danielson,matthew saunders,4
 2344,Sican Culture religion,Religious Group (v6),900,1200,1586,Yuriko Garcia Ortiz,Diana Moreiras,yuriko garcia ortiz,4
@@ -1132,7 +1130,7 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 2356,"Popol Vuh, El libro de la estera, El libro del consejo",Religious Text (v1.0),1500,1600,1626,Nelda Issa Marengo Camacho,Diana Moreiras,nelda issa marengo camacho,1
 2360,Toltecas,Religious Group (v6),600,1200,1598,Blanca Paredes Gudiño,Diana Moreiras,blanca paredes gudiño,1
 2361,Mississippian Religion,Religious Group (v6),1000,1700,1542,David Dye,Diana Moreiras,david dye,1
-2362,الدّولة السلجوقيّة(1037 م - 1194م),Religious Group (v6),1037,1194,1268,Bou Ali Malika,Julian Weideman,bou ali malika,15
+2362,الدّولة السلجوقيّة(1037 م - 1194م),Religious Group (v6),1037,1194,1268,Malika Bou Ali,Julian Weideman,malika bou ali,15
 2363,"L'ordre Soufi Tunisien ""al-Hasaniyya"" الطريقة الحسنية التونسية",Religious Group (v6),1940,2024,1225,Ali Makhlabi,Julian Weideman,ali makhlabi,20
 2365,Moriscos,Religious Group (v6),1502,1614,1560,Bethany Henderson,M. Willis Monroe,bethany henderson,5
 2366,Islam in Hausaland,Religious Group (v6),1500,2024,1569,Abdul mumin Alawiye,Julian Weideman,abdul mumin alawiye,2
@@ -1144,34 +1142,31 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 2375,"Quakers in Barbados, 1655-1780",Religious Group (v6),1655,1780,1628,Janet Mills,M. Willis Monroe,janet mills,3
 2376,"Baptists in Jamaica, 1780-1832",Religious Group (v6),1780,1832,1628,Janet Mills,M. Willis Monroe,janet mills,3
 2418,Nasca Culture Religion,Religious Group (v6),100,800,1586,Yuriko Garcia Ortiz,Diana Moreiras,yuriko garcia ortiz,4
-2419,Ecumenical Patriarchate,Religious Group (v6),330,2024,1578,Theodoros Tzanatos,Megan Daniels,theodoros tzanatos,4
-2420,Evangelistria of Kipseli Arta,Religious Group (v6),1690,2024,1578,Theodoros Tzanatos,Megan Daniels,theodoros tzanatos,4
+2419,Ecumenical Patriarchate,Religious Group (v6),330,2024,1578,Theodoros Tzanatos,Saqib H. Khateeb,theodoros tzanatos,4
+2420,Evangelistria of Kipseli Arta,Religious Group (v6),1690,2024,1578,Theodoros Tzanatos,Saqib H. Khateeb,theodoros tzanatos,4
 2426,Chavin Culture Religion,Religious Group (v6),-1300,-500,1586,Yuriko Garcia Ortiz,Diana Moreiras,yuriko garcia ortiz,4
 2428,Navayana Buddhism,Religious Group (v6),1956,2024,362,Rohini Shukla,Travis Chilcott,rohini shukla,2
-2429,Vyliza Monastery,Religious Group (v6),1676,2024,1578,Theodoros Tzanatos,Megan Daniels,theodoros tzanatos,4
+2429,Vyliza Monastery,Religious Group (v6),1676,2024,1578,Theodoros Tzanatos,Saqib H. Khateeb,theodoros tzanatos,4
 2433,Hellenistic Religion in the Seleucid Empire,Religious Group (v6),-312,-64,1371,Eduardo García-Molina,Gino Canlas,eduardo garcía-molina,1
-2436,السراج في علم الفلك والأبراج  (A Lamp in the knowledge of Astronomy and Constellations),Religious Text (v1.0),-1804,1875,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2436,السراج في علم الفلك والأبراج  (A Lamp in the knowledge of Astronomy and Constellations),Religious Text (v1.0),1804,1875,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
 2445,Priesthoods in Ptolemaic Thebes (Luxor),Religious Group (v6),-400,-30,1620,Lauren Dogaer,Caroline Arbuckle,lauren dogaer,2
 2450,Cherokee Nation,Religious Group (v6),1794,1907,1648,Ashley Farwell,M. Willis Monroe,ashley farwell,5
-2451,Ethiopian Orthodox Tewahedo Church,Religious Group (v6),328,2024,1445,Adegbola Tolu Adefi,Julian Weideman,adegbola tolu adefi,11
+2451,Ethiopian Orthodox Tewahedo Church,Religious Group (v6),328,2024,1445,Adegbola Tolu Adefi,Lauren Griffin,adegbola tolu adefi,11
 2453,The Otomi,Religious Group (v6),-5000,1519,1660,Edmundo Maza Aceves,Diana Moreiras,edmundo maza aceves,4
 2455,New Orleans Voodoo,Religious Group (v6),1800,1900,1648,Ashley Farwell,M. Willis Monroe,ashley farwell,5
 2456,African American Enslaved,Religious Group (v6),1800,1900,1648,Ashley Farwell,M. Willis Monroe,ashley farwell,5
 2457,Navajo also known as Dine,Religious Group (v6),1800,1900,1648,Ashley Farwell,M. Willis Monroe,ashley farwell,5
 2458,Lakota,Religious Group (v6),1800,1900,1648,Ashley Farwell,M. Willis Monroe,ashley farwell,5
 2464,Philippine Catholicism,Religious Group (v6),1898,1946,1651,Dezarie Aragon,William Noseworthy,dezarie aragon,1
-2482,Kala-Kato (Qur'anists),Religious Group (v6),1980,2000,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
-2483,Malanda Ma Croix Koma,Religious Group (v6),1964,1971,734,Sandry Matondo,Akshay Sarathi,sandry matondo,5
-2484,Simon Kimbangu,Religious Group (v6),1921,1951,734,Sandry Matondo,Akshay Sarathi,sandry matondo,5
-2485,Matswanism,Religious Group (v6),1899,1942,734,Sandry Matondo,Akshay Sarathi,sandry matondo,5
-2486,Ngunzanism,Religious Group (v6),1706,2024,734,Sandry Matondo,Akshay Sarathi,sandry matondo,5
-2487,Ismailis in Pakistan,Religious Group (v6),1947,2024,1675,Hinna Hussain,Julian Weideman,hinna hussain,2
+2482,Kala-Kato (Qur'anists),Religious Group (v6),1980,2026,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
+2487,Ismailis in Pakistan,Religious Group (v6),1947,2024,1675,Hinna Hussain,Saqib H. Khateeb,hinna hussain,3
 2488,Zhuangzi 莊子,Religious Text (v1.0),-350,-221,1679,Davide Andrea Zappulli,Matthew Hamm,davide andrea zappulli,1
 2490,Wu Zetian's State Buddhism,Religious Group (v6),660,705,1581,Weiyu Lin,Matthew Hamm,weiyu lin,2
 2491,P. Survey 61: Rules of a Priestly Association,Religious Text (v1.0),-109,-106,1620,Lauren Dogaer,Caroline Arbuckle,lauren dogaer,2
 2492,Tendai Buddhism,Religious Group (v6),800,2025,1662,Tanya Brittain,Kaitlyn Ugoretz,tanya brittain,1
 2496,Vietnamese popular religion,Religious Group (v6),0,2025,1614,Ngoc Tho Nguyen,Matthew Hamm,ngoc tho nguyen,3
 2503,Cuthean Legend of Narām-Sîn,Religious Text (v1.0),-1900,-600,1690,Jinyan Wang,M. Willis Monroe,jinyan wang,2
+2506,Ismailis in Canada,Religious Group (v6),1970,2024,1675,Hinna Hussain,Saqib H. Khateeb,hinna hussain,3
 2508,Wari Religion,Religious Group (v6),600,1100,1585,Erik Marsh,Diana Moreiras,erik marsh,2
 2509,The Rarámuri,Religious Group (v6),700,1580,1660,Edmundo Maza Aceves,Diana Moreiras,edmundo maza aceves,4
 2518,Mauritius,Religious Group (v6),2019,2025,1706,Nachita Rosun,Hillary Lenfesty,nachita rosun,1
@@ -1179,10 +1174,24 @@ entry_id,entry_name,poll_name,year_from,year_to,expert_id,expert_name,editor_nam
 2526,The Chontal Maya (Yoko t’anob),Religious Group (v6),250,1521,1660,Edmundo Maza Aceves,Diana Moreiras,edmundo maza aceves,4
 2528,Phoenician Punic Religion,Religious Group (v6),-1150,200,1041,Giuseppe Minunno,Megan Daniels,giuseppe minunno,2
 2548,Turkana religious practices,Religious Group (v6),1800,2025,1722,Mary Ngikadelio Longor,Hillary Lenfesty,mary ngikadelio longor,1
-2564,Shugendō 修験道 - The Way of Ascetic Practice,Religious Group (v6),7,21,1689,Josko Kozic,Kaitlyn Ugoretz,josko kozic,1
+2564,Shugendō 修験道 - The Way of Ascetic Practice,Religious Group (v6),650,2025,1689,Josko Kozic,Kaitlyn Ugoretz,josko kozic,1
 2567,Zahiriyyah [in the Iberian Peninsula],Religious Group (v6),900,1400,1728,Saqib H. Khateeb,Julian Weideman,saqib h. khateeb,1
-2569,Focus Humanitarian Assistance (FOCUS),Religious Group (v6),1995,2025,1675,Hinna Hussain,Julian Weideman,hinna hussain,2
+2569,Focus Humanitarian Assistance (FOCUS),Religious Group (v6),1995,2025,1675,Hinna Hussain,Saqib H. Khateeb,hinna hussain,3
 2578,The Epic of Anzû,Religious Text (v1.0),-1900,-90,1690,Jinyan Wang,M. Willis Monroe,jinyan wang,2
 2585,Book of Caverns,Religious Text (v1.0),-1295,-1069,934,Dawn Power,Caroline Arbuckle,dawn power,1
 2590,Quirigua Ceremonial Center,Religious Group (v6),426,810,1732,Erlend Johnson,Marijke Stoll,erlend johnson,1
-2614,فيضة (An Overflow of Spiritual Grace),Religious Group (v6),1960,2025,1472,Bilyaminu Muhammad,Courtney Fitzsimmons,bilyaminu muhammad,28
+2591,Diasporic Jainism in North America,Religious Group (v6),1965,2025,1721,Aashi Jain,Rohini Shukla,aashi jain,1
+2614,فيضة (An Overflow of Spiritual Grace),Religious Group (v6),1960,2025,1472,Bilyaminu Muhammad,Saqib H. Khateeb,bilyaminu muhammad,27
+2688,Anastenaria,Religious Group (v6),1900,2000,432,Dimitris Xygalatas,M. Willis Monroe,dimitris xygalatas,1
+2733,Alexandrian Wicca,Religious Group (v6),1960,2025,1841,Julia Phillips,Sarah Harvey,julia phillips,1
+2748,Mescalero Apache,Religious Group (v6),1200,2026,1587,Ryan Hechler,Lauren Griffin,ryan hechler,3
+2750,Caddo,Religious Group (v6),800,2026,1587,Ryan Hechler,Lauren Griffin,ryan hechler,3
+2858,Kingsway International Christian Center,Religious Group (v6),1992,2026,1584,Peter Adelaja Oyebanjo,Adegbola Tolu Adefi,peter adelaja oyebanjo,3
+2893,Ifa Religious Group in Ibadan,Religious Group (v6),1992,2026,1364,Abimbola Christianah Ayegboyin,Adegbola Tolu Adefi,abimbola christianah ayegboyin,1
+2896,Iyamopo Goddess of Igbeti,Religious Group (v6),1800,2026,1525,Olusegun Olawoyin,Adegbola Tolu Adefi,olusegun olawoyin,3
+2902,Agemo Traditional Religious Group,Religious Group (v6),1700,2026,1584,Peter Adelaja Oyebanjo,Adegbola Tolu Adefi,peter adelaja oyebanjo,3
+2905,Orisa Popo Religious Group,Religious Group (v6),1601,2025,1602,Ebenezer Elesemoyo,Adegbola Tolu Adefi,ebenezer elesemoyo,3
+2906,State Shinto,Religious Group (v6),1868,1945,879,Kaitlyn Ugoretz,Matthew Hamm,kaitlyn ugoretz,4
+2907,Engishiki,Religious Text (v1.0),905,1868,879,Kaitlyn Ugoretz,Matthew Hamm,kaitlyn ugoretz,4
+2935,Religious Inscriptions from Roman Palmyra,Religious Text (v1.0),-44,280,1014,Aleksandra Kubiak-Schneider,Andrew Danielson,aleksandra kubiak-schneider,1
+2954,Kojiki,Religious Text (v1.0),711,712,879,Kaitlyn Ugoretz,Matthew Hamm,kaitlyn ugoretz,4

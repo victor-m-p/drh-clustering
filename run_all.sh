@@ -32,8 +32,11 @@ step() {  # step <folder> <file> [args]: run one script or document inside its f
 }
 
 preprocessing() {
-  # unzip the DRH tables once (the zip is tracked, the csv files are not)
-  if [ ! -f data/sccsrv3/answerset.csv ]; then unzip -oq data/sccsrv3/drh_tables.zip -d data/sccsrv3; fi
+  # unzip the DRH tables once (the zips are tracked, the csv files are not): DATA_DIR and TAGS_V3_DIR in constants.py
+  local data
+  for data in data/sccsrv4 data/sccsrv3; do
+    if [ ! -f "$data/answerset.csv" ]; then unzip -oq "$data/drh_tables.zip" -d "$data"; fi
+  done
   step preprocessing 1_curate_answers.py
   step preprocessing 2_curate_covariates.py
   step preprocessing 3_code_traditions.py
@@ -53,7 +56,6 @@ temporal() {
 
 relations() {
   step relations 1_lca.Rmd
-  step relations 2_lca_profiles.py
   step relations 3_lca_time.py 3
   step relations 4_mirt.Rmd
   step relations 5_ising.Rmd

@@ -167,7 +167,7 @@ diagnostics <- map_dfr(c(names(models), "main_ungrouped"), function(m) {
 
 ## Tables S3-S5: slopes per model
 
-Per question: the average of the region slopes (mean [95% interval]) and P(> 0), each region's slope, the expert SD,
+Per question: the average of the region slopes (mean [95% interval]) and its PP, each region's slope, the expert SD,
 and the Abrahamic or text coefficient. Log-odds; slopes per 1,000 years.
 
 ```{r tables_slopes}
@@ -180,7 +180,7 @@ slopes_table <- function(m) {
     pivot_wider(names_from = region, values_from = value)
   p_average <- e |>
     filter(parameter == "slope", region == "average") |>
-    transmute(question, p_positive = round(p_positive, 3))
+    transmute(question, pp = round(pp, 2))
   other <- e |>
     filter(parameter != "slope") |>
     mutate(value = interval(mean, lower, upper)) |>
@@ -189,7 +189,7 @@ slopes_table <- function(m) {
   slopes |>
     left_join(p_average, by = "question") |>
     left_join(other, by = "question") |>
-    relocate(p_positive, .after = average) |>
+    relocate(pp, .after = average) |>
     arrange(match(question, all_questions))
 }
 write_csv(slopes_table("main"), "tables/s3_slopes_main.csv")

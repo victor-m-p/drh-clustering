@@ -23,7 +23,7 @@ The starts are run one at a time: poLCA sometimes stops with a numerical error, 
 Packages are labelled S{c}A, S{c}B, ... by the median start year of their groups (A = earliest).
 
 Writes to `data/lca/`: `selection.csv`, `theta_c{2-5}.csv` (first row = package shares) and `q_c{2-5}.csv` (P(package)
-per group). The figures are drawn by `2_lca_profiles.py` and `3_lca_time.py`. Run from inside `relations/`. The starts are
+per group). Draws the package profiles (`fig/lca/profiles_c{2-5}.png`, at the end); the time plot is drawn by `3_lca_time.py`. Run from inside `relations/`. The starts are
 saved in `fits/lca/` and rerun when the input changes (`fits_dir()` in `common.R`).
 
 ```{r setup, message = FALSE}
@@ -121,4 +121,50 @@ save_solution <- function(c) {
 walk(save_c, save_solution)
 
 read_csv(file.path(out_dir, "theta_c3.csv"), show_col_types = FALSE) |> knitr::kable(digits = 2)
+```
+
+# Package profiles
+
+P(Yes) per question and package, one figure per number of packages (`fig/lca/profiles_c{2-5}.png`), in the same design
+as the MIRT loadings (`4_mirt.Rmd`). Packages ordered by the median start year of their groups; the last column ("All") is
+the share "Yes" in the whole sample. Groups are counted in the package they most likely belong to.
+
+```{r profiles, fig.width = 6.5, fig.height = 9.5}
+fig_dir <- "fig/lca"
+dir.create(fig_dir, recursive = TRUE, showWarnings = FALSE)
+year_label <- \(y) if_else(y < 0, paste(-y, "BCE"), paste(y, "CE"))
+column_title <- \(name, d) sprintf("%s\n%d groups\nmedian %s\n%.0f%% Abrahamic", name, nrow(d),
+                                    year_label(round(median(d$year_from))), 100 * mean(d$abrahamic))
+
+save_profiles <- function(c) {
+  theta <- read_csv(file.path(out_dir, paste0("theta_c", c, ".csv")), show_col_types = FALSE) |>
+    filter(question != "pi (class share)")
+  q <- read_csv(file.path(out_dir, paste0("q_c", c, ".csv")), show_col_types = FALSE)
+  names <- paste0("S", c, LETTERS[1:c])
+  titles <- c(map_chr(names, \(k) column_title(k, filter(q, package == k))), column_title("All", q))
+
+  p <- theta |>
+    rename(All = overall) |>
+    pivot_longer(c(all_of(names), All), names_to = "column", values_to = "p_yes") |>
+    mutate(title = factor(titles[match(column, c(names, "All"))], levels = titles),
+           side = factor(if_else(column == "All", "all", "packages"), levels = c("packages", "all")),
+           question = factor(question, levels = rev(topic_order)),
+           family = factor(if_else(family == "mon", "Monitoring", "High god"), levels = c("Monitoring", "High god"))) |>
+    ggplot(aes(title, question, fill = p_yes)) +
+    geom_tile(color = "white", linewidth = 0.5) +
+    geom_text(aes(label = sprintf("%.2f", p_yes)), size = 3.4) +
+    facet_grid(family ~ side, scales = "free", space = "free") +
+    scale_x_discrete(position = "top") +
+    scale_fill_gradient(low = "#f7f7f5", high = red, limits = c(0, 1), name = "P(Yes)") +
+    guides(fill = guide_colourbar(title.position = "top", title.hjust = 0.5, barwidth = unit(6, "cm"))) +
+    labs(x = NULL, y = NULL) +
+    theme_bw(base_size = 12) +
+    theme(panel.grid = element_blank(), axis.ticks = element_blank(), legend.position = "bottom",
+          strip.text.x = element_blank(), strip.background.x = element_blank(), strip.text.y = element_text(size = 12),
+          axis.text.x.top = element_text(size = 10, color = ink, lineheight = 1.1))
+  ggsave(file.path(fig_dir, paste0("profiles_c", c, ".png")), p, width = 3.6 + 0.95 * (c + 1), height = 9.5, dpi = 300)
+  p
+}
+profiles <- map(save_c, save_profiles)
+profiles[[which(save_c == 3)]]
 ```

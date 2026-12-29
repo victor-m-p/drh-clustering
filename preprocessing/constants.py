@@ -1,7 +1,8 @@
 # Folders, relative to preprocessing/ (the scripts are run from there).
 # DATA_DIR: the DRH tables (unzipped SCCSR dump). For a new dump, point this at its folder.
 # OUT_DIR: everything the preprocessing writes; temporal/ and relations/ read from here.
-DATA_DIR = "../data/sccsrv3"
+DATA_DIR = "../data/sccsrv4"  # pre-release DRH dump of 2026-12-16, not the final SCCSR.v4 (planned January 2027)
+TAGS_V3_DIR = "../data/sccsrv3"  # the Abrahamic coding uses the SCCSR.v3 tags (see 3_code_traditions.py)
 OUT_DIR = "../data/preprocessed"
 
 question_coding = {
@@ -61,6 +62,9 @@ polls = ["Religious Group (v6)", "Religious Group (v5)", "Religious Text (v1.0)"
 
 # Regression models over time (5_regression_data.py): the sample and the grouped questions
 regions = ["Southwest Asia", "Europe", "Africa", "East Asia"]
+region_shares = ["share_" + r.lower().replace(" ", "_") for r in regions]  # their columns in region_detailed.csv
+region_weights = ["region" + r.replace(" ", "") for r in regions]  # the model variables (5_regression_data.py)
+min_share_in_regions = 0.5  # an entry is in the sample if more than this share of its land is in the four regions
 year_min, year_max = -3000, 1500  # start year from 3000 BCE up to (not including) 1500 CE
 modelled_parents = ["supernatural monitoring present", "supreme high god present"]
 # sets of child questions modelled as one question ("Yes" if any is "Yes")

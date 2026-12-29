@@ -75,7 +75,9 @@ answers |>
 # Model and fit
 
 ```{r fit, message = FALSE, results = "hide"}
-formula <- answer_value ~ 0 + region + region:time + text + (1 | expert)
+# region shares as in 2_main.Rmd
+formula <- answer_value ~ 0 + regionSouthwestAsia + regionEurope + regionAfrica + regionEastAsia +
+  (regionSouthwestAsia + regionEurope + regionAfrica + regionEastAsia):time + text + (1 | expert)
 
 priors <- c(
   prior(normal(0, 1.5), class = b, coef = regionSouthwestAsia),
@@ -152,7 +154,7 @@ ggsave("fig/texts/slopes_average.jpg", p_average, width = 8, height = 11, dpi = 
 p_average
 ```
 
-Per question: mean [95% interval] and P(> 0) of the average slope in both models, the change in its mean, the text
+Per question: mean [95% interval] and PP of the average slope in both models, the change in its mean, the text
 coefficient, and the expert SD (posterior mean) in both models.
 
 ```{r slopes_table}
@@ -162,16 +164,16 @@ here <- estimates |> filter(region == "average" | parameter %in% c("expert SD", 
 
 tibble(question = all_questions) |>
   left_join(main |> filter(parameter == "slope") |>
-              transmute(question, slope_main = interval(mean, lower, upper), p_main = round(p_positive, 3),
+              transmute(question, slope_main = interval(mean, lower, upper), pp_main = round(pp, 2),
                         mean_main = mean), by = "question") |>
   left_join(here |> filter(parameter == "slope") |>
-              transmute(question, slope_texts = interval(mean, lower, upper), p_texts = round(p_positive, 3),
+              transmute(question, slope_texts = interval(mean, lower, upper), pp_texts = round(pp, 2),
                         mean_texts = mean), by = "question") |>
   left_join(here |> filter(parameter == "text") |>
               transmute(question, text_effect = interval(mean, lower, upper)), by = "question") |>
   left_join(main |> filter(parameter == "expert SD") |> transmute(question, sd_main = round(mean, 2)), by = "question") |>
   left_join(here |> filter(parameter == "expert SD") |> transmute(question, sd_texts = round(mean, 2)), by = "question") |>
-  mutate(change = round(mean_texts - mean_main, 2), .after = p_texts) |>
+  mutate(change = round(mean_texts - mean_main, 2), .after = pp_texts) |>
   select(-mean_main, -mean_texts) |>
   print(n = Inf, width = Inf)
 ```
